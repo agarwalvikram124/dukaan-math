@@ -32,3 +32,7 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 
 ## Learnings log (append)
 - 2026-12-17: see analytics-log.md.
+
+## Voice and length (learned 2026-12-17)
+- Default voice is hm_omega (Indian-accent English) at speed 1.15. At speed 1.0 the same Ghantewala script ran 65s (over the Shorts limit). Always check the printed total; trim the script rather than speeding up more.
+- Sound design is automatic via pipeline/sfx.mjs (free, ffmpeg-generated): quiet bed, whoosh per scene change, thud on impact/profit.

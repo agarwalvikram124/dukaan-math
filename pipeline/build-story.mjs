@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Story videos (lalaji business case studies): stories/<id>.json -> Kokoro narration -> anime-style composition -> MP4.
 // Usage: node pipeline/build-story.mjs stories/story-03.json [--no-render]
+import { makeSfx } from "./sfx.mjs";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync, existsSync, copyFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -20,10 +21,10 @@ const env = { ...process.env, HYPERFRAMES_PYTHON: join(ROOT, ".venv/bin/python")
 const beats = d.beats;
 beats.forEach((b, i) => {
   const wav = join(work, "assets", `b${i}.wav`), key = join(work, "assets", `b${i}.txt`);
-  const tag = (d.voice || "am_adam") + "|" + b.say;
+  const tag = (d.voice || "hm_omega") + "|" + (d.lang || "en-us") + "|" + b.say;
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== tag) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", String(d.speed || 1.0), "-o", wav], { env, stdio: "inherit" });
+    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", String(d.speed || 1.15), "-o", wav], { env, stdio: "inherit" });
     writeFileSync(key, tag);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
@@ -31,7 +32,7 @@ beats.forEach((b, i) => {
 let t = 0.2;
 beats.forEach((b) => { b.start = +t.toFixed(2); b.end = +(t + b.dur).toFixed(2); t = b.end + 0.25; });
 const total = +(beats[beats.length - 1].end + 1.0).toFixed(2);
-if (total > 58) console.warn(`Warning: ${total}s is close to the 60s Shorts limit`);
+if (total > 55) console.warn(`TOO LONG: ${total}s. Trim the script; target 35-45s (Shorts limit 60s, shorter wins).`);
 
 const f2 = (n) => +n.toFixed(2);
 const overlays = beats.map((b, i) => {
@@ -44,7 +45,8 @@ const caps = beats.map((b, i) => {
   const end = i + 1 < beats.length ? beats[i + 1].start - 0.02 : b.end + 0.7;
   return `<div id="c${i}" class="abs cap clip" data-start="${b.start}" data-duration="${f2(end - b.start)}" data-track-index="4">${b.cap}</div>`;
 }).join("\n      ");
-const audios = beats.map((b, i) => `<audio id="a${i}" src="assets/b${i}.wav" data-start="${b.start}" data-duration="${f2(b.dur)}" data-track-index="10"></audio>`).join("\n      ");
+const sfxTag = makeSfx(work, { total, whooshes: beats.map((b) => b.start), thuds: beats.filter((b) => (b.fx || []).includes("impact")).map((b) => b.start) });
+const audios = sfxTag + "\n      " + beats.map((b, i) => `<audio id="a${i}" src="assets/b${i}.wav" data-start="${b.start}" data-duration="${f2(b.dur)}" data-track-index="10"></audio>`).join("\n      ");
 const bj = beats.map((b) => ({ start: b.start, end: b.end, bg: b.bg || "street", expr: b.expr || "neutral", fx: b.fx || [], point: !!(b.props?.length) }));
 
 const html = readFileSync(join(ROOT, "pipeline/template-story.html"), "utf8")

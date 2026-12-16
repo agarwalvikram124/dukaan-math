@@ -2,6 +2,7 @@
 // Dukaan Math pipeline: data/<video>.json -> Kokoro narration -> HyperFrames composition -> output/<id>.mp4
 // Usage: node pipeline/build.mjs data/video-01.json [--no-render] [--out output/name.mp4]
 // Free tools only (Kokoro on device, FFmpeg, HyperFrames). No API keys are read or needed.
+import { makeSfx } from "./sfx.mjs";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync, existsSync, copyFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -43,10 +44,10 @@ const env = { ...process.env, HYPERFRAMES_PYTHON: PY };
 beats.forEach((b, i) => {
   const wav = join(work, "assets", `b${i}.wav`);
   const key = join(work, "assets", `b${i}.txt`);
-  if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== b.say) {
+  if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== (d.voice || "hm_omega") + "|" + b.say) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", "1.05", "-o", wav], { env, stdio: "inherit" });
-    writeFileSync(key, b.say);
+    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", String(d.speed || 1.15), "-o", wav], { env, stdio: "inherit" });
+    writeFileSync(key, (d.voice || "hm_omega") + "|" + b.say);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
 });
@@ -74,7 +75,8 @@ const caps = beats.map((b, i) => {
   const end = i + 1 < beats.length ? Math.min(b.end + 0.2, beats[i + 1].start - 0.02) : b.end + 0.6;
   return `<div id="c${i}" class="abs cap clip" data-start="${b.start}" data-duration="${+(end - b.start).toFixed(2)}" data-track-index="4">${b.cap}</div>`;
 }).join("\n      ");
-const audios = beats.map((b, i) => `<audio id="a${i}" src="assets/b${i}.wav" data-start="${b.start}" data-duration="${+b.dur.toFixed(2)}" data-track-index="10"></audio>`).join("\n      ");
+const sfxTag = makeSfx(work, { total, whooshes: beats.filter((b) => b.k === "cost" || b.k === "profit").map((b) => b.start), thuds: [B("profit").start] });
+const audios = sfxTag + "\n      " + beats.map((b, i) => `<audio id="a${i}" src="assets/b${i}.wav" data-start="${b.start}" data-duration="${+b.dur.toFixed(2)}" data-track-index="10"></audio>`).join("\n      ");
 const shops = d.nextShops.slice(0, 3).map((s, i) => `<div id="s${i}" class="abs shop" style="left:${30 + i * 249}px;top:10px"><b>${s.emoji}</b>${s.name}</div>`).join("\n          ");
 const dur = (a, b) => +(b - a).toFixed(2);
 const heads = [
