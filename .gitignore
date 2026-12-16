@@ -1,0 +1,11 @@
+.env
+.venv/
+.yt-token.json
+node_modules/
+*.log
+build/
+.agents/
+.claude/
+video01/.hyperframes/
+.hyperframes/
+output/video-01-auto.mp4

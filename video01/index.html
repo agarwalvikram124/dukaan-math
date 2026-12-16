@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ink:#2a1305; --gold:#f5c26b; --red:#d9382b; --green:#1f9d55; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#ffd08a; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; color:var(--ink); }
+      .abs { position:absolute; }
+      #sky { left:0; top:0; width:1080px; height:1500px; background:#ffd08a; }
+      #sun { left:760px; top:190px; width:170px; height:170px; border-radius:50%; background:#fff3c4; }
+      #far, #near { left:0; display:flex; align-items:flex-end; gap:8px; }
+      #far { top:1180px; height:300px; width:2400px; }
+      #near { top:1320px; height:240px; width:2400px; gap:14px; }
+      #ground { left:0; top:1560px; width:1080px; height:360px; background:#5b3a29; }
+      #curb { left:0; top:1548px; width:1080px; height:26px; background:#8a5a3b; }
+      #lane { left:0; top:1760px; width:2200px; height:12px; background:repeating-linear-gradient(90deg,#f5e6c8 0 60px,transparent 60px 120px); }
+      #stall-roof { left:470px; top:1330px; width:520px; height:40px; background:#f5c26b; }
+      #stall-body { left:490px; top:1370px; width:480px; height:190px; background:#c0392b; }
+      #stall-pot { left:600px; top:1300px; width:90px; height:70px; background:#bfbfbf; border-radius:10px; }
+
+      .head { left:120px; width:768px; text-align:center; font-size:68px; line-height:1.08; color:var(--ink); }
+      #board { left:120px; top:560px; width:768px; height:500px; background:#fff8e8; border:8px solid var(--ink); border-radius:36px; }
+      .num { left:0; width:768px; top:10px; text-align:center; font-size:170px; line-height:1; }
+      .row { left:30px; width:700px; height:62px; border-radius:16px; display:flex; align-items:center; justify-content:space-between; padding:0 22px; font-size:34px; }
+      .row small { font-size:28px; opacity:.7; font-weight:700; }
+      .chip { width:200px; height:110px; border-radius:24px; background:var(--gold); border:6px solid var(--ink); display:flex; align-items:center; justify-content:center; font-size:64px; }
+      .line { left:30px; width:708px; text-align:center; font-size:46px; line-height:1.15; }
+      .shop { width:210px; height:200px; border-radius:24px; background:var(--gold); border:6px solid var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:34px; gap:8px; }
+      .shop b { font-size:72px; }
+      .cap { left:120px; top:1090px; width:768px; min-height:140px; text-align:center; font-size:56px; line-height:1.08; color:#fff; -webkit-text-stroke:2px #1a0b02; paint-order:stroke fill; text-shadow:0 6px 0 #1a0b02; }
+      #foot { left:0; top:1236px; width:1080px; text-align:center; font-size:26px; letter-spacing:3px; color:var(--ink); }
+      #brand { left:120px; top:300px; width:768px; text-align:center; font-size:30px; letter-spacing:6px; color:#8a3b12; }
+      #pres { left:30px; top:1290px; width:420px; height:600px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30.6" data-width="1080" data-height="1920">
+      <div id="sky" class="abs"></div>
+      <div id="sun" class="abs"></div>
+      <div id="far" class="abs"></div>
+      <div id="near" class="abs"></div>
+      <div id="stall-roof" class="abs"></div>
+      <div id="stall-body" class="abs"></div>
+      <div id="stall-pot" class="abs"></div>
+      <div id="ground" class="abs"></div>
+      <div id="curb" class="abs"></div>
+      <div id="lane" class="abs"></div>
+
+      <div id="brand" class="abs">DUKAAN MATH</div>
+
+      <div id="hA" class="abs head clip" style="top:350px" data-start="0" data-duration="13.4" data-track-index="1">₹10 chai. ₹2 profit. Why?</div>
+      <div id="hB" class="abs head clip" style="top:350px" data-start="13.4" data-duration="3.8" data-track-index="1">The stall keeps ₹2</div>
+      <div id="hC" class="abs head clip" style="top:350px" data-start="17.2" data-duration="7" data-track-index="1">So how does he survive?</div>
+      <div id="hD" class="abs head clip" style="top:350px" data-start="24.2" data-duration="6.4" data-track-index="1">Which shop is next?</div>
+
+      <div id="board" class="abs clip" data-start="0" data-duration="30.6" data-track-index="2">
+        <div id="n10" class="abs num">₹10</div>
+        <div id="n6" class="abs num" style="opacity:0">₹6</div>
+        <div id="n5" class="abs num" style="opacity:0">₹5</div>
+        <div id="n4" class="abs num" style="opacity:0">₹4</div>
+        <div id="n3" class="abs num" style="opacity:0">₹3</div>
+        <div id="n2" class="abs num" style="opacity:0;color:var(--green)">₹2</div>
+        <div id="n600" class="abs num" style="opacity:0;font-size:120px;top:30px">₹600/day</div>
+        <div id="n18k" class="abs num" style="opacity:0;font-size:110px;top:30px;color:var(--green)">₹18,000</div>
+        <div id="nq" class="abs num" style="opacity:0">?</div>
+
+        <div id="guess" class="abs clip" style="left:0;top:210px;width:768px;height:260px" data-start="3.3" data-duration="3.8" data-track-index="3">
+          <div id="ch1" class="abs chip" style="left:40px;top:30px">₹2</div>
+          <div id="ch2" class="abs chip" style="left:284px;top:30px">₹5</div>
+          <div id="ch3" class="abs chip" style="left:528px;top:30px">₹8</div>
+          <div id="gtxt" class="abs line" style="top:170px;font-size:44px">Comment your guess!</div>
+        </div>
+
+        <div id="rows" class="abs clip" style="left:0;top:180px;width:768px;height:300px" data-start="7.1" data-duration="10.1" data-track-index="3">
+          <div id="r1" class="abs row" style="top:0;background:#ffffff;border:4px solid var(--ink)"><span>Milk</span><span>−₹4 <small>est.</small></span></div>
+          <div id="r2" class="abs row" style="top:56px;background:#d9f2c9;border:4px solid var(--ink)"><span>Tea + spices</span><span>−₹1 <small>est.</small></span></div>
+          <div id="r3" class="abs row" style="top:112px;background:#ffffff;border:4px solid var(--ink)"><span>Sugar</span><span>−₹1 <small>est.</small></span></div>
+          <div id="r4" class="abs row" style="top:168px;background:#ffe0c2;border:4px solid var(--ink)"><span>Gas</span><span>−₹1 <small>est.</small></span></div>
+          <div id="r5" class="abs row" style="top:224px;background:#f1d3b3;border:4px solid var(--ink)"><span>Cup</span><span>−₹1 <small>est.</small></span></div>
+        </div>
+
+        <div id="vol" class="abs clip" style="left:0;top:210px;width:768px;height:280px" data-start="17.2" data-duration="7" data-track-index="3">
+          <div id="v1" class="abs line" style="top:0">300 cups a day</div>
+          <div id="v2" class="abs line" style="top:70px">× ₹2 profit</div>
+          <div id="v3" class="abs line" style="top:140px;color:var(--green)">= ₹600 a day</div>
+          <div id="v4" class="abs line" style="top:210px;font-size:34px">×30 days, before rent*</div>
+        </div>
+
+        <div id="shops" class="abs clip" style="left:0;top:230px;width:768px;height:240px" data-start="24.2" data-duration="6.4" data-track-index="3">
+          <div id="s1" class="abs shop" style="left:30px;top:10px"><b>🥟</b>Samosa</div>
+          <div id="s2" class="abs shop" style="left:279px;top:10px"><b>🌿</b>Paan</div>
+          <div id="s3" class="abs shop" style="left:528px;top:10px"><b>🥣</b>Pani puri</div>
+        </div>
+      </div>
+
+      <div id="c1" class="abs cap clip" data-start="0.2" data-duration="3" data-track-index="4">Why does a ₹10 chai make just ₹2?</div>
+      <div id="c2" class="abs cap clip" data-start="3.3" data-duration="3.7" data-track-index="4">Guess how much he keeps!</div>
+      <div id="c3" class="abs cap clip" data-start="7.1" data-duration="1.7" data-track-index="4">Milk takes ₹4</div>
+      <div id="c4" class="abs cap clip" data-start="8.9" data-duration="1.2" data-track-index="4">Tea + spices: ₹1</div>
+      <div id="c5" class="abs cap clip" data-start="10.1" data-duration="1.1" data-track-index="4">Sugar: ₹1</div>
+      <div id="c6" class="abs cap clip" data-start="11.2" data-duration="0.9" data-track-index="4">Gas: ₹1</div>
+      <div id="c7" class="abs cap clip" data-start="12.1" data-duration="1.3" data-track-index="4">The cup: ₹1</div>
+      <div id="c8" class="abs cap clip" data-start="13.5" data-duration="3.4" data-track-index="4">Profit: just ₹2. That's 20%</div>
+      <div id="c9" class="abs cap clip" data-start="17.2" data-duration="1.9" data-track-index="4">So how does he survive?</div>
+      <div id="c10" class="abs cap clip" data-start="19.1" data-duration="0.9" data-track-index="4">VOLUME</div>
+      <div id="c11" class="abs cap clip" data-start="20" data-duration="3.8" data-track-index="4">300 cups = ₹18,000 a month</div>
+      <div id="c12" class="abs cap clip" data-start="24.2" data-duration="2.3" data-track-index="4">Which shop next?</div>
+      <div id="c13" class="abs cap clip" data-start="26.5" data-duration="4.1" data-track-index="4">Samosa, paan or pani puri? Comment!</div>
+      <div id="foot" class="abs">ALL COSTS ARE ESTIMATES · *BEFORE RENT AND LABOUR</div>
+
+      <svg id="pres" class="abs" viewBox="0 0 420 600">
+        <g id="body-g">
+          <rect x="120" y="300" width="180" height="300" rx="40" fill="#fffdf5" stroke="#2a1305" stroke-width="6"/>
+          <path d="M120 320 Q210 400 300 320 L300 360 Q210 440 120 360Z" fill="#ff8a1f" stroke="#2a1305" stroke-width="5"/>
+          <g id="arm" >
+            <rect x="280" y="318" width="120" height="40" rx="20" fill="#fffdf5" stroke="#2a1305" stroke-width="6"/>
+            <circle cx="396" cy="338" r="24" fill="#c98b5a" stroke="#2a1305" stroke-width="5"/>
+          </g>
+          <rect x="100" y="330" width="40" height="150" rx="20" fill="#fffdf5" stroke="#2a1305" stroke-width="6"/>
+          <circle cx="120" cy="486" r="24" fill="#c98b5a" stroke="#2a1305" stroke-width="5"/>
+          <g id="head-g">
+            <rect x="190" y="268" width="40" height="40" fill="#b87a4b"/>
+            <ellipse cx="210" cy="200" rx="96" ry="104" fill="#c98b5a" stroke="#2a1305" stroke-width="6"/>
+            <path d="M112 180 Q120 90 210 88 Q300 90 308 180 Q260 130 210 132 Q160 130 112 180Z" fill="#1a0b02"/>
+            <path d="M108 150 Q210 40 312 150 L312 128 Q210 20 108 128Z" fill="#ff8a1f" stroke="#2a1305" stroke-width="5"/>
+            <circle cx="170" cy="196" r="11" fill="#1a0b02"/>
+            <circle cx="250" cy="196" r="11" fill="#1a0b02"/>
+            <path d="M150 176 Q170 164 190 176" stroke="#1a0b02" stroke-width="6" fill="none"/>
+            <path d="M230 176 Q250 164 270 176" stroke="#1a0b02" stroke-width="6" fill="none"/>
+            <path d="M150 238 Q210 214 270 238 Q250 256 210 248 Q170 256 150 238Z" fill="#1a0b02"/>
+            <ellipse id="mouth" cx="210" cy="268" rx="26" ry="16" fill="#5a1410" stroke="#2a1305" stroke-width="4"/>
+          </g>
+        </g>
+      </svg>
+
+      <audio id="a1" src="assets/v1.wav" data-start="0.2" data-duration="2.67" data-track-index="10"></audio>
+      <audio id="a7" src="assets/v7.wav" data-start="3.3" data-duration="3.31" data-track-index="10"></audio>
+      <audio id="a2" src="assets/v2.wav" data-start="7.1" data-duration="1.41" data-track-index="10"></audio>
+      <audio id="a3" src="assets/v3.wav" data-start="8.9" data-duration="4.06" data-track-index="10"></audio>
+      <audio id="a4" src="assets/v4.wav" data-start="13.5" data-duration="2.91" data-track-index="10"></audio>
+      <audio id="a5" src="assets/v5.wav" data-start="17.2" data-duration="6.17" data-track-index="10"></audio>
+      <audio id="a6" src="assets/v6.wav" data-start="24.2" data-duration="5.08" data-track-index="10"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const TOT = 30.6;
+
+      // Background skyline (deterministic), scrolls left slowly.
+      function skyline(el, cols, n, h) {
+        let s = "";
+        for (let i = 0; i < n; i++) {
+          s += '<div style="flex:none;width:' + (70 + ((i * 37) % 60)) + "px;height:" + (h * 0.5 + ((i * 53) % (h * 0.5))) + "px;background:" + cols[i % cols.length] + '"></div>';
+        }
+        el.innerHTML = s + s;
+      }
+      skyline(document.getElementById("far"), ["#e8a86a", "#dd9a5c"], 14, 300);
+      skyline(document.getElementById("near"), ["#c97a4a", "#b86d40", "#d08653"], 12, 240);
+      tl.to("#far", { x: -300, duration: TOT, ease: "none" }, 0);
+      tl.to("#near", { x: -700, duration: TOT, ease: "none" }, 0);
+      tl.to("#lane", { x: -600, duration: TOT, ease: "none" }, 0);
+      tl.to("#sun", { y: 40, duration: TOT, ease: "none" }, 0);
+
+      // Helpers: each timed child fades/slides in; clip hosts are shown by data-start/duration.
+      const pop = (sel, t, d = 0.3) => tl.fromTo(sel, { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: d, ease: "back.out(1.6)" }, t);
+      const roll = (from, to, t) => {
+        tl.to(from, { opacity: 0, y: -50, duration: 0.18, ease: "power2.in" }, t);
+        tl.fromTo(to, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.8)" }, t + 0.12);
+      };
+
+      // Headline + captions entrances
+      ["#hA", "#hB", "#hC", "#hD"].forEach((s) => {
+        const st = parseFloat(document.querySelector(s).dataset.start);
+        pop(s, st, 0.35);
+      });
+      document.querySelectorAll(".cap").forEach((el) => {
+        pop("#" + el.id, parseFloat(el.dataset.start), 0.22);
+      });
+      tl.fromTo("#board", { scale: 0.92, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.4)" }, 0);
+
+      // Guess beat
+      pop("#ch1", 3.5); pop("#ch2", 3.9); pop("#ch3", 4.3); pop("#gtxt", 5.2);
+      tl.to(["#ch1", "#ch2", "#ch3"], { scale: 1.08, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 5.4);
+
+      // Cost rows + counter rolls
+      pop("#r1", 7.3); roll("#n10", "#n6", 7.5);
+      pop("#r2", 9.0); roll("#n6", "#n5", 9.15);
+      pop("#r3", 10.1); roll("#n5", "#n4", 10.25);
+      pop("#r4", 11.2); roll("#n4", "#n3", 11.35);
+      pop("#r5", 12.1); roll("#n3", "#n2", 12.25);
+      tl.fromTo("#n2", { scale: 1 }, { scale: 1.25, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 13.6);
+
+      // Volume beat
+      roll("#n2", "#n600", 17.3);
+      pop("#v1", 17.6); pop("#v2", 19.2); pop("#v3", 20.2);
+      roll("#n600", "#n18k", 21.6); pop("#v4", 22.4);
+      // Final beat
+      roll("#n18k", "#nq", 24.3);
+      pop("#s1", 26.6); pop("#s2", 27.2); pop("#s3", 27.8);
+      tl.to("#nq", { scale: 1.2, duration: 0.4, yoyo: true, repeat: 7, ease: "sine.inOut" }, 24.8);
+
+      // Presenter: gentle bob, pointing arm on explanation beats, lip-flap in speech windows
+      tl.to("#pres", { y: -10, duration: 0.8, yoyo: true, repeat: 36, ease: "sine.inOut" }, 0);
+      tl.set("#arm", { svgOrigin: "290 338", rotation: 25 }, 0);
+      [[7.0, -10], [13.4, -35], [17.2, -20], [24.2, -35], [29.4, 25], [3.3, -40], [6.9, 25]].forEach(([t, r]) => {
+        tl.to("#arm", { rotation: r, duration: 0.35, ease: "power2.out" }, t);
+      });
+      tl.set("#mouth", { svgOrigin: "210 268", scaleY: 0.12 }, 0);
+      const speech = [[0.2, 2.87], [3.3, 6.6], [7.1, 8.5], [8.9, 12.96], [13.5, 16.4], [17.2, 23.37], [24.2, 29.28]];
+      const pat = [1, 0.35, 0.8, 0.25, 1, 0.5, 0.7, 0.2];
+      speech.forEach(([a, b]) => {
+        let i = 0;
+        for (let t = a; t < b; t += 0.13) { tl.set("#mouth", { scaleY: pat[i % pat.length] }, t); i++; }
+        tl.set("#mouth", { scaleY: 0.12 }, b);
+      });
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

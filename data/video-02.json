@@ -1,0 +1,31 @@
+{
+  "id": "video-02",
+  "item": "samosa",
+  "price": 15,
+  "hook": {
+    "say": "This fifteen rupee samosa hides a three rupee secret. Can you guess what it is?",
+    "cap": "A ₹15 samosa hides a ₹3 secret",
+    "headline": "The ₹15 samosa's secret cost"
+  },
+  "guess": {
+    "say": "Guess how much the seller keeps. Comment your guess before I reveal it!",
+    "cap": "Guess the seller's profit!"
+  },
+  "guessChips": [3, 5, 8],
+  "costs": [
+    { "name": "Potato + peas filling", "amount": 3, "say": "The potato and peas filling costs three rupees.", "cap": "Filling: ₹3" },
+    { "name": "Dough (maida)", "amount": 2, "say": "The dough, two rupees.", "cap": "Dough: ₹2" },
+    { "name": "Gas", "amount": 1, "say": "Gas, one rupee.", "cap": "Gas: ₹1" },
+    { "name": "Spices + chutney", "amount": 1, "say": "Spices and chutney, one rupee.", "cap": "Spices + chutney: ₹1" },
+    { "name": "Frying oil", "amount": 3, "say": "And the secret? Frying oil. Three rupees, as much as the filling!", "cap": "THE SECRET: oil ₹3" }
+  ],
+  "cupsPerDay": 150,
+  "unitPlural": "samosas",
+  "title": "This ₹15 samosa hides a ₹3 secret",
+  "nextShops": [
+    { "name": "Pani puri", "emoji": "🥣" },
+    { "name": "Vada pav", "emoji": "🍔" },
+    { "name": "Paan", "emoji": "🌿" }
+  ],
+  "voice": "af_heart"
+}

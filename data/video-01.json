@@ -1,0 +1,20 @@
+{
+  "id": "video-01-auto",
+  "item": "chai",
+  "price": 10,
+  "costs": [
+    { "name": "Milk", "amount": 4 },
+    { "name": "Tea + spices", "amount": 1, "say": "Tea and spices, one rupee.", "cap": "Tea + spices: ₹1" },
+    { "name": "Sugar", "amount": 1, "say": "Sugar, one rupee.", "cap": "Sugar: ₹1" },
+    { "name": "Gas", "amount": 1, "say": "Gas to boil it, one rupee.", "cap": "Gas: ₹1" },
+    { "name": "Cup", "amount": 1, "say": "And the cup, one more.", "cap": "The cup: ₹1" }
+  ],
+  "cupsPerDay": 300,
+  "unitPlural": "cups",
+  "nextShops": [
+    { "name": "Samosa", "emoji": "🥟" },
+    { "name": "Paan", "emoji": "🌿" },
+    { "name": "Pani puri", "emoji": "🥣" }
+  ],
+  "voice": "af_heart"
+}
