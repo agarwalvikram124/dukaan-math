@@ -33,8 +33,9 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 ## Learnings log (append)
 - 2026-12-17: see analytics-log.md.
 
-## Voice and length (learned 2026-12-17)
-- Default voice is hm_omega (Indian-accent English) at speed 1.15. At speed 1.0 the same Ghantewala script ran 65s (over the Shorts limit). Always check the printed total; trim the script rather than speeding up more.
+## Voice and length (owner decision 2026-12-17: the OLD voices were better; do not switch)
+- Breakdown videos: Kokoro af_heart, speed 1.05. Story videos: Kokoro am_adam, speed 1.0. Do not use the Indian-accent hm_omega voice (owner rejected it).
+- Always check the printed total length; trim the script if it says TOO LONG (target 35-45s, Shorts limit 60s).
 - Sound design is automatic via pipeline/sfx.mjs (free, ffmpeg-generated): quiet bed, whoosh per scene change, thud on impact/profit.
 
 ## Fixed branding (owner instruction 2026-12-17: DO NOT change)

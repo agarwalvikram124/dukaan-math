@@ -21,10 +21,10 @@ const env = { ...process.env, HYPERFRAMES_PYTHON: join(ROOT, ".venv/bin/python")
 const beats = d.beats;
 beats.forEach((b, i) => {
   const wav = join(work, "assets", `b${i}.wav`), key = join(work, "assets", `b${i}.txt`);
-  const tag = (d.voice || "hm_omega") + "|" + (d.lang || "en-us") + "|" + b.say;
+  const tag = (d.voice || "am_adam") + "|" + b.say;
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== tag) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", String(d.speed || 1.15), "-o", wav], { env, stdio: "inherit" });
+    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "am_adam", "--speed", String(d.speed || 1.0), "-o", wav], { env, stdio: "inherit" });
     writeFileSync(key, tag);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
