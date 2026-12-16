@@ -36,3 +36,8 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 ## Voice and length (learned 2026-12-17)
 - Default voice is hm_omega (Indian-accent English) at speed 1.15. At speed 1.0 the same Ghantewala script ran 65s (over the Shorts limit). Always check the printed total; trim the script rather than speeding up more.
 - Sound design is automatic via pipeline/sfx.mjs (free, ffmpeg-generated): quiet bed, whoosh per scene change, thud on impact/profit.
+
+## Fixed branding (owner instruction 2026-12-17: DO NOT change)
+- Channel/brand name stays "Dukaan Math" (channel itself is still named "dukan math"; do not rename it unless the owner says so).
+- The on-screen brand label stays exactly: breakdown videos "DUKAAN MATH"; story videos "DUKAAN MATH · LALAJI STORIES". Never replace or restyle it; per-video headlines go in the separate headline line below it.
+- Keep the #DukaanMath tag in every description.

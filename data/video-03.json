@@ -1,0 +1,30 @@
+{
+  "id": "video-03",
+  "item": "vada pav",
+  "price": 20,
+  "hook": {
+    "say": "Why does a twenty rupee vada pav make just six rupees? The answer is not the vada.",
+    "cap": "Why does a ₹20 vada pav make just ₹6?",
+    "headline": "The ₹20 vada pav's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [3, 4, 6],
+  "costs": [
+    { "name": "Potato vada + batter", "amount": 4, "say": "The potato vada and batter, four rupees.", "cap": "Vada + batter: ₹4" },
+    { "name": "Pav (bread)", "amount": 4, "say": "The pav alone costs four rupees. Same as the vada!", "cap": "THE SURPRISE: pav ₹4" },
+    { "name": "Frying oil", "amount": 3, "say": "Frying oil, three rupees.", "cap": "Oil: ₹3" },
+    { "name": "Chutneys + chillies", "amount": 2, "say": "Chutneys and chillies, two rupees.", "cap": "Chutneys: ₹2" },
+    { "name": "Gas", "amount": 1, "say": "And gas, one rupee.", "cap": "Gas: ₹1" }
+  ],
+  "cupsPerDay": 200,
+  "unitPlural": "vada pavs",
+  "title": "Why does a ₹20 vada pav make just ₹6? #Shorts",
+  "nextShops": [
+    { "name": "Pani puri", "emoji": "🥣" },
+    { "name": "Tailor", "emoji": "🧵" },
+    { "name": "Auto-rickshaw", "emoji": "🛺" }
+  ]
+}
