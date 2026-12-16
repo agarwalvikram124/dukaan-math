@@ -45,7 +45,7 @@ beats.forEach((b, i) => {
   const key = join(work, "assets", `b${i}.txt`);
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== b.say) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "af_heart", "--speed", "1.05", "-o", wav], { env, stdio: "inherit" });
+    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "hm_omega", "--lang", d.lang || "en-us", "--speed", "1.05", "-o", wav], { env, stdio: "inherit" });
     writeFileSync(key, b.say);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());

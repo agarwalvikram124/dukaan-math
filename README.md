@@ -36,3 +36,5 @@ Kokoro voice. Facts come from public reports and are listed with caveats in `sou
 Visuals are original illustrations, not real footage or real people.
 
 Ideas queue for future episodes: Parle-G, Amul, Nirula's, Karim's, Kwality Walls, Pandit Ji ki chai.
+
+> Before making any video also read CRAFT.md (hook, structure, sound, QA rules) and analytics-log.md.

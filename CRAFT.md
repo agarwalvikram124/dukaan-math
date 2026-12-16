@@ -1,0 +1,34 @@
+# Craft rules for every Dukaan Math video (READ BEFORE MAKING ONE)
+
+Distilled from reviewing public motion-graphics skill packs (text only; nothing installed or executed).
+Use ideas, not their code. Add what you learn from analytics at the bottom.
+
+## Hook (first 3 seconds decide everything)
+- Line 1 must be a question or a number that creates a curiosity gap. Test: would it stop your own thumb?
+- Show the first surprise within 5 seconds. Never open with a small title or a logo.
+- Winner so far: short + "Why does X ...?" + a number (chai breakdown, 31s, 1,193 views).
+
+## Structure
+- 8-12 beats. Every beat must prove or answer something the previous line raised; cut any beat that doesn't.
+- Last beat is a takeaway in 5 words or fewer, then the "which next?" ask.
+- Length: breakdowns 30-40s, stories under ~45s.
+
+## Visuals
+- Something should move or change every 2-3 seconds. Prefer cards, props and objects moving in depth over a single bar or line.
+- Equal sizes and equal gaps in grids; a lopsided layout reads as a mistake.
+- Caption backing and safe zones (288-1248 px vertical, 120-888 px horizontal) stay on.
+
+## Sound (we are still weak here: voice only)
+- Add a quiet low bed and a short hit/whoosh on scene changes and the reveal; the voice must stay clearly on top. Cut the music before the voice is hard to hear.
+- Use only free or self-generated audio (synthesise in ffmpeg/Python); no copyrighted tracks.
+
+## Facts
+- Every date, name and number on screen must be in sources.md first. Say "looks like"/"most accounts say" when research only shows similarity or sources conflict.
+- Never invent a quote. Costs in breakdowns are labelled ESTIMATES.
+
+## QA before upload
+- Extract a frame from the middle of every beat; check cut-off text, overlaps, misspellings.
+- Publish only after YouTube finishes processing.
+
+## Learnings log (append)
+- 2026-12-17: see analytics-log.md.
