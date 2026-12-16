@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ink:#1a0b02; --gold:#ffc94d; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#1a0b02; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Helvetica Neue",Arial,sans-serif; font-weight:900; color:#fff; }
+      .abs { position:absolute; }
+      #bgwrap { left:-60px; top:-60px; width:1200px; height:2040px; }
+      .bg { left:0; top:0; width:1200px; height:2040px; opacity:0; }
+      #vig { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); }
+      #speed { left:-420px; top:-100px; width:1920px; height:1920px; opacity:0; }
+      #flash { left:0; top:0; width:1080px; height:1920px; background:#fff; opacity:0; }
+      #brand { left:230px; top:288px; width:620px; text-align:center; font-size:26px; letter-spacing:6px; color:#ffe6a8; background:rgba(26,11,2,.82); border-radius:30px; padding:8px 0; }
+      #headline { left:90px; top:344px; width:828px; text-align:center; font-size:48px; line-height:1.08; -webkit-text-stroke:2px var(--ink); paint-order:stroke fill; text-shadow:0 6px 0 var(--ink); }
+      #panel { left:120px; top:560px; width:768px; height:470px; }
+      .ov { left:0; top:0; width:768px; height:470px; }
+      .props { left:0; top:30px; width:768px; height:300px; background:radial-gradient(ellipse at center, rgba(255,255,255,.55), rgba(255,255,255,0) 68%); display:flex; justify-content:center; align-items:center; gap:10px; }
+      .props svg { width:260px; height:260px; flex:none; overflow:visible; filter:drop-shadow(0 8px 0 rgba(0,0,0,.35)); }
+      .big { left:0; top:330px; width:768px; text-align:center; font-size:112px; line-height:1; color:var(--gold); -webkit-text-stroke:5px var(--ink); paint-order:stroke fill; text-shadow:0 10px 0 var(--ink); }
+      .big.solo { top:130px; font-size:150px; }
+      .year { left:540px; top:1450px; width:330px; text-align:center; font-size:96px; color:#fff; -webkit-text-stroke:5px var(--ink); paint-order:stroke fill; text-shadow:0 8px 0 var(--ink); }
+      .cap { left:110px; top:1084px; width:788px; min-height:140px; text-align:center; font-size:54px; line-height:1.08; color:#fff; -webkit-text-stroke:2px #000; paint-order:stroke fill; text-shadow:0 5px 0 #000; background:rgba(26,11,2,.62); border-radius:26px; padding:14px 18px; display:flex; align-items:center; justify-content:center; }
+      #foot { left:140px; top:1248px; width:800px; text-align:center; font-size:22px; letter-spacing:2px; color:#ffe6a8; background:rgba(26,11,2,.82); border-radius:20px; padding:6px 0; }
+      #pres { left:20px; top:1290px; width:480px; height:640px; }
+      .ex { opacity:0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{{TOTAL}}" data-width="1080" data-height="1920">
+      <div id="bgwrap" class="abs"></div>
+      <svg id="speed" class="abs" viewBox="-960 -960 1920 1920"></svg>
+      <div id="vig" class="abs"></div>
+      <div id="brand" class="abs">DUKAAN MATH · LALAJI STORIES</div>
+      <div id="headline" class="abs">{{HEADLINE}}</div>
+      <div id="panel" class="abs">
+        {{OVERLAYS}}
+      </div>
+      {{YEARS}}
+      {{CAPS}}
+      <div id="foot" class="abs">{{FOOT}}</div>
+
+      <svg id="pres" class="abs" viewBox="0 0 420 560">
+        <g id="body-g">
+          <path d="M70 560 L90 330 Q210 290 330 330 L350 560Z" fill="#fff6e0" stroke="#1a0b02" stroke-width="6"/>
+          <path d="M120 330 Q210 420 300 330 L318 380 Q210 470 102 380Z" fill="#c0262d" stroke="#1a0b02" stroke-width="6"/>
+          <path d="M210 360 L210 560" stroke="#1a0b02" stroke-width="4" opacity=".5"/>
+          <g id="arm">
+            <rect x="300" y="330" width="120" height="44" rx="22" fill="#fff6e0" stroke="#1a0b02" stroke-width="6"/>
+            <circle cx="414" cy="352" r="24" fill="#c98b5a" stroke="#1a0b02" stroke-width="5"/>
+          </g>
+          <g id="head-g">
+            <rect x="188" y="262" width="44" height="50" fill="#b87a4b"/>
+            <ellipse cx="210" cy="190" rx="98" ry="106" fill="#d79a68" stroke="#1a0b02" stroke-width="6"/>
+            <ellipse cx="116" cy="200" rx="14" ry="24" fill="#d79a68" stroke="#1a0b02" stroke-width="5"/>
+            <ellipse cx="304" cy="200" rx="14" ry="24" fill="#d79a68" stroke="#1a0b02" stroke-width="5"/>
+            <path d="M104 120 Q108 20 210 12 Q312 20 316 120 Q300 64 210 60 Q120 64 104 120Z" fill="#d8382b" stroke="#1a0b02" stroke-width="6"/>
+            <path d="M104 120 Q210 90 316 120 L314 146 Q210 116 106 146Z" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/>
+            <circle cx="210" cy="40" r="14" fill="#ffc94d" stroke="#1a0b02" stroke-width="4"/>
+            <circle cx="171" cy="196" r="38" fill="rgba(255,255,255,.18)" stroke="#1a0b02" stroke-width="5"/>
+            <circle cx="249" cy="196" r="38" fill="rgba(255,255,255,.18)" stroke="#1a0b02" stroke-width="5"/>
+            <path d="M209 192 L211 192" stroke="#1a0b02" stroke-width="5"/>
+            <g id="ex-neutral" class="ex">
+              <ellipse cx="171" cy="198" rx="26" ry="31" fill="#fff" stroke="#1a0b02" stroke-width="3"/><ellipse cx="249" cy="198" rx="26" ry="31" fill="#fff" stroke="#1a0b02" stroke-width="3"/>
+              <ellipse cx="173" cy="203" rx="17" ry="25" fill="#3a1d0e"/><ellipse cx="247" cy="203" rx="17" ry="25" fill="#3a1d0e"/>
+              <circle cx="173" cy="203" r="9" fill="#000"/><circle cx="247" cy="203" r="9" fill="#000"/>
+              <circle cx="165" cy="192" r="7" fill="#fff"/><circle cx="239" cy="192" r="7" fill="#fff"/><circle cx="180" cy="214" r="3.5" fill="#fff"/><circle cx="254" cy="214" r="3.5" fill="#fff"/>
+              <path d="M138 146 Q170 132 200 146" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M220 146 Q250 132 282 146" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/>
+            </g>
+            <g id="ex-shock" class="ex">
+              <ellipse cx="171" cy="196" rx="31" ry="38" fill="#fff" stroke="#1a0b02" stroke-width="3"/><ellipse cx="249" cy="196" rx="31" ry="38" fill="#fff" stroke="#1a0b02" stroke-width="3"/>
+              <circle cx="171" cy="198" r="10" fill="#000"/><circle cx="249" cy="198" r="10" fill="#000"/>
+              <circle cx="168" cy="194" r="4" fill="#fff"/><circle cx="246" cy="194" r="4" fill="#fff"/>
+              <path d="M136 128 Q170 108 204 128" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M216 128 Q250 108 284 128" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <path d="M312 96 Q326 126 312 134 Q298 126 312 96Z" fill="#8fd3ff" stroke="#1a0b02" stroke-width="3"/>
+            </g>
+            <g id="ex-smile" class="ex">
+              <path d="M142 204 Q171 170 200 204" stroke="#1a0b02" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M220 204 Q249 170 278 204" stroke="#1a0b02" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M138 138 Q170 124 200 138" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M220 138 Q250 124 282 138" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <ellipse cx="140" cy="236" rx="20" ry="11" fill="#ff7a7a" opacity=".6"/><ellipse cx="280" cy="236" rx="20" ry="11" fill="#ff7a7a" opacity=".6"/>
+            </g>
+            <g id="ex-sad" class="ex">
+              <ellipse cx="171" cy="202" rx="26" ry="31" fill="#fff" stroke="#1a0b02" stroke-width="3"/><ellipse cx="249" cy="202" rx="26" ry="31" fill="#fff" stroke="#1a0b02" stroke-width="3"/>
+              <ellipse cx="173" cy="210" rx="17" ry="24" fill="#3a1d0e"/><ellipse cx="247" cy="210" rx="17" ry="24" fill="#3a1d0e"/>
+              <circle cx="173" cy="210" r="9" fill="#000"/><circle cx="247" cy="210" r="9" fill="#000"/>
+              <circle cx="166" cy="200" r="8" fill="#fff"/><circle cx="240" cy="200" r="8" fill="#fff"/><circle cx="182" cy="220" r="5" fill="#fff"/><circle cx="256" cy="220" r="5" fill="#fff"/>
+              <path d="M138 150 Q170 148 202 128" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M218 128 Q250 148 282 150" stroke="#1a0b02" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <path d="M140 232 Q136 252 146 258 Q154 250 140 232Z" fill="#8fd3ff" stroke="#1a0b02" stroke-width="2"/>
+            </g>
+            <g id="ex-fire" class="ex">
+              <ellipse cx="171" cy="200" rx="26" ry="28" fill="#fff" stroke="#1a0b02" stroke-width="3"/><ellipse cx="249" cy="200" rx="26" ry="28" fill="#fff" stroke="#1a0b02" stroke-width="3"/>
+              <ellipse cx="173" cy="204" rx="17" ry="22" fill="#3a1d0e"/><ellipse cx="247" cy="204" rx="17" ry="22" fill="#3a1d0e"/>
+              <circle cx="173" cy="204" r="9" fill="#000"/><circle cx="247" cy="204" r="9" fill="#000"/>
+              <circle cx="166" cy="195" r="7" fill="#fff"/><circle cx="240" cy="195" r="7" fill="#fff"/>
+              <path d="M136 132 Q170 142 204 160" stroke="#1a0b02" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M216 160 Q250 142 284 132" stroke="#1a0b02" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M140 176 L202 176 M218 176 L280 176" stroke="#1a0b02" stroke-width="6"/>
+            </g>
+            <rect id="lid" x="130" y="158" width="160" height="80" fill="#d79a68" opacity="0"/>
+            <path d="M120 262 Q150 232 210 250 Q270 232 300 262 Q270 262 210 262 Q150 262 120 262Z" fill="#eee" stroke="#1a0b02" stroke-width="4"/>
+            <ellipse id="mouth" cx="210" cy="282" rx="26" ry="16" fill="#5a1410" stroke="#1a0b02" stroke-width="4"/>
+          </g>
+        </g>
+      </svg>
+
+      <div id="flash" class="abs"></div>
+      {{AUDIOS}}
+    </div>
+
+    <script>
+      const D = {{BEATS_JSON}};
+      const TOT = {{TOTAL}};
+      const tl = gsap.timeline({ paused: true });
+      const NS = "http://www.w3.org/2000/svg";
+
+      // ---------- Backgrounds (cel-shaded vector scenes) ----------
+      const win = (x, y, w, h, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="#1a0b02" stroke-width="3"/>`;
+      function row(seed, n, x0, w, base, h0, colors, wins) {
+        let s = "", x = x0;
+        for (let i = 0; i < n; i++) {
+          const bw = w + ((i * 37 + seed) % 60), bh = h0 + ((i * 53 + seed * 7) % 260);
+          s += `<rect x="${x}" y="${base - bh}" width="${bw}" height="${bh}" fill="${colors[(i + seed) % colors.length]}" stroke="#1a0b02" stroke-width="4"/>`;
+          if (wins) for (let yy = base - bh + 30; yy < base - 40; yy += 70) for (let xx = x + 16; xx < x + bw - 30; xx += 46) s += `<rect x="${xx}" y="${yy}" width="26" height="38" fill="${wins}" stroke="#1a0b02" stroke-width="2"/>`;
+          x += bw + 6;
+        }
+        return s;
+      }
+      const stars = (n) => { let s = ""; for (let i = 0; i < n; i++) s += `<circle class="star" cx="${(i * 197) % 1200}" cy="${(i * 113) % 900}" r="${2 + (i % 3)}" fill="#fff"/>`; return s; };
+      const BG = {
+        fort: `<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a59"/><stop offset=".55" stop-color="#ffc27a"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient></defs>
+          <rect width="1200" height="2040" fill="url(#g1)"/><circle cx="600" cy="780" r="260" fill="#fff3c4" opacity=".9"/><circle cx="600" cy="780" r="190" fill="#fffbe0"/>
+          <g id="far-fort">${row(3, 7, -40, 200, 1300, 380, ["#a8452f", "#954030", "#b5533a"], null)}<path d="M200 1300 V1000 H260 V960 H300 V1000 H360 V960 H400 V1000 H460 V960 H500 V1000 H700 V960 H740 V1000 H800 V960 H840 V1000 H900 V960 H940 V1000 H1000 V1300Z" fill="#7a2f23" stroke="#1a0b02" stroke-width="5"/></g>
+          <rect y="1300" width="1200" height="740" fill="#6b3a2a"/><rect y="1290" width="1200" height="22" fill="#9a5a3b"/>`,
+        street: `<defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient></defs>
+          <rect width="1200" height="2040" fill="url(#g2)"/>
+          <g class="par-a">${row(1, 9, -80, 150, 1330, 440, ["#e8a86a", "#dd9a5c", "#f0b97a"], "#fff3c4")}</g>
+          <g class="par-b">${row(5, 8, -100, 190, 1420, 300, ["#c97a4a", "#b86d40", "#d08653"], "#ffd36b")}</g>
+          <path d="M0 520 Q300 600 600 520 T1200 540" stroke="#1a0b02" stroke-width="5" fill="none"/><path d="M0 600 Q300 680 600 600 T1200 620" stroke="#1a0b02" stroke-width="4" fill="none"/>
+          <g>${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<path d="M${100 + i * 150} 560 l30 0 l-15 50Z" fill="${["#ff3b3b", "#ffc94d", "#2fbf71"][i % 3]}" stroke="#1a0b02" stroke-width="3"/>`).join("")}</g>
+          <rect y="1420" width="1200" height="620" fill="#5b3a29"/><rect y="1410" width="1200" height="24" fill="#8a5a3b"/>`,
+        shop: `<rect width="1200" height="2040" fill="#f2d9a7"/><rect y="1390" width="1200" height="650" fill="#7a4a2a"/><rect y="1370" width="1200" height="40" fill="#a8683a" stroke="#1a0b02" stroke-width="4"/>
+          ${[560, 780, 1000].map((y) => `<rect x="60" y="${y}" width="1080" height="22" fill="#8a5a3b" stroke="#1a0b02" stroke-width="4"/>${Array.from({ length: 9 }, (_, i) => `<rect x="${90 + i * 118}" y="${y - 120}" width="86" height="120" rx="14" fill="${["#ff7a59", "#ffc94d", "#7bd88f", "#8fd3ff", "#d79aff"][i % 5]}" stroke="#1a0b02" stroke-width="4"/><rect x="${100 + i * 118}" y="${y - 150}" width="66" height="30" rx="6" fill="#fff" stroke="#1a0b02" stroke-width="3"/>`).join("")}`).join("")}
+          <circle cx="600" cy="140" r="520" fill="#fff6c8" opacity=".35"/><path d="M600 0 V120" stroke="#1a0b02" stroke-width="5"/><path d="M540 190 Q600 90 660 190Z" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/>`,
+        night: `<defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1030"/><stop offset="1" stop-color="#3a2a7a"/></linearGradient></defs>
+          <rect width="1200" height="2040" fill="url(#g3)"/>${stars(70)}<circle cx="900" cy="400" r="110" fill="#fff6c8"/><circle cx="940" cy="380" r="100" fill="#0b1030" opacity=".18"/>
+          <g class="par-a">${row(2, 9, -60, 150, 1400, 520, ["#1b1b4a", "#222258", "#161640"], "#ffd36b")}</g>
+          <rect y="1400" width="1200" height="640" fill="#14102e"/>`,
+        skyline: `<defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5e7e"/><stop offset=".5" stop-color="#ffb36b"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient></defs>
+          <rect width="1200" height="2040" fill="url(#g4)"/><circle cx="300" cy="700" r="200" fill="#fff3c4"/>
+          <g class="par-a">${row(4, 10, -50, 110, 1400, 600, ["#4a2f5a", "#3a2a4a", "#5a3a6a"], "#ffd36b")}</g><g class="par-b">${row(9, 8, -60, 150, 1440, 360, ["#2d1f3d", "#35254a"], "#ffe08a")}</g>
+          <rect y="1440" width="1200" height="600" fill="#2a1b3a"/>`,
+        shutter: `<defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c6a78"/><stop offset="1" stop-color="#aab4be"/></linearGradient></defs>
+          <rect width="1200" height="2040" fill="url(#g5)"/><g class="par-a">${row(6, 8, -60, 190, 1400, 420, ["#7a8794", "#6c7a89", "#8a97a3"], null)}</g>
+          <rect x="140" y="840" width="920" height="560" fill="#8a97a3" stroke="#1a0b02" stroke-width="6"/>${Array.from({ length: 14 }, (_, i) => `<rect x="150" y="${850 + i * 39}" width="900" height="30" fill="#6f7c88" stroke="#1a0b02" stroke-width="3"/>`).join("")}
+          <rect x="560" y="1330" width="80" height="60" rx="8" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/><path d="M580 1330 V1290 Q600 1260 620 1290 V1330" fill="none" stroke="#1a0b02" stroke-width="8"/>
+          <rect y="1400" width="1200" height="640" fill="#4a5662"/><g id="rain">${Array.from({ length: 60 }, (_, i) => `<line x1="${(i * 97) % 1200}" y1="${(i * 61) % 800}" x2="${((i * 97) % 1200) - 30}" y2="${((i * 61) % 800) + 90}" stroke="#d6e4f0" stroke-width="4" opacity=".7"/>`).join("")}</g>`,
+      };
+      const bgw = document.getElementById("bgwrap");
+      Object.keys(BG).forEach((k) => { bgw.insertAdjacentHTML("beforeend", `<svg id="bg-${k}" class="abs bg" viewBox="0 0 1200 2040">${BG[k]}</svg>`); });
+
+      // ---------- Props ----------
+      const PR = {
+        bucket: `<svg viewBox="0 0 200 200"><path d="M30 80 L50 180 H150 L170 80Z" fill="#e84a4a" stroke="#1a0b02" stroke-width="6"/><ellipse cx="100" cy="80" rx="70" ry="16" fill="#ff7a7a" stroke="#1a0b02" stroke-width="6"/><circle cx="70" cy="70" r="14" fill="#fff6e0" stroke="#1a0b02" stroke-width="4"/><circle cx="105" cy="64" r="14" fill="#fff6e0" stroke="#1a0b02" stroke-width="4"/><circle cx="135" cy="72" r="14" fill="#fff6e0" stroke="#1a0b02" stroke-width="4"/><path d="M36 76 Q100 -20 164 76" fill="none" stroke="#1a0b02" stroke-width="6"/></svg>`,
+        tray: `<svg viewBox="0 0 200 200"><ellipse cx="100" cy="140" rx="90" ry="28" fill="#ffc94d" stroke="#1a0b02" stroke-width="6"/><circle cx="55" cy="120" r="20" fill="#ff7a59" stroke="#1a0b02" stroke-width="5"/><circle cx="100" cy="112" r="20" fill="#fff6e0" stroke="#1a0b02" stroke-width="5"/><circle cx="145" cy="120" r="20" fill="#7bd88f" stroke="#1a0b02" stroke-width="5"/><circle cx="78" cy="98" r="18" fill="#d79aff" stroke="#1a0b02" stroke-width="5"/><circle cx="125" cy="96" r="18" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/></svg>`,
+        coins: `<svg viewBox="0 0 200 200">${[0, 1, 2, 3, 4].map((i) => `<ellipse cx="100" cy="${170 - i * 24}" rx="64" ry="20" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/>`).join("")}<text x="100" y="64" text-anchor="middle" font-size="60" font-weight="900" fill="#1a0b02">₹</text></svg>`,
+        bhujia: `<svg viewBox="0 0 200 200"><ellipse cx="100" cy="150" rx="88" ry="26" fill="#fff6e0" stroke="#1a0b02" stroke-width="6"/>${Array.from({ length: 16 }, (_, i) => `<path d="M${30 + i * 9} ${130 - (i % 4) * 14} q14 -30 28 0 t28 -6" fill="none" stroke="#f0a41a" stroke-width="7" stroke-linecap="round"/>`).join("")}</svg>`,
+        shop: `<svg viewBox="0 0 200 200"><rect x="30" y="80" width="140" height="100" fill="#fff6e0" stroke="#1a0b02" stroke-width="6"/><path d="M20 80 L40 40 H160 L180 80Z" fill="#e84a4a" stroke="#1a0b02" stroke-width="6"/><path d="M50 40 L44 80 M80 40 L76 80 M110 40 L110 80 M140 40 L144 80" stroke="#fff" stroke-width="8"/><rect x="80" y="110" width="40" height="70" fill="#8a5a3b" stroke="#1a0b02" stroke-width="5"/><rect x="40" y="96" width="30" height="30" fill="#8fd3ff" stroke="#1a0b02" stroke-width="4"/><rect x="130" y="96" width="30" height="30" fill="#8fd3ff" stroke="#1a0b02" stroke-width="4"/></svg>`,
+        truck: `<svg viewBox="0 0 200 200"><rect x="14" y="70" width="110" height="80" fill="#ffc94d" stroke="#1a0b02" stroke-width="6"/><path d="M124 90 H164 L186 120 V150 H124Z" fill="#e84a4a" stroke="#1a0b02" stroke-width="6"/><circle cx="56" cy="160" r="20" fill="#333" stroke="#1a0b02" stroke-width="5"/><circle cx="154" cy="160" r="20" fill="#333" stroke="#1a0b02" stroke-width="5"/><rect x="136" y="98" width="28" height="20" fill="#8fd3ff" stroke="#1a0b02" stroke-width="3"/></svg>`,
+        clock: `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="#fff6e0" stroke="#1a0b02" stroke-width="8"/><path d="M100 100 V48 M100 100 L136 120" stroke="#1a0b02" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="100" r="8" fill="#e84a4a"/>${[0, 1, 2, 3].map((i) => `<circle cx="${100 + 64 * Math.sin((i * Math.PI) / 2)}" cy="${100 - 64 * Math.cos((i * Math.PI) / 2)}" r="5" fill="#1a0b02"/>`).join("")}</svg>`,
+        bell: `<svg viewBox="0 0 200 200"><path d="M40 140 Q40 50 100 40 Q160 50 160 140 Z" fill="#ffc94d" stroke="#1a0b02" stroke-width="7"/><rect x="30" y="136" width="140" height="18" rx="9" fill="#e8a81a" stroke="#1a0b02" stroke-width="6"/><circle cx="100" cy="170" r="14" fill="#e8a81a" stroke="#1a0b02" stroke-width="5"/><circle cx="100" cy="34" r="10" fill="#e8a81a" stroke="#1a0b02" stroke-width="5"/></svg>`,
+        crown: `<svg viewBox="0 0 200 200"><path d="M30 150 L20 60 L65 100 L100 40 L135 100 L180 60 L170 150Z" fill="#ffc94d" stroke="#1a0b02" stroke-width="7"/><rect x="30" y="150" width="140" height="22" fill="#e8a81a" stroke="#1a0b02" stroke-width="6"/><circle cx="100" cy="120" r="12" fill="#e84a4a" stroke="#1a0b02" stroke-width="4"/><circle cx="62" cy="130" r="8" fill="#2fbf71" stroke="#1a0b02" stroke-width="3"/><circle cx="138" cy="130" r="8" fill="#8fd3ff" stroke="#1a0b02" stroke-width="3"/></svg>`,
+        shutter: `<svg viewBox="0 0 200 200"><rect x="20" y="30" width="160" height="150" fill="#8a97a3" stroke="#1a0b02" stroke-width="7"/>${Array.from({ length: 6 }, (_, i) => `<rect x="26" y="${36 + i * 24}" width="148" height="18" fill="#6f7c88" stroke="#1a0b02" stroke-width="3"/>`).join("")}<rect x="80" y="130" width="40" height="40" rx="6" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/><path d="M90 130 V112 Q100 96 110 112 V130" fill="none" stroke="#1a0b02" stroke-width="7"/></svg>`,
+        chart: `<svg viewBox="0 0 200 200"><rect x="26" y="120" width="30" height="50" fill="#7bd88f" stroke="#1a0b02" stroke-width="5"/><rect x="68" y="92" width="30" height="78" fill="#7bd88f" stroke="#1a0b02" stroke-width="5"/><rect x="110" y="62" width="30" height="108" fill="#7bd88f" stroke="#1a0b02" stroke-width="5"/><rect x="152" y="30" width="30" height="140" fill="#2fbf71" stroke="#1a0b02" stroke-width="5"/><path d="M26 96 L84 66 L124 44 L176 12" fill="none" stroke="#e84a4a" stroke-width="8" stroke-linecap="round"/></svg>`,
+        rupee: `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="82" fill="#ffc94d" stroke="#1a0b02" stroke-width="8"/><circle cx="100" cy="100" r="64" fill="none" stroke="#e8a81a" stroke-width="6"/><text x="100" y="128" text-anchor="middle" font-size="96" font-weight="900" fill="#1a0b02">₹</text></svg>`,
+        paper: `<svg viewBox="0 0 200 200"><rect x="30" y="20" width="140" height="170" fill="#fff6e0" stroke="#1a0b02" stroke-width="6"/><rect x="44" y="34" width="112" height="26" fill="#1a0b02"/>${[0, 1, 2, 3, 4].map((i) => `<rect x="44" y="${76 + i * 22}" width="${i % 2 ? 90 : 112}" height="10" fill="#8a7a6a"/>`).join("")}</svg>`,
+        family: `<svg viewBox="0 0 200 200">${[0, 1, 2, 3, 4, 5, 6].map((i) => `<g transform="translate(${14 + i * 25} ${150 - i * 10}) scale(${.6 + i * .08})"><circle cx="0" cy="-30" r="14" fill="#d79a68" stroke="#1a0b02" stroke-width="5"/><path d="M-16 40 L-12 -12 H12 L16 40Z" fill="${["#c0262d", "#fff6e0", "#ffc94d", "#2fbf71", "#8fd3ff", "#d79aff", "#ff7a59"][i]}" stroke="#1a0b02" stroke-width="5"/></g>`).join("")}</svg>`,
+        elephant: `<svg viewBox="0 0 200 200"><ellipse cx="90" cy="110" rx="70" ry="52" fill="#aab4be" stroke="#1a0b02" stroke-width="7"/><circle cx="150" cy="84" r="34" fill="#aab4be" stroke="#1a0b02" stroke-width="7"/><path d="M168 96 Q196 120 176 170" fill="none" stroke="#1a0b02" stroke-width="22" stroke-linecap="round"/><path d="M168 96 Q196 120 176 170" fill="none" stroke="#aab4be" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="76" rx="16" ry="24" fill="#8a97a3" stroke="#1a0b02" stroke-width="5"/><circle cx="154" cy="78" r="5" fill="#1a0b02"/><rect x="44" y="150" width="22" height="40" fill="#aab4be" stroke="#1a0b02" stroke-width="6"/><rect x="104" y="150" width="22" height="40" fill="#aab4be" stroke="#1a0b02" stroke-width="6"/></svg>`,
+        sweet: `<svg viewBox="0 0 200 200"><path d="M30 130 L100 50 L170 130 L100 170Z" fill="#fff6e0" stroke="#1a0b02" stroke-width="7"/><path d="M60 128 L100 84 L140 128 L100 150Z" fill="#ffc94d" stroke="#1a0b02" stroke-width="5"/><circle cx="100" cy="108" r="9" fill="#2fbf71" stroke="#1a0b02" stroke-width="3"/></svg>`,
+      };
+      document.querySelectorAll(".prop").forEach((el) => { el.outerHTML = PR[el.dataset.p] || ""; });
+
+      // ---------- Speed lines (radial) ----------
+      const sp = document.getElementById("speed");
+      let sl = "";
+      for (let i = 0; i < 90; i++) { const a = (i / 90) * Math.PI * 2, r1 = 380 + ((i * 53) % 180), r2 = 1400; sl += `<line x1="${Math.cos(a) * r1}" y1="${Math.sin(a) * r1}" x2="${Math.cos(a) * r2}" y2="${Math.sin(a) * r2}" stroke="#fff" stroke-width="${3 + (i % 5) * 2}" opacity="${0.35 + (i % 4) * 0.12}"/>`; }
+      sp.innerHTML = sl;
+
+      // ---------- Timeline ----------
+      const pop = (sel, t, d = 0.3) => tl.fromTo(sel, { opacity: 0, y: 40, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: d, ease: "back.out(1.7)" }, t);
+      const stamp = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 2.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.28, ease: "power4.out" }, t);
+      const first = D[0];
+      tl.set(".bg", { opacity: 0 }, 0);
+      const EXS = ["#ex-neutral", "#ex-shock", "#ex-smile", "#ex-sad", "#ex-fire"];
+      const pat = [1, 0.35, 0.8, 0.25, 1, 0.5, 0.7, 0.2];
+      tl.set("#arm", { svgOrigin: "300 352", rotation: 20 }, 0);
+      tl.set("#mouth", { svgOrigin: "210 282", scaleY: 0.12 }, 0);
+      tl.set("#lid", { svgOrigin: "210 158", scaleY: 0 }, 0);
+      tl.set("#pres", { transformOrigin: "50% 100%" }, 0);
+      tl.fromTo("#headline", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.6)" }, 0.05);
+
+      let prevBg = null;
+      D.forEach((b, i) => {
+        const t = b.start, e = b.end, bgid = "#bg-" + b.bg;
+        // background crossfade + slow camera push
+        tl.set(bgid, { opacity: 1 }, t);
+        if (prevBg && prevBg !== bgid) tl.set(prevBg, { opacity: 0 }, t + 0.2);
+        tl.fromTo(bgid, { opacity: i ? 0 : 1 }, { opacity: 1, duration: 0.25 }, t);
+        prevBg = bgid;
+        const dir = i % 2 ? 1 : -1;
+        tl.fromTo("#bgwrap", { scale: 1.0, x: 0 }, { scale: 1.1, x: dir * 28, duration: Math.max(1, e - t + 0.2), ease: "none" }, t);
+        // expression
+        tl.set(EXS, { opacity: 0 }, t);
+        tl.set("#ex-" + (b.expr || "neutral"), { opacity: 1 }, t);
+        // gesture
+        tl.to("#arm", { rotation: b.point ? -35 : 20, duration: 0.3, ease: "power2.out" }, t + 0.1);
+        // talking mouth
+        let k = 0;
+        for (let x = t; x < e; x += 0.13) { tl.set("#mouth", { scaleY: pat[k % pat.length] }, +x.toFixed(2)); k++; }
+        tl.set("#mouth", { scaleY: 0.12 }, e);
+        // fx
+        if (b.fx && b.fx.includes("impact")) {
+          tl.fromTo("#flash", { opacity: 0.95 }, { opacity: 0, duration: 0.35, ease: "power2.out" }, t);
+          tl.fromTo("#bgwrap", { scale: 1.22 }, { scale: 1.06, duration: 0.45, ease: "power3.out" }, t);
+          tl.fromTo("#pres", { scale: 1.12 }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, t);
+        }
+        if (b.fx && b.fx.includes("speed")) {
+          tl.fromTo("#speed", { opacity: 0, rotation: 0 }, { opacity: 1, rotation: 14, duration: Math.min(1.6, e - t), ease: "none" }, t);
+          tl.to("#speed", { opacity: 0, duration: 0.2 }, Math.min(e, t + 1.6));
+        }
+        // captions, overlays, years (written in HTML; just animate entrances)
+        pop("#c" + i, t, 0.25);
+        const ov = document.getElementById("o" + i);
+        if (ov) {
+          const ps = ov.querySelectorAll(".props svg");
+          ps.forEach((p, j) => tl.fromTo(p, { opacity: 0, y: 70, scale: 0.4, rotation: j % 2 ? 12 : -12 }, { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.9)" }, t + 0.15 + j * 0.18));
+          ps.forEach((p, j) => tl.to(p, { y: -8, duration: 0.9, yoyo: true, repeat: Math.max(1, Math.floor((e - t) / 0.9)), ease: "sine.inOut" }, t + 0.8 + j * 0.1));
+          const bg = ov.querySelector(".big");
+          if (bg) stamp(bg, t + 0.35);
+        }
+        const yr = document.getElementById("y" + i);
+        if (yr) stamp("#y" + i, t + 0.3);
+      });
+      // blinks
+      for (let x = 2.4; x < TOT; x += 3.1) { tl.set("#lid", { scaleY: 1, opacity: 1 }, +x.toFixed(2)); tl.set("#lid", { scaleY: 0, opacity: 0 }, +(x + 0.12).toFixed(2)); }
+      // idle bob
+      tl.to("#pres", { y: -8, duration: 0.9, yoyo: true, repeat: Math.ceil(TOT / 0.9), ease: "sine.inOut" }, 0);
+      // star twinkle + rain drift
+      tl.to(".star", { opacity: 0.2, duration: 0.8, yoyo: true, repeat: Math.ceil(TOT / 0.8), ease: "sine.inOut", stagger: 0.07 }, 0);
+      tl.to("#rain", { y: 160, duration: 0.5, repeat: Math.ceil(TOT / 0.5), ease: "none" }, 0);
+      tl.to(".par-a", { x: -120, duration: TOT, ease: "none" }, 0);
+      tl.to(".par-b", { x: -260, duration: TOT, ease: "none" }, 0);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

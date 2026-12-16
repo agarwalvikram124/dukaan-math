@@ -1,0 +1,106 @@
+{
+  "id": "story-03-haldirams",
+  "headline": "He changed ONE ingredient. India still eats it.",
+  "voice": "am_adam",
+  "title": "He changed ONE ingredient. India still eats it. | Haldiram's story",
+  "beats": [
+    {
+      "say": "In 1937, a shopkeeper in Bikaner changed one ingredient in his snack. Today it is sold all over India.",
+      "cap": "One ingredient changed everything",
+      "bg": "fort",
+      "expr": "shock",
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "1937",
+      "props": [
+        "shop"
+      ]
+    },
+    {
+      "say": "His name was Ganga Bishan Agarwal. His family called him Haldiram.",
+      "cap": "Ganga Bishan Agarwal, called Haldiram",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "tray"
+      ]
+    },
+    {
+      "say": "Bikaner already had bhujia, a crunchy snack that was usually made with chickpea flour.",
+      "cap": "Bhujia: usually chickpea flour",
+      "bg": "street",
+      "expr": "neutral",
+      "props": [
+        "bhujia"
+      ]
+    },
+    {
+      "say": "Most accounts say he switched to moth bean flour, a hardy desert bean. That gave his bhujia its own taste.",
+      "cap": "The switch: moth bean flour",
+      "bg": "shop",
+      "expr": "fire",
+      "fx": [
+        "impact"
+      ],
+      "props": [
+        "bhujia",
+        "sweet"
+      ],
+      "big": "MOTH BEAN"
+    },
+    {
+      "say": "Think about the maths. A local desert bean, a taste nobody else sold, and a name people could trust.",
+      "cap": "Local bean + unique taste + trusted name",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "coins"
+      ]
+    },
+    {
+      "say": "Later the family took the business beyond Bikaner, to cities like Kolkata and Nagpur.",
+      "cap": "Beyond Bikaner: Kolkata, Nagpur",
+      "bg": "street",
+      "expr": "neutral",
+      "props": [
+        "truck"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "Family members went on to build other brands too, like Bikaji.",
+      "cap": "The family built more brands",
+      "bg": "skyline",
+      "expr": "shock",
+      "props": [
+        "family"
+      ]
+    },
+    {
+      "say": "The lesson? One small difference, repeated every single day, can beat a big idea nobody can taste.",
+      "cap": "Small difference, repeated daily",
+      "bg": "skyline",
+      "expr": "fire",
+      "fx": [
+        "impact"
+      ],
+      "props": [
+        "chart"
+      ]
+    },
+    {
+      "say": "Which lalaji story next? Ghantewala, or the bucket seller who built Bikanervala? Comment below!",
+      "cap": "Which lalaji story next? Comment!",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

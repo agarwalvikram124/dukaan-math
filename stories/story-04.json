@@ -1,0 +1,17 @@
+{
+  "id": "story-04-bikanervala",
+  "headline": "He sold sweets from a BUCKET. He built a ₹1,300 crore company.",
+  "voice": "am_adam",
+  "title": "He sold sweets from a bucket and built a ₹1,300 crore company | Bikanervala",
+  "beats": [
+    { "say": "He sold bhujia and rasgulla from a bucket on the streets of Old Delhi. When he died in 2023, reports put his group at about thirteen hundred crore rupees.", "cap": "A bucket... to ₹1,300 crore", "bg": "street", "expr": "shock", "fx": ["impact", "speed"], "props": ["bucket", "rupee"], "big": "₹1,300 CR" },
+    { "say": "Meet Lala Kedarnath Aggarwal, from a family with a sweet shop in Bikaner.", "cap": "Lala Kedarnath Aggarwal", "bg": "shop", "expr": "smile", "props": ["shop"] },
+    { "say": "In the early 1950s, he and his brother Satyanarayan moved to Old Delhi to start fresh.", "cap": "1950s: Bikaner to Old Delhi", "bg": "fort", "expr": "fire", "fx": ["speed"], "props": ["truck"], "year": "1950s" },
+    { "say": "They sold bhujia and rasgulla out of buckets on the street. Reports say it was hard going at first.", "cap": "Buckets on the street. Hard going.", "bg": "street", "expr": "sad", "props": ["bucket", "sweet"] },
+    { "say": "Then they set up a stall in Chandni Chowk, one of the oldest markets in Delhi.", "cap": "A stall in Chandni Chowk", "bg": "street", "expr": "smile", "fx": ["impact"], "props": ["tray"], "big": "STALL" },
+    { "say": "In 1965, a son joined to help the brand grow across Delhi and beyond.", "cap": "1965: the next generation joins", "bg": "night", "expr": "neutral", "props": ["family"], "year": "1965" },
+    { "say": "Reports say there are now over forty Bikanervala outlets in Delhi NCR, plus shops in the UAE and Nepal.", "cap": "40+ outlets in Delhi NCR, plus UAE and Nepal", "bg": "skyline", "expr": "shock", "fx": ["speed"], "props": ["shop", "chart"] },
+    { "say": "The lesson? Start with what you know. Sell it where people already walk. And keep showing up.", "cap": "Start small. Keep showing up.", "bg": "skyline", "expr": "fire", "fx": ["impact"], "props": ["coins"] },
+    { "say": "Which lalaji story next? Ghantewala, the Delhi shop that lasted over two hundred years? Comment below!", "cap": "Next: Ghantewala? Comment!", "bg": "night", "expr": "smile", "props": ["bell", "crown"] }
+  ]
+}

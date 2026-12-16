@@ -1,0 +1,17 @@
+{
+  "id": "story-05-ghantewala",
+  "headline": "This Delhi sweet shop lasted 225 years. Then it SHUT. Why?",
+  "voice": "am_adam",
+  "title": "This Delhi sweet shop lasted 225 years. Then it shut. | Ghantewala",
+  "beats": [
+    { "say": "This sweet shop in Old Delhi served customers for over two hundred and twenty five years. Then in 2015, it shut its doors. Why?", "cap": "225 years... then it shut. Why?", "bg": "shutter", "expr": "shock", "fx": ["impact", "speed"], "props": ["shutter", "clock"], "big": "225 YEARS" },
+    { "say": "It began in 1790, when Lala Sukh Lal Jain came to Delhi from Rajasthan.", "cap": "1790: Lala Sukh Lal Jain", "bg": "fort", "expr": "smile", "props": ["crown"], "year": "1790" },
+    { "say": "He started by selling mishri mawa, a Rajasthani sweet.", "cap": "Mishri mawa, a Rajasthani sweet", "bg": "street", "expr": "neutral", "props": ["tray"] },
+    { "say": "Why the name Ghantewala? Nobody agrees. One story says he rang a bell to sell. Another says an emperor's elephant loved his sweets.", "cap": "The name? Bell... or elephant?", "bg": "fort", "expr": "shock", "props": ["bell", "elephant"], "fx": ["speed"] },
+    { "say": "A 1912 Delhi gazetteer praised the shop's sweets. Seven generations of the family ran it.", "cap": "Praised in 1912. Seven generations.", "bg": "shop", "expr": "smile", "props": ["paper", "family"], "year": "1912" },
+    { "say": "But in July 2015, the shop shut down. Reports blamed falling sales and legal trouble with pollution authorities.", "cap": "2015: falling sales + legal trouble", "bg": "shutter", "expr": "sad", "fx": ["impact"], "props": ["shutter"], "big": "SHUT", "year": "2015" },
+    { "say": "Then, after almost a decade, it reopened, run by a young eighth generation owner, Aryan Jain.", "cap": "Reopened after nearly a decade", "bg": "night", "expr": "fire", "fx": ["impact", "speed"], "props": ["shop", "sweet"], "big": "REOPENED" },
+    { "say": "The lesson? An old recipe is not enough. Old shops also have to keep up with rules, costs and customers.", "cap": "Old recipe is not enough", "bg": "skyline", "expr": "fire", "props": ["chart"] },
+    { "say": "Which lalaji story next? Comment below, and follow Dukaan Math!", "cap": "Which story next? Comment!", "bg": "night", "expr": "smile", "props": ["bell", "bucket"] }
+  ]
+}

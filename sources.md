@@ -28,3 +28,29 @@ Not counted: rent, labour, licence, wastage. 300 cups/day is an assumed volume (
 | Frying oil | Rs 3 | deep frying; oil absorbed and topped up, edible oil ~Rs 130-160/litre | Consumer Affairs price monitoring |
 
 Not counted: rent, labour, licence, wastage. 150 samosas/day is an assumed volume; monthly figure assumes 30 days. Figures were not verified against live prices.
+
+---
+
+# Lalaji story videos (story-03, 04, 05) — facts come from public reports; accounts differ in details
+
+## story-03 Haldiram's
+- 1937 founding in Bikaner by Ganga Bishan Agarwal ("Haldiram"); moth bean flour instead of chickpea flour; expansion to Kolkata and Nagpur; family members later built other brands (e.g. Bikaji).
+- https://en.wikipedia.org/wiki/Ganga_Bhishen_Agarwal
+- https://en.wikipedia.org/wiki/Haldiram%27s
+- https://www.business-standard.com/companies/news/from-bikaneri-bhujia-to-india-s-top-snack-empire-the-haldiram-s-story-123090700593_1.html
+- Caveat: some sources give other founding years (1919, 1941) and disagree on moth vs moong; the video uses "most accounts say".
+
+## story-04 Bikanervala
+- Lala Kedarnath Aggarwal and brother Satyanarayan moved from Bikaner to Old Delhi in the early 1950s; sold bhujia and rasgulla from buckets; stall in Chandni Chowk; son joined 1965; 40+ Delhi NCR outlets plus UAE and Nepal (reports); died Nov 2023 aged 86, group reported at ~Rs 1,300 crore.
+- https://www.tribuneindia.com/news/business/bikanervala-chairman-kedarnath-aggarwal-once-a-street-vendor-dies-at-86-562023
+- https://yourstory.com/smbstory/bikanervala-delhi-chandni-chowk-bikano-fmcg-haldirams-bikaji
+- https://india.entrepreneur.com/growth-strategies/savoring-the-sweet-taste-of-success/283853
+- Caveat: Rs 1,300 crore is a media-reported figure (turnover vs net worth is described inconsistently); outlet counts are dated.
+
+## story-05 Ghantewala
+- Founded 1790 by Lala Sukh Lal Jain from Rajasthan; mishri mawa; name origin is legend (bell / emperor's elephant); 1912 Delhi Gazetteer praise; seven generations; closed July 2015 (falling sales, legal issues with pollution authorities); reopened after nearly a decade under eighth-generation Aryan Jain (reopening date differs by source).
+- https://en.wikipedia.org/wiki/Ghantewala
+- https://qz.com/india/444639/a-centuries-old-delhi-sweet-shop-beloved-by-emperors-and-commoners-has-shut-down
+- https://theprint.in/india/yesterday-once-more-dilli-6s-mughal-era-sweet-shop-ghantewala-reopens-with-much-fanfare/2229394
+
+Visuals are original animated illustrations, not real footage or likenesses.

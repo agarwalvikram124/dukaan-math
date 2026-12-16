@@ -27,3 +27,12 @@ Examples: `data/video-01.json` (chai), `data/video-02.json` (samosa). Finished v
 - `data/`, `output/`, `sources.md`, `script-01.md`
 
 Cost figures are rounded estimates, not audited; see `sources.md`.
+
+## Lalaji story format (anime-inspired)
+
+`node pipeline/build-story.mjs stories/<id>.json` renders a 9:16 story Short: vector anime-style scenes
+(cel outlines, speed lines, impact flashes, camera push), an expressive lalaji character, and a local
+Kokoro voice. Facts come from public reports and are listed with caveats in `sources.md`.
+Visuals are original illustrations, not real footage or real people.
+
+Ideas queue for future episodes: Parle-G, Amul, Nirula's, Karim's, Kwality Walls, Pandit Ji ki chai.
