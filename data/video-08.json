@@ -1,0 +1,68 @@
+{
+  "id": "video-08",
+  "item": "kulfi",
+  "price": 30,
+  "hook": {
+    "say": "Why does a thirty rupee kulfi make just seven rupees? Boiling the milk costs more than you think.",
+    "cap": "Why does a ₹30 kulfi make just ₹7?",
+    "headline": "The ₹30 kulfi's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    3,
+    11,
+    14
+  ],
+  "costs": [
+    {
+      "name": "Thick milk",
+      "amount": 11,
+      "say": "The milk, eleven rupees.",
+      "cap": "Milk: ₹11"
+    },
+    {
+      "name": "Sugar + nuts",
+      "amount": 4,
+      "say": "Sugar and nuts, four rupees.",
+      "cap": "Sugar + nuts: ₹4"
+    },
+    {
+      "name": "Fuel to boil milk",
+      "amount": 3,
+      "say": "The fuel to boil the milk for hours, three rupees. As much as the ice!",
+      "cap": "THE SURPRISE: boiling ₹3"
+    },
+    {
+      "name": "Ice + salt",
+      "amount": 3,
+      "say": "Ice and salt to freeze it, three rupees.",
+      "cap": "Ice + salt: ₹3"
+    },
+    {
+      "name": "Stick + cup",
+      "amount": 2,
+      "say": "And the stick and cup, two rupees.",
+      "cap": "Stick: ₹2"
+    }
+  ],
+  "cupsPerDay": 150,
+  "unitPlural": "kulfis",
+  "title": "Why does a ₹30 kulfi make just ₹7? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "story-10-dabbawala",
+  "headline": "100 men. 1890. Still delivering lunch.",
+  "voice": "am_adam",
+  "title": "100 men, 1890, still delivering lunch | Mumbai Dabbawalas",
+  "beats": [
+    {
+      "say": "Every day, men in Mumbai deliver lunch to offices, and have done so for over a century.",
+      "cap": "Lunch, delivered. For 130 years.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "bucket",
+        "clock"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "DABBAWALA"
+    },
+    {
+      "say": "Most accounts say Mahadeo Havaji Bachche started it in 1890, with about a hundred men.",
+      "cap": "1890: about 100 men",
+      "bg": "street",
+      "expr": "smile",
+      "props": [
+        "family",
+        "paper"
+      ],
+      "year": "1890"
+    },
+    {
+      "say": "The legend says a Parsi banker wanted home cooked food at his office. That part is a story, not a record.",
+      "cap": "Home food at the office",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "bucket",
+        "shop"
+      ]
+    },
+    {
+      "say": "Boxes get picked up from homes, passed between runners, and carried by train and cycle.",
+      "cap": "Home to office, hand to hand",
+      "bg": "night",
+      "expr": "fire",
+      "props": [
+        "clock",
+        "shutter"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "Simple codes marked on each box tell the next runner where it goes.",
+      "cap": "Simple codes on every box",
+      "bg": "shop",
+      "expr": "shock",
+      "props": [
+        "paper",
+        "chart"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "CODES"
+    },
+    {
+      "say": "In the 1950s, they organised as a charity trust. A commercial arm followed in 1968.",
+      "cap": "1950s trust, 1968 association",
+      "bg": "skyline",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "Reports say they deliver around two lakh meals a day.",
+      "cap": "About 2 lakh meals a day",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "2 LAKH"
+    },
+    {
+      "say": "The lesson? A simple system, done every day, beats fancy tech. Which lalaji story next? Comment below!",
+      "cap": "Simple system. Every single day.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

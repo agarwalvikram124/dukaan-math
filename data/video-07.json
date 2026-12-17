@@ -1,0 +1,68 @@
+{
+  "id": "video-07",
+  "item": "masala dosa",
+  "price": 60,
+  "hook": {
+    "say": "Why does a sixty rupee masala dosa make just twenty five rupees? The batter is the cheap part.",
+    "cap": "Why does a ₹60 masala dosa make just ₹25?",
+    "headline": "The ₹60 dosa's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    8,
+    9,
+    12
+  ],
+  "costs": [
+    {
+      "name": "Dosa batter",
+      "amount": 8,
+      "say": "The batter, only eight rupees.",
+      "cap": "Batter: ₹8"
+    },
+    {
+      "name": "Potato masala",
+      "amount": 8,
+      "say": "Potato masala, eight rupees.",
+      "cap": "Masala: ₹8"
+    },
+    {
+      "name": "Chutney + sambar",
+      "amount": 9,
+      "say": "The chutney and sambar cost nine rupees. More than the dosa itself!",
+      "cap": "THE SURPRISE: sides ₹9"
+    },
+    {
+      "name": "Oil + ghee",
+      "amount": 6,
+      "say": "Oil and ghee, six rupees.",
+      "cap": "Oil: ₹6"
+    },
+    {
+      "name": "Gas + plate",
+      "amount": 4,
+      "say": "Gas and plate, four rupees.",
+      "cap": "Gas + plate: ₹4"
+    }
+  ],
+  "cupsPerDay": 120,
+  "unitPlural": "dosas",
+  "title": "Why does a ₹60 masala dosa make just ₹25? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

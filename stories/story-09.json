@@ -1,0 +1,101 @@
+{
+  "id": "story-09-karims",
+  "headline": "He fed royal food to ordinary people.",
+  "voice": "am_adam",
+  "title": "He fed royal food to ordinary people | Karim's",
+  "beats": [
+    {
+      "say": "In Old Delhi, one family has served royal food to ordinary people for over a hundred years.",
+      "cap": "Royal food. Ordinary people.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "shop",
+        "bell"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "KARIM'S"
+    },
+    {
+      "say": "Haji Karimuddin opened Karim's near Jama Masjid in 1913. Reports say his family had cooked for the Mughal court.",
+      "cap": "1913: Karim's, near Jama Masjid",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop"
+      ],
+      "year": "1913"
+    },
+    {
+      "say": "Some accounts say he first set up a small stall, selling just two dishes: aloo gosht and dal.",
+      "cap": "A stall. Just two dishes.",
+      "bg": "street",
+      "expr": "smile",
+      "props": [
+        "bucket",
+        "coins"
+      ]
+    },
+    {
+      "say": "His aim, they say, was to serve royal food to the common man.",
+      "cap": "Royal food for the common man",
+      "bg": "night",
+      "expr": "fire",
+      "props": [
+        "bell",
+        "family"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "The recipes passed down through the family, and the original shop in Gali Kababian is still open.",
+      "cap": "Recipes stay in the family",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "paper"
+      ]
+    },
+    {
+      "say": "Today, Karim's has more than fifty outlets in India and the UAE.",
+      "cap": "50+ outlets today",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "shop"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "50+"
+    },
+    {
+      "say": "Sources differ on some details, like which emperor the family served.",
+      "cap": "Some details differ by source",
+      "bg": "night",
+      "expr": "sad",
+      "props": [
+        "paper",
+        "clock"
+      ]
+    },
+    {
+      "say": "The lesson? Keep the recipe. Serve everyone. Which lalaji story next? Comment below!",
+      "cap": "Keep the recipe. Serve everyone.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

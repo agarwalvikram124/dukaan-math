@@ -1,0 +1,68 @@
+{
+  "id": "video-06",
+  "item": "momos",
+  "price": 50,
+  "hook": {
+    "say": "Why does a fifty rupee plate of momos make just seventeen rupees? The filling is not what you think.",
+    "cap": "Why does a ₹50 momo plate make just ₹17?",
+    "headline": "The ₹50 momo plate's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    6,
+    18,
+    33
+  ],
+  "costs": [
+    {
+      "name": "Wrapper (maida)",
+      "amount": 6,
+      "say": "The thin wrapper, six rupees.",
+      "cap": "Wrapper: ₹6"
+    },
+    {
+      "name": "Filling",
+      "amount": 18,
+      "say": "The filling costs eighteen rupees. More than a third of the price!",
+      "cap": "THE SURPRISE: filling ₹18"
+    },
+    {
+      "name": "Red chutney",
+      "amount": 3,
+      "say": "Red chutney, three rupees.",
+      "cap": "Chutney: ₹3"
+    },
+    {
+      "name": "Mayo + sauces",
+      "amount": 3,
+      "say": "Mayo and sauces, three rupees.",
+      "cap": "Sauces: ₹3"
+    },
+    {
+      "name": "Plate + gas",
+      "amount": 3,
+      "say": "And plate and gas, three rupees.",
+      "cap": "Plate + gas: ₹3"
+    }
+  ],
+  "cupsPerDay": 120,
+  "unitPlural": "plates",
+  "title": "Why does a ₹50 momo plate make just ₹17? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

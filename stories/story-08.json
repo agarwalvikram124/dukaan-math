@@ -1,0 +1,106 @@
+{
+  "id": "story-08-amul",
+  "headline": "Farmers fought a big dairy. And won.",
+  "voice": "am_adam",
+  "title": "Farmers fought a big dairy. And won. | Amul",
+  "beats": [
+    {
+      "say": "Farmers in Gujarat took on a big dairy, and won. That fight became Amul.",
+      "cap": "Farmers vs a big dairy",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "bucket",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "AMUL"
+    },
+    {
+      "say": "In the 1940s, farmers in Kaira district sold their milk to one dairy, Polson. Reports say the prices were unfair.",
+      "cap": "One buyer. Unfair prices.",
+      "bg": "street",
+      "expr": "sad",
+      "props": [
+        "bucket",
+        "coins"
+      ]
+    },
+    {
+      "say": "Sardar Vallabhbhai Patel reportedly told them to form their own cooperative.",
+      "cap": "Form your own cooperative",
+      "bg": "night",
+      "expr": "fire",
+      "props": [
+        "paper",
+        "bell"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "In 1946, the Kaira District Cooperative Milk Producers' Union was registered, with Tribhuvandas Patel as its leader.",
+      "cap": "1946: the cooperative begins",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "paper"
+      ],
+      "year": "1946"
+    },
+    {
+      "say": "Around 1950, Verghese Kurien joined to help run the dairy. Sources differ on the exact year.",
+      "cap": "Verghese Kurien joins",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "clock",
+        "chart"
+      ]
+    },
+    {
+      "say": "The farmers owned it. Milk from every village was collected and sold under one brand: Amul.",
+      "cap": "Farmers own it. One brand.",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "family",
+        "bucket"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "OWNED"
+    },
+    {
+      "say": "Today, Amul is one of India's best known dairy brands.",
+      "cap": "One of India's best known brands",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "coins"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "AMUL"
+    },
+    {
+      "say": "The lesson? Together, small producers can beat a giant. Which lalaji story next? Comment below!",
+      "cap": "Together, small beats giant",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

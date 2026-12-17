@@ -1,0 +1,68 @@
+{
+  "id": "video-09",
+  "item": "roasted corn",
+  "price": 30,
+  "hook": {
+    "say": "Why does a thirty rupee roasted corn make just seven rupees? Even the charcoal costs a lot.",
+    "cap": "Why does a ₹30 roasted corn make just ₹7?",
+    "headline": "The ₹30 roasted corn's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    5,
+    12,
+    16
+  ],
+  "costs": [
+    {
+      "name": "Corn cob",
+      "amount": 12,
+      "say": "The corn cob, twelve rupees.",
+      "cap": "Corn: ₹12"
+    },
+    {
+      "name": "Charcoal",
+      "amount": 5,
+      "say": "Charcoal, five rupees. More than the masala and butter!",
+      "cap": "THE SURPRISE: charcoal ₹5"
+    },
+    {
+      "name": "Lemon + masala",
+      "amount": 3,
+      "say": "Lemon and masala, three rupees.",
+      "cap": "Lemon + masala: ₹3"
+    },
+    {
+      "name": "Butter",
+      "amount": 2,
+      "say": "Butter, two rupees.",
+      "cap": "Butter: ₹2"
+    },
+    {
+      "name": "Paper",
+      "amount": 1,
+      "say": "And the paper, one rupee.",
+      "cap": "Paper: ₹1"
+    }
+  ],
+  "cupsPerDay": 100,
+  "unitPlural": "corns",
+  "title": "Why does a ₹30 roasted corn make just ₹7? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "story-11-asianpaints",
+  "headline": "Four friends. One garage. India's paint giant.",
+  "voice": "am_adam",
+  "title": "Four friends, one garage, India's paint giant | Asian Paints",
+  "beats": [
+    {
+      "say": "Four friends started a paint company in a garage. Today, it is India's largest.",
+      "cap": "4 friends. 1 garage.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "shutter",
+        "bucket"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "1 GARAGE"
+    },
+    {
+      "say": "In February 1942, Champaklal Choksey, Chimanlal Choksi, Suryakant Dani and Arvind Vakil started in Girgaon, Mumbai.",
+      "cap": "1942: Girgaon, Mumbai",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "family"
+      ],
+      "year": "1942"
+    },
+    {
+      "say": "The war had stopped paint imports. Buyers only had one Indian brand, or costly foreign ones.",
+      "cap": "Imports stopped. A gap opened.",
+      "bg": "street",
+      "expr": "sad",
+      "props": [
+        "shutter",
+        "coins"
+      ]
+    },
+    {
+      "say": "The four friends saw the gap, and started making paint at home.",
+      "cap": "They saw the gap",
+      "bg": "night",
+      "expr": "fire",
+      "props": [
+        "paper",
+        "bell"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "In 1945, they began selling paint in small, affordable packets instead of big tins.",
+      "cap": "1945: small, cheap packets",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "bucket",
+        "coins"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "SMALL"
+    },
+    {
+      "say": "By 1967, it was the leading paint company in India.",
+      "cap": "1967: number one in India",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "NO. 1"
+    },
+    {
+      "say": "Some details, like the garage rent, differ between sources.",
+      "cap": "Some details differ",
+      "bg": "night",
+      "expr": "sad",
+      "props": [
+        "paper",
+        "clock"
+      ]
+    },
+    {
+      "say": "The lesson? Find the gap, then make it small and cheap. Which lalaji story next? Comment below!",
+      "cap": "Find the gap. Make it small.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

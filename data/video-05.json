@@ -1,0 +1,68 @@
+{
+  "id": "video-05",
+  "item": "sugarcane juice",
+  "price": 20,
+  "hook": {
+    "say": "Why does a twenty rupee glass of sugarcane juice make just five rupees? Hint: it is mostly the cane.",
+    "cap": "Why does a ₹20 sugarcane juice make just ₹5?",
+    "headline": "The ₹20 sugarcane juice's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    5,
+    8,
+    12
+  ],
+  "costs": [
+    {
+      "name": "Sugarcane",
+      "amount": 8,
+      "say": "The sugarcane itself, eight rupees. The biggest cost by far!",
+      "cap": "THE SURPRISE: cane ₹8"
+    },
+    {
+      "name": "Ice",
+      "amount": 2,
+      "say": "Ice, two rupees.",
+      "cap": "Ice: ₹2"
+    },
+    {
+      "name": "Lemon + ginger",
+      "amount": 2,
+      "say": "Lemon and ginger, two rupees.",
+      "cap": "Lemon + ginger: ₹2"
+    },
+    {
+      "name": "Glass + straw",
+      "amount": 2,
+      "say": "Glass and straw, two rupees.",
+      "cap": "Glass: ₹2"
+    },
+    {
+      "name": "Electricity",
+      "amount": 1,
+      "say": "And electricity for the machine, one rupee.",
+      "cap": "Power: ₹1"
+    }
+  ],
+  "cupsPerDay": 250,
+  "unitPlural": "glasses",
+  "title": "Why does a ₹20 sugarcane juice make just ₹5? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

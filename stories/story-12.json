@@ -1,0 +1,106 @@
+{
+  "id": "story-12-nirma",
+  "headline": "He sold washing powder from a bicycle.",
+  "voice": "am_adam",
+  "title": "He sold washing powder from a bicycle | Nirma",
+  "beats": [
+    {
+      "say": "A lab technician sold washing powder door to door on a bicycle. And beat the big brands.",
+      "cap": "Door to door. On a bicycle.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "bucket",
+        "shop"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "NIRMA"
+    },
+    {
+      "say": "In 1969, Karsanbhai Patel started making detergent in his backyard in Ahmedabad.",
+      "cap": "1969: a backyard in Ahmedabad",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "paper"
+      ],
+      "year": "1969"
+    },
+    {
+      "say": "He named it Nirma, after his daughter Nirupama.",
+      "cap": "Named after his daughter",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "family",
+        "bell"
+      ]
+    },
+    {
+      "say": "He cycled through neighbourhoods, selling packets door to door, with a money back promise.",
+      "cap": "Money back promise",
+      "bg": "street",
+      "expr": "fire",
+      "props": [
+        "coins",
+        "bucket"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "The big brands cost several times more. Nirma was far cheaper. Sources differ on the exact prices.",
+      "cap": "Far cheaper. Prices differ.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "coins",
+        "chart"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "CHEAP"
+    },
+    {
+      "say": "Families who could not afford the big brands bought Nirma.",
+      "cap": "Families bought it",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "coins"
+      ]
+    },
+    {
+      "say": "By the 1980s, Nirma was one of the most popular detergents in many parts of India.",
+      "cap": "1980s: a household name",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "HOUSEHOLD"
+    },
+    {
+      "say": "The lesson? Price it for everyone, and everyone buys. Which lalaji story next? Comment below!",
+      "cap": "Price it for everyone.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "bucket"
+      ]
+    }
+  ]
+}

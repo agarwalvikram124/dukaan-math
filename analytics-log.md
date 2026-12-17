@@ -42,3 +42,7 @@ Changes: keep breakdowns 30-40s (vada pav 39s, fine) with "Why does X make just 
 
 ## 2026-12-17 afternoon
 - Vada pav breakdown published 2026-12-17 (link in channel). Godrej story scheduled for 6 PM 2026-12-17. Unattended runs cannot upload (file_upload needs approval): uploads are done in the main chat, scheduled for the 10 AM/6 PM slots.
+
+## 2026-12-17 evening: batch scheduling
+Scheduled in Studio: Dec 18 pani puri + Parle-G; Dec 19 sugarcane + Amul; Dec 20 momos + Karim's; Dec 21 dosa + dabbawalas; Dec 22 kulfi (10 AM). YouTube then hit "Daily upload limit reached" (needs channel verification by the owner, or wait 24h). Still to upload (files ready in build/upload/): story-11-asianpaints (Dec 22 6 PM), video-09 roasted corn (Dec 23 10 AM), story-12-nirma (Dec 23 6 PM). Godrej went public at 6 PM as scheduled.
+Studio quirks: first calendar click only hovers (hover then click); the "Video published" pop-up after Schedule can be wrong, check the Shorts list.

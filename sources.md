@@ -75,3 +75,11 @@ Plate of 6 puris at Rs 30. Costs (puris 7, pani 5, filling 4, chutney+masala 2, 
 
 ## story-07 (Parle-G) - sources
 en.wikipedia.org/wiki/Parle_Products; yourstory.com (Swadeshi movement and Parle-G); thebetterindia.com (Parle-G story). Consistent: 1929, Chauhan family, Vile Parle, Mumbai; biscuits from about 1939. Varies: founder's background. "G = glucose" is stated as "most accounts say".
+
+## Batch of 10 (Dec 19-23) - sources
+Breakdowns video-05..09 (sugarcane juice, momos, masala dosa, kulfi, roasted corn): all costs are rough estimates, not measured.
+story-08 Amul: en.wikipedia.org/wiki/Amul; yourstory.com/2016/09/the-story-behind-amul/; theprint.in (Polson to Amul). Kurien's joining year differs (1949/1950) -> "around 1950".
+story-09 Karim's: en.wikipedia.org/wiki/Karim%27s; onmanorama.com Karim's piece; delhitourism.gov.in. Which emperor/whether stall first differ by source.
+story-10 Dabbawalas: en.wikipedia.org/wiki/Dabbawala; atlasobscura.com; thebetterindia.com. 1890 origin and the Parsi-banker tale are legend-level; trust date 1954 vs 1956 differs.
+story-11 Asian Paints: en.wikipedia.org/wiki/Asian_Paints; thebetterindia.com; businessinsider.in. Turnover and garage-rent claims NOT used (unverified).
+story-12 Nirma: en.wikipedia.org/wiki/Nirma; thebetterindia.com Nirma story. Prices differ across sources, so none stated.
