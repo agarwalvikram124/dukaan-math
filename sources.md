@@ -59,3 +59,13 @@ Visuals are original animated illustrations, not real footage or likenesses.
 - Costs are rough estimates (vada+batter 4, pav 4, oil 3, chutney 2, gas 1 = Rs 14 on a Rs 20 price). One feature puts a Dadar stall's cost nearer Rs 9 per piece at Rs 18-25 retail, so real margins may be higher; the video labels all costs as estimates excluding rent and labour.
 - https://bombaybhukkad.pages.dev/stories/the-vada-pav-and-the-square-foot-638fac11
 - https://www.dnaindia.com/mumbai/report-in-35-years-the-cost-has-gone-from-6-paise-to-rs15-but-the-taste-is-still-the-same-at-dadar-s-kirti-college-vada-pav-stall-1878358
+
+## story-06 Godrej
+- Ardeshir Godrej, Parsi lawyer in Bombay, started making locks in 1897 with brother Pirojsha; Anchor locks; safes; springless lock patent 1909 (granted Oct 1909). Sources differ on how the idea began (crime news vs. weak handmade locks) and early details; a 1951 ballot-box claim was NOT verified and is not used.
+- https://en.wikipedia.org/wiki/Ardeshir_Godrej
+- https://en.wikipedia.org/wiki/Godrej_%26_Boyce
+- https://www.theweek.in/theweek/cover/2023/06/16/the-story-of-godrej-the-company-that-played-a-key-role-in-building-india.html
+- https://thebetterindia.com/87070/ardeshir-godrej-founder-innovator
+
+## video-03 vada pav (estimates)
+- All costs are my rounded estimates for a small stall (vada+batter 4, pav 4, oil 3, chutneys 2, gas 1 on a Rs 20 sale; 200/day assumed). One article puts a Dadar vada pav's cost nearer Rs 9; the video labels everything as estimates.

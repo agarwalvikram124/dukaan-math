@@ -1,0 +1,16 @@
+{
+  "id": "story-06-godrej",
+  "headline": "He quit law to make locks. Then built an empire.",
+  "voice": "am_adam",
+  "title": "He quit law to make locks. Then built an empire. | Godrej",
+  "beats": [
+    { "say": "A lawyer quit his career to make locks. Today, you probably own something his family built.", "cap": "A lawyer quit law to make locks", "bg": "street", "expr": "shock", "fx": ["impact", "speed"], "props": ["shutter", "clock"], "big": "QUIT LAW" },
+    { "say": "Ardeshir Godrej was a Parsi lawyer in Bombay. Most accounts say his law career did not go well.", "cap": "Ardeshir Godrej, Bombay lawyer", "bg": "street", "expr": "sad", "props": ["paper"] },
+    { "say": "So in 1897, he started making locks, with his brother Pirojsha.", "cap": "1897: locks, with brother Pirojsha", "bg": "shop", "expr": "smile", "props": ["shop"], "year": "1897" },
+    { "say": "The story goes he read about rising crime, and saw that Indian locks were handmade and easy to break.", "cap": "Crime was rising. Locks were weak.", "bg": "night", "expr": "shock", "fx": ["speed"], "props": ["shutter"] },
+    { "say": "He built stronger locks under the brand name Anchor. Then moved on to safes.", "cap": "Anchor locks, then safes", "bg": "shop", "expr": "fire", "props": ["shutter", "coins"], "fx": ["impact"], "big": "SAFES" },
+    { "say": "In 1909, the brothers were granted a patent for a springless lock.", "cap": "1909: springless lock patent", "bg": "shop", "expr": "smile", "props": ["paper"], "year": "1909" },
+    { "say": "From one small shed, Godrej grew into a family business with many different products.", "cap": "One shed. Many products.", "bg": "skyline", "expr": "fire", "fx": ["impact", "speed"], "props": ["family", "chart"], "big": "ONE SHED" },
+    { "say": "The lesson? Solve one real problem really well. Which lalaji story next? Comment below!", "cap": "Solve one real problem. Which story next?", "bg": "night", "expr": "smile", "props": ["bell", "bucket"] }
+  ]
+}

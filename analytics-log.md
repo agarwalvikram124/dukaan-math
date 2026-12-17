@@ -39,3 +39,6 @@ Change: today's breakdown reuses the winning hook formula (video-03, vada pav, 3
 Channel overview (28d): 2.4K views, 6.1 watch hours, +1 subscriber (1 total), 48h views 2,394. Viewed-vs-swiped, average view duration and traffic sources were NOT available (traffic: "Not enough data"; hub overview only).
 Vada pav: published and Public, so the 10 AM job worked. Zero views is expected this soon; compare to chai/samosa at ~16h (1,193 / 401) later. Early signal: no "first 30 minutes" views yet.
 Changes: keep breakdowns 30-40s (vada pav 39s, fine) with "Why does X make just Rs N?" hook; stories under 45s with a curiosity-gap first line; subscribers are ~flat (+1 on 2.4K views), so add a spoken/on-screen follow CTA in the last 3s and ask a specific comment question.
+
+## 2026-12-17 afternoon
+- Vada pav breakdown published 2026-12-17 (link in channel). Godrej story scheduled for 6 PM 2026-12-17. Unattended runs cannot upload (file_upload needs approval): uploads are done in the main chat, scheduled for the 10 AM/6 PM slots.
