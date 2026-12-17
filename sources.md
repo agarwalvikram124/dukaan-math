@@ -54,3 +54,8 @@ Not counted: rent, labour, licence, wastage. 150 samosas/day is an assumed volum
 - https://theprint.in/india/yesterday-once-more-dilli-6s-mughal-era-sweet-shop-ghantewala-reopens-with-much-fanfare/2229394
 
 Visuals are original animated illustrations, not real footage or likenesses.
+
+## video-03 vada pav (breakdown, estimates)
+- Costs are rough estimates (vada+batter 4, pav 4, oil 3, chutney 2, gas 1 = Rs 14 on a Rs 20 price). One feature puts a Dadar stall's cost nearer Rs 9 per piece at Rs 18-25 retail, so real margins may be higher; the video labels all costs as estimates excluding rent and labour.
+- https://bombaybhukkad.pages.dev/stories/the-vada-pav-and-the-square-foot-638fac11
+- https://www.dnaindia.com/mumbai/report-in-35-years-the-cost-has-gone-from-6-paise-to-rs15-but-the-taste-is-still-the-same-at-dadar-s-kirti-college-vada-pav-stall-1878358
