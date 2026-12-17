@@ -1,0 +1,30 @@
+{
+  "id": "video-04",
+  "item": "pani puri",
+  "price": 30,
+  "hook": {
+    "say": "Why does a thirty rupee plate of pani puri make just ten rupees? The water costs more than the potato.",
+    "cap": "Why does a ₹30 pani puri make just ₹10?",
+    "headline": "The ₹30 pani puri's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [4, 5, 7],
+  "costs": [
+    { "name": "Puris (6 pieces)", "amount": 7, "say": "The six puris, seven rupees.", "cap": "Puris: ₹7" },
+    { "name": "Pani (flavoured water)", "amount": 5, "say": "The pani itself costs five rupees. More than the potato filling!", "cap": "THE SURPRISE: pani ₹5" },
+    { "name": "Potato + chana filling", "amount": 4, "say": "Potato and chana filling, four rupees.", "cap": "Filling: ₹4" },
+    { "name": "Chutney + masala", "amount": 2, "say": "Sweet chutney and masala, two rupees.", "cap": "Chutney: ₹2" },
+    { "name": "Plate + gas", "amount": 2, "say": "And the plate and gas, two rupees.", "cap": "Plate + gas: ₹2" }
+  ],
+  "cupsPerDay": 150,
+  "unitPlural": "plates",
+  "title": "Why does a ₹30 pani puri make just ₹10? #Shorts",
+  "nextShops": [
+    { "name": "Tailor", "emoji": "🧵" },
+    { "name": "Auto-rickshaw", "emoji": "🛺" },
+    { "name": "Juice stall", "emoji": "🧃" }
+  ]
+}

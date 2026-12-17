@@ -69,3 +69,9 @@ Visuals are original animated illustrations, not real footage or likenesses.
 
 ## video-03 vada pav (estimates)
 - All costs are my rounded estimates for a small stall (vada+batter 4, pav 4, oil 3, chutneys 2, gas 1 on a Rs 20 sale; 200/day assumed). One article puts a Dadar vada pav's cost nearer Rs 9; the video labels everything as estimates.
+
+## video-04 (pani puri) - estimates
+Plate of 6 puris at Rs 30. Costs (puris 7, pani 5, filling 4, chutney+masala 2, plate+gas 2 = Rs 20) are rough estimates, not measured. Public pieces put a plate at Rs 20-30 outside Delhi (Rs 50-80 in Delhi/NCR) and ingredient cost under Rs 10 to a few rupees more; sources vary widely: thenewsminute.com (economics of chaat), citizenmatters.in (pani puri vendor economics).
+
+## story-07 (Parle-G) - sources
+en.wikipedia.org/wiki/Parle_Products; yourstory.com (Swadeshi movement and Parle-G); thebetterindia.com (Parle-G story). Consistent: 1929, Chauhan family, Vile Parle, Mumbai; biscuits from about 1939. Varies: founder's background. "G = glucose" is stated as "most accounts say".

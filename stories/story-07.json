@@ -1,0 +1,16 @@
+{
+  "id": "story-07-parleg",
+  "headline": "A tiny Mumbai factory made India's favourite biscuit.",
+  "voice": "am_adam",
+  "title": "A tiny Mumbai factory made India's favourite biscuit | Parle-G",
+  "beats": [
+    { "say": "You have probably dunked this biscuit in chai. It started in a small Mumbai factory.", "cap": "India's chai biscuit", "bg": "street", "expr": "shock", "fx": ["impact", "speed"], "props": ["shop", "bucket"], "big": "PARLE-G" },
+    { "say": "In 1929, the Chauhan family opened a factory in Vile Parle, Mumbai. It made sweets, not biscuits.", "cap": "1929: Chauhan family, Vile Parle", "bg": "shop", "expr": "smile", "props": ["shop"], "year": "1929" },
+    { "say": "It was the time of the Swadeshi movement, when people wanted to buy Indian, not British.", "cap": "Swadeshi: buy Indian", "bg": "street", "expr": "fire", "fx": ["speed"], "props": ["family"] },
+    { "say": "Around 1939, they began making biscuits too.", "cap": "Around 1939: biscuits begin", "bg": "shop", "expr": "smile", "props": ["paper", "clock"], "year": "1939" },
+    { "say": "Their glucose biscuit was cheap, filling, and made for everyone. Most accounts say the G first stood for glucose.", "cap": "Cheap. Filling. For everyone.", "bg": "night", "expr": "fire", "fx": ["impact"], "props": ["coins", "bell"], "big": "FOR ALL" },
+    { "say": "The name came from the place itself. Vile Parle.", "cap": "Named after Vile Parle", "bg": "street", "expr": "shock", "props": ["shutter"] },
+    { "say": "Today, Parle-G is widely called one of the best selling biscuits in the world.", "cap": "A top-selling biscuit worldwide", "bg": "skyline", "expr": "fire", "fx": ["impact", "speed"], "props": ["family", "chart"], "big": "WORLD" },
+    { "say": "The lesson? Make something simple, cheap, and for everyone. Which lalaji story next? Comment below!", "cap": "Simple. Cheap. For everyone.", "bg": "night", "expr": "smile", "props": ["bell", "bucket"] }
+  ]
+}
