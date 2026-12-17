@@ -32,6 +32,7 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 
 ## Learnings log (append)
 - 2026-12-17: see analytics-log.md.
+- 2026-12-17: Studio's Analytics hub loads only overview numbers (no viewed-vs-swiped/AVD/traffic yet at this channel size); rely on the Shorts list views. Subs +1 per ~2.4K views: add a follow CTA in the final seconds.
 
 ## Voice and length (owner decision 2026-12-17: the OLD voices were better; do not switch)
 - Breakdown videos: Kokoro af_heart, speed 1.05. Story videos: Kokoro am_adam, speed 1.0. Do not use the Indian-accent hm_omega voice (owner rejected it).
