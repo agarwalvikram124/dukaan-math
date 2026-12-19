@@ -46,3 +46,10 @@ Changes: keep breakdowns 30-40s (vada pav 39s, fine) with "Why does X make just 
 ## 2026-12-17 evening: batch scheduling
 Scheduled in Studio: Dec 18 pani puri + Parle-G; Dec 19 sugarcane + Amul; Dec 20 momos + Karim's; Dec 21 dosa + dabbawalas; Dec 22 kulfi (10 AM). YouTube then hit "Daily upload limit reached" (needs channel verification by the owner, or wait 24h). Still to upload (files ready in build/upload/): story-11-asianpaints (Dec 22 6 PM), video-09 roasted corn (Dec 23 10 AM), story-12-nirma (Dec 23 6 PM). Godrej went public at 6 PM as scheduled.
 Studio quirks: first calendar click only hovers (hover then click); the "Video published" pop-up after Schedule can be wrong, check the Shorts list.
+
+## 2026-12-19 night: stats + batch 3
+Stats (Studio, Dec 19 night): chai 1,206; samosa 542; Haldiram's 805; Bikanervala 16; Ghantewala 17; vada pav 43; Godrej 58; pani puri 471; Parle-G 1,035; sugarcane 424; Amul 90.
+Pattern: since Dec 18 the breakdowns and the Parle-G story are getting hundreds of views again. Parle-G (famous consumer brand, "tiny factory" hook) is the best story so far; Bikanervala/Ghantewala (niche local brands) were weakest. Lesson: pick stories about brands every viewer has used (biscuits, soap, drinks) and keep the hook to one concrete surprise.
+Scheduled today: Dec 22 6 PM Asian Paints; Dec 23 corn + Nirma; Dec 24 egg roll + Lijjat; Dec 25 lassi + Britannia; Dec 26 coconut water + Hamdard; Dec 27 10 AM bread pakora.
+YouTube hit "Daily upload limit reached" after 10 uploads in one day. NOT yet uploaded (files in build/upload/): story-16-vicco (Dec 27 6 PM), video-14 jalebi (Dec 28 10 AM), story-17-bisleri (Dec 28 6 PM). Upload them once the limit clears (about 24h after the first upload of Dec 19).
+Studio quirks: default schedule date is now "tomorrow"; after clicking a calendar day, click the time box a second time if the list does not open; "Video published" pop-up can be wrong (pakora showed it but list says Scheduled).
