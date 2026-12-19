@@ -1,0 +1,101 @@
+{
+  "id": "story-16-vicco",
+  "headline": "A turmeric cream from a Mumbai workshop.",
+  "voice": "am_adam",
+  "title": "Turmeric and a Mumbai workshop | Vicco",
+  "beats": [
+    {
+      "say": "A Mumbai man made a turmeric cream, and sold it door to door.",
+      "cap": "Door to door in Mumbai",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "bucket",
+        "shop"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "VICCO"
+    },
+    {
+      "say": "In 1952, Keshav Pendharkar started a small company in Mumbai.",
+      "cap": "1952: a small company",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "paper"
+      ]
+    },
+    {
+      "say": "He wanted to make products from ayurvedic herbs, like turmeric.",
+      "cap": "Herbs like turmeric",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bucket",
+        "paper"
+      ]
+    },
+    {
+      "say": "There was no big advertising budget, so he sold it himself, shop by shop.",
+      "cap": "Shop by shop",
+      "bg": "street",
+      "expr": "fire",
+      "props": [
+        "bucket",
+        "coins"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "Word of mouth did the rest. Shopkeepers recommended it to customers.",
+      "cap": "Word of mouth",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "bell"
+      ]
+    },
+    {
+      "say": "Later came a famous jingle, and the brand became a household name.",
+      "cap": "The jingle everyone knows",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "JINGLE"
+    },
+    {
+      "say": "Sources differ on small details. We kept to what most accounts agree on.",
+      "cap": "Details differ",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The lesson? Be useful first, famous later. Which lalaji story next? Comment below!",
+      "cap": "Be useful first.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "coins"
+      ]
+    }
+  ]
+}

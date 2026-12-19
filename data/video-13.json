@@ -1,0 +1,68 @@
+{
+  "id": "video-13",
+  "item": "bread pakora",
+  "price": 15,
+  "hook": {
+    "say": "Why does a fifteen rupee bread pakora make just five rupees? The oil costs more than the batter.",
+    "cap": "Why does a ₹15 bread pakora make just ₹5?",
+    "headline": "The ₹15 bread pakora's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    1,
+    3,
+    7
+  ],
+  "costs": [
+    {
+      "name": "Bread",
+      "amount": 3,
+      "say": "The bread, three rupees.",
+      "cap": "Bread: ₹3"
+    },
+    {
+      "name": "Potato filling",
+      "amount": 2,
+      "say": "Potato filling, two rupees.",
+      "cap": "Potato filling: ₹2"
+    },
+    {
+      "name": "Besan batter",
+      "amount": 1,
+      "say": "Besan batter, one rupee.",
+      "cap": "Besan: ₹1"
+    },
+    {
+      "name": "Frying oil",
+      "amount": 3,
+      "say": "Frying oil, three rupees. More than the batter!",
+      "cap": "THE SURPRISE: Oil: ₹3"
+    },
+    {
+      "name": "Chutney + paper",
+      "amount": 1,
+      "say": "Chutney and paper, one rupee.",
+      "cap": "Chutney + paper: ₹1"
+    }
+  ],
+  "cupsPerDay": 200,
+  "unitPlural": "pakoras",
+  "title": "Why does a ₹15 bread pakora make just ₹5? #Shorts",
+  "nextShops": [
+    {
+      "name": "Key maker",
+      "emoji": "🔑"
+    },
+    {
+      "name": "Laundry",
+      "emoji": "👕"
+    },
+    {
+      "name": "Newspaper stand",
+      "emoji": "📰"
+    }
+  ]
+}

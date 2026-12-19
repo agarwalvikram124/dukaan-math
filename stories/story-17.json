@@ -1,0 +1,100 @@
+{
+  "id": "story-17-bisleri",
+  "headline": "Water in a bottle. Everyone laughed.",
+  "voice": "am_adam",
+  "title": "Bottled water in India | Bisleri",
+  "beats": [
+    {
+      "say": "Selling bottled water in India sounded crazy. Then it became normal.",
+      "cap": "Water in a bottle?",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "bucket",
+        "coins"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "WATER"
+    },
+    {
+      "say": "Bisleri began in Italy, and came to Mumbai in the 1960s.",
+      "cap": "1960s: Mumbai",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "paper"
+      ]
+    },
+    {
+      "say": "Early on, it sold soda and bottled water to a small, wealthy crowd.",
+      "cap": "A small, wealthy crowd",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "coins",
+        "bell"
+      ]
+    },
+    {
+      "say": "Then Parle, the biscuit makers, bought the brand in 1969.",
+      "cap": "1969: Parle buys it",
+      "bg": "street",
+      "expr": "fire",
+      "props": [
+        "coins",
+        "shop"
+      ],
+      "fx": [
+        "impact"
+      ]
+    },
+    {
+      "say": "Over time, people started to worry about the water they drank outside home.",
+      "cap": "Safe water mattered",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "bucket"
+      ]
+    },
+    {
+      "say": "Bottled water went from a luxury to a daily habit across the country.",
+      "cap": "From luxury to habit",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "HABIT"
+    },
+    {
+      "say": "Sources differ on dates and prices. We kept to what most accounts agree on.",
+      "cap": "Details differ",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The lesson? Sell what people will soon need. Which lalaji story next? Comment below!",
+      "cap": "Sell the coming need.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "coins"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "video-11",
+  "item": "lassi",
+  "price": 40,
+  "hook": {
+    "say": "Why does a forty rupee lassi make just eleven rupees? The cup costs as much as the sugar and ice together.",
+    "cap": "Why does a ₹40 lassi make just ₹11?",
+    "headline": "The ₹40 lassi's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    8,
+    14,
+    18
+  ],
+  "costs": [
+    {
+      "name": "Curd",
+      "amount": 14,
+      "say": "Thick curd, fourteen rupees.",
+      "cap": "Curd: ₹14"
+    },
+    {
+      "name": "Malai + dry fruit",
+      "amount": 5,
+      "say": "Malai and dry fruit on top, five rupees.",
+      "cap": "Malai + dry fruit: ₹5"
+    },
+    {
+      "name": "Sugar",
+      "amount": 3,
+      "say": "Sugar, three rupees.",
+      "cap": "Sugar: ₹3"
+    },
+    {
+      "name": "Ice",
+      "amount": 2,
+      "say": "Ice, two rupees.",
+      "cap": "Ice: ₹2"
+    },
+    {
+      "name": "Clay cup",
+      "amount": 5,
+      "say": "And the clay cup, five rupees. As much as the malai!",
+      "cap": "THE SURPRISE: Clay cup: ₹5"
+    }
+  ],
+  "cupsPerDay": 110,
+  "unitPlural": "lassis",
+  "title": "Why does a ₹40 lassi make just ₹11? #Shorts",
+  "nextShops": [
+    {
+      "name": "Florist",
+      "emoji": "💐"
+    },
+    {
+      "name": "Cobbler",
+      "emoji": "👞"
+    },
+    {
+      "name": "Tea seller",
+      "emoji": "🍵"
+    }
+  ]
+}

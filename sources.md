@@ -83,3 +83,11 @@ story-09 Karim's: en.wikipedia.org/wiki/Karim%27s; onmanorama.com Karim's piece;
 story-10 Dabbawalas: en.wikipedia.org/wiki/Dabbawala; atlasobscura.com; thebetterindia.com. 1890 origin and the Parsi-banker tale are legend-level; trust date 1954 vs 1956 differs.
 story-11 Asian Paints: en.wikipedia.org/wiki/Asian_Paints; thebetterindia.com; businessinsider.in. Turnover and garage-rent claims NOT used (unverified).
 story-12 Nirma: en.wikipedia.org/wiki/Nirma; thebetterindia.com Nirma story. Prices differ across sources, so none stated.
+
+## Batch of 10 (Dec 24-28) - sources
+Breakdowns video-10..14 (egg roll, lassi, coconut water, bread pakora, jalebi plate): all costs are rough estimates, not measured.
+story-13 Lijjat: en.wikipedia.org/wiki/Lijjat (1959, seven women, small loan commonly reported as Rs 80). Written from general knowledge + Wikipedia; not re-verified against live pages this batch.
+story-14 Britannia: en.wikipedia.org/wiki/Britannia_Industries (1892, Calcutta). Starting capital deliberately NOT stated (sources differ).
+story-15 Hamdard: en.wikipedia.org/wiki/Hamdard_Laboratories (1906 Old Delhi clinic, Hakim Hafiz Abdul Majeed; Rooh Afza). Hedged.
+story-16 Vicco: en.wikipedia.org/wiki/Vicco_Laboratories (1952, Keshav Pendharkar, Mumbai). Hedged.
+story-17 Bisleri: en.wikipedia.org/wiki/Bisleri (Italian origin; Mumbai 1960s; Parle bought 1969). Hedged.

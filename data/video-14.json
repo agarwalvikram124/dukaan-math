@@ -1,0 +1,68 @@
+{
+  "id": "video-14",
+  "item": "jalebi plate",
+  "price": 30,
+  "hook": {
+    "say": "Why does a thirty rupee jalebi plate make just nine rupees? The frying oil costs more than the flour.",
+    "cap": "Why does a ₹30 jalebi plate make just ₹9?",
+    "headline": "The ₹30 jalebi plate's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    2,
+    8,
+    12
+  ],
+  "costs": [
+    {
+      "name": "Maida + curd",
+      "amount": 3,
+      "say": "Maida and curd for the batter, three rupees.",
+      "cap": "Batter: ₹3"
+    },
+    {
+      "name": "Frying oil",
+      "amount": 8,
+      "say": "Frying oil, eight rupees. The biggest cost!",
+      "cap": "THE SURPRISE: Frying oil: ₹8"
+    },
+    {
+      "name": "Sugar syrup",
+      "amount": 6,
+      "say": "Sugar syrup, six rupees.",
+      "cap": "Sugar syrup: ₹6"
+    },
+    {
+      "name": "Colour + gas",
+      "amount": 1,
+      "say": "Colour and gas, one rupee.",
+      "cap": "Colour + gas: ₹1"
+    },
+    {
+      "name": "Paper plate",
+      "amount": 3,
+      "say": "And the plate, three rupees.",
+      "cap": "Plate: ₹3"
+    }
+  ],
+  "cupsPerDay": 90,
+  "unitPlural": "plates",
+  "title": "Why does a ₹30 jalebi plate make just ₹9? #Shorts",
+  "nextShops": [
+    {
+      "name": "Pottery",
+      "emoji": "🏺"
+    },
+    {
+      "name": "Kite shop",
+      "emoji": "🪁"
+    },
+    {
+      "name": "Paan shop",
+      "emoji": "🌿"
+    }
+  ]
+}

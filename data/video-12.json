@@ -1,0 +1,56 @@
+{
+  "id": "video-12",
+  "item": "coconut water",
+  "price": 40,
+  "hook": {
+    "say": "Why does a forty rupee coconut water make just thirteen rupees? The coconut itself eats almost everything.",
+    "cap": "Why does a ₹40 coconut water make just ₹13?",
+    "headline": "The ₹40 coconut water's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    16,
+    22,
+    26
+  ],
+  "costs": [
+    {
+      "name": "Coconut",
+      "amount": 22,
+      "say": "The coconut, twenty two rupees. Most of the price!",
+      "cap": "THE SURPRISE: Coconut: ₹22"
+    },
+    {
+      "name": "Transport",
+      "amount": 3,
+      "say": "Bringing it to the city, three rupees.",
+      "cap": "Transport: ₹3"
+    },
+    {
+      "name": "Straw + cleaning",
+      "amount": 2,
+      "say": "Straw and cleaning, two rupees.",
+      "cap": "Straw + cleaning: ₹2"
+    }
+  ],
+  "cupsPerDay": 120,
+  "unitPlural": "coconuts",
+  "title": "Why does a ₹40 coconut water make just ₹13? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tyre repair",
+      "emoji": "🛞"
+    },
+    {
+      "name": "Bangle shop",
+      "emoji": "📿"
+    },
+    {
+      "name": "Fruit cart",
+      "emoji": "🍎"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "story-15-hamdard",
+  "headline": "A herbal drink that cooled a nation.",
+  "voice": "am_adam",
+  "title": "Rooh Afza and a Delhi clinic | Hamdard",
+  "beats": [
+    {
+      "say": "A red summer drink from a small Delhi clinic. And it is still on shelves today.",
+      "cap": "Born in a clinic",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "shop",
+        "paper"
+      ],
+      "fx": [
+        "impact"
+      ]
+    },
+    {
+      "say": "In 1906, in Old Delhi, a hakim named Hafiz Abdul Majeed opened a herbal clinic.",
+      "cap": "1906: Old Delhi clinic",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "paper"
+      ]
+    },
+    {
+      "say": "He wanted a herbal drink that could fight the brutal summer heat.",
+      "cap": "Beat the summer heat",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "coins",
+        "bell"
+      ]
+    },
+    {
+      "say": "Soon after, Rooh Afza was born, a red syrup made from herbs, fruits and flowers.",
+      "cap": "A red herbal syrup",
+      "bg": "street",
+      "expr": "fire",
+      "props": [
+        "coins",
+        "paper"
+      ],
+      "fx": [
+        "impact"
+      ]
+    },
+    {
+      "say": "People mixed it with water and milk, and it became a summer ritual.",
+      "cap": "A summer ritual",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "coins"
+      ]
+    },
+    {
+      "say": "The business grew into a large company with a charitable trust behind it.",
+      "cap": "Grew into a company",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "speed"
+      ],
+      "big": "HAMDARD"
+    },
+    {
+      "say": "Sources differ on small details. We kept to what most accounts agree on.",
+      "cap": "Details differ",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The lesson? Solve a real problem, and it lasts. Which lalaji story next? Comment below!",
+      "cap": "Solve a real problem.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "coins"
+      ]
+    }
+  ]
+}

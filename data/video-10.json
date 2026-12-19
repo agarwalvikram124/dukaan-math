@@ -1,0 +1,68 @@
+{
+  "id": "video-10",
+  "item": "egg roll",
+  "price": 50,
+  "hook": {
+    "say": "Why does a fifty rupee egg roll make just fourteen rupees? The eggs are not the only big cost.",
+    "cap": "Why does a ₹50 egg roll make just ₹14?",
+    "headline": "The ₹50 egg roll's real cost"
+  },
+  "guess": {
+    "say": "Guess the biggest cost. Comment before I reveal it!",
+    "cap": "Guess the biggest cost!"
+  },
+  "guessChips": [
+    8,
+    14,
+    18
+  ],
+  "costs": [
+    {
+      "name": "Paratha",
+      "amount": 10,
+      "say": "The paratha, ten rupees.",
+      "cap": "Paratha: ₹10"
+    },
+    {
+      "name": "Two eggs",
+      "amount": 14,
+      "say": "Two eggs, fourteen rupees. The biggest cost!",
+      "cap": "THE SURPRISE: Eggs: ₹14"
+    },
+    {
+      "name": "Veg + sauces",
+      "amount": 5,
+      "say": "Onion, cabbage and sauces, five rupees.",
+      "cap": "Veg + sauces: ₹5"
+    },
+    {
+      "name": "Oil + gas",
+      "amount": 4,
+      "say": "Oil and gas, four rupees.",
+      "cap": "Oil + gas: ₹4"
+    },
+    {
+      "name": "Wrapper",
+      "amount": 3,
+      "say": "And the paper wrapper, three rupees.",
+      "cap": "Wrapper: ₹3"
+    }
+  ],
+  "cupsPerDay": 130,
+  "unitPlural": "rolls",
+  "title": "Why does a ₹50 egg roll make just ₹14? #Shorts",
+  "nextShops": [
+    {
+      "name": "Tailor",
+      "emoji": "🧵"
+    },
+    {
+      "name": "Auto-rickshaw",
+      "emoji": "🛺"
+    },
+    {
+      "name": "Barber",
+      "emoji": "💈"
+    }
+  ]
+}

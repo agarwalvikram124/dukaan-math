@@ -1,0 +1,100 @@
+{
+  "id": "story-14-britannia",
+  "headline": "A tiny Kolkata biscuit shop. A giant today.",
+  "voice": "am_adam",
+  "title": "A Kolkata biscuit startup | Britannia",
+  "beats": [
+    {
+      "say": "A biscuit business started in a tiny Kolkata room. Today it sells across India.",
+      "cap": "A tiny room in Kolkata",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "shop",
+        "paper"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "BRITANNIA"
+    },
+    {
+      "say": "It began in 1892, in Calcutta, with very little money.",
+      "cap": "1892: Calcutta",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "shop",
+        "coins"
+      ]
+    },
+    {
+      "say": "Biscuits were mostly an imported treat then. Making them locally was a bold bet.",
+      "cap": "Biscuits were imported",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The company grew slowly, adding more factories and more kinds of biscuit.",
+      "cap": "Slow, steady growth",
+      "bg": "street",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "shop"
+      ],
+      "fx": [
+        "speed"
+      ]
+    },
+    {
+      "say": "Soon, tea time in many Indian homes meant a packet of biscuits.",
+      "cap": "Tea time got a partner",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "bucket"
+      ]
+    },
+    {
+      "say": "It became one of the best known biscuit brands in the country.",
+      "cap": "A household name",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "BISCUIT"
+    },
+    {
+      "say": "Sources differ on the founding details and capital. We kept to what most agree on.",
+      "cap": "Details differ",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The lesson? Make it local, make it cheap enough, and wait. Which lalaji story next? Comment below!",
+      "cap": "Make it local. Be patient.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "coins"
+      ]
+    }
+  ]
+}

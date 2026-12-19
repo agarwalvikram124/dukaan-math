@@ -1,0 +1,100 @@
+{
+  "id": "story-13-lijjat",
+  "headline": "Seven women. One terrace. Eighty rupees.",
+  "voice": "am_adam",
+  "title": "Seven women and Rs 80 | Lijjat Papad",
+  "beats": [
+    {
+      "say": "Seven women. A borrowed eighty rupees. And a papad business that still runs today.",
+      "cap": "Seven women. Rs 80.",
+      "bg": "street",
+      "expr": "shock",
+      "props": [
+        "family",
+        "coins"
+      ],
+      "fx": [
+        "impact"
+      ],
+      "big": "LIJJAT"
+    },
+    {
+      "say": "In 1959, in Mumbai, seven women wanted to earn for their families.",
+      "cap": "1959: seven women, Mumbai",
+      "bg": "shop",
+      "expr": "smile",
+      "props": [
+        "family",
+        "paper"
+      ]
+    },
+    {
+      "say": "They borrowed eighty rupees and started rolling papad on a terrace.",
+      "cap": "Rs 80 and a terrace",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "coins",
+        "bucket"
+      ]
+    },
+    {
+      "say": "Quality came first. Papad that was not good enough was thrown away, never sold.",
+      "cap": "Quality first",
+      "bg": "shop",
+      "expr": "fire",
+      "props": [
+        "paper",
+        "bell"
+      ],
+      "fx": [
+        "impact"
+      ]
+    },
+    {
+      "say": "Every woman who joined became a member and shared in the work and the profits.",
+      "cap": "Every woman a member",
+      "bg": "street",
+      "expr": "smile",
+      "props": [
+        "family",
+        "chart"
+      ]
+    },
+    {
+      "say": "Today, thousands of women roll papad, in many branches, across India.",
+      "cap": "Thousands of women",
+      "bg": "skyline",
+      "expr": "fire",
+      "props": [
+        "chart",
+        "family"
+      ],
+      "fx": [
+        "impact",
+        "speed"
+      ],
+      "big": "THOUSANDS"
+    },
+    {
+      "say": "Sources differ on small details, like who lent the money. But the idea is clear.",
+      "cap": "Details differ. The idea doesn't.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "paper",
+        "bell"
+      ]
+    },
+    {
+      "say": "The lesson? Start small, never compromise on quality. Which lalaji story next? Comment below!",
+      "cap": "Start small. Never cut quality.",
+      "bg": "night",
+      "expr": "smile",
+      "props": [
+        "bell",
+        "coins"
+      ]
+    }
+  ]
+}
