@@ -10,7 +10,7 @@ const fromFile = existsSync(envFile) ? readFileSync(envFile, "utf8").match(/^DEE
 const KEY = (process.env.DEEPGRAM_API_KEY || fromFile || "").trim().replace(/^["']|["']$/g, "");
 
 // kind: "breakdown" (female voice) or "story" (male voice)
-const MODELS = { breakdown: "aura-2-thalia-en", story: "aura-2-orion-en" };
+const MODELS = { breakdown: "aura-2-thalia-en", story: "aura-2-orpheus-en" };
 
 export function voiceTag(kind, d) {
   if (KEY) return "deepgram:" + (d.deepgramVoice || MODELS[kind]);

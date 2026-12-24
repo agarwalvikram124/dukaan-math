@@ -35,7 +35,7 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 - 2026-12-17: Studio's Analytics hub loads only overview numbers (no viewed-vs-swiped/AVD/traffic yet at this channel size); rely on the Shorts list views. Subs +1 per ~2.4K views: add a follow CTA in the final seconds.
 
 ## Voice and length (owner decision 2026-12-17: the OLD voices were better; do not switch)
-- Voice (owner, 2026-12-24): Deepgram, via pipeline/tts.mjs. Breakdown videos: aura-2-thalia-en, speed 1.05. Story videos: aura-2-orion-en, speed 1.0. Kokoro is only the fallback when no DEEPGRAM_API_KEY is in .env. Do not use the Indian-accent hm_omega voice (owner rejected it).
+- Voice (owner, 2026-12-24): Deepgram, via pipeline/tts.mjs. Breakdown videos: aura-2-thalia-en, speed 1.05. Story videos: aura-2-orpheus-en, speed 1.0. Kokoro is only the fallback when no DEEPGRAM_API_KEY is in .env. Do not use the Indian-accent hm_omega voice (owner rejected it).
 - Always check the printed total length; trim the script if it says TOO LONG (target 35-45s, Shorts limit 60s).
 - Sound design is automatic via pipeline/sfx.mjs (free, ffmpeg-generated): quiet bed, whoosh per scene change, thud on impact/profit.
 
