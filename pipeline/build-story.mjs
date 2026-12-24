@@ -22,6 +22,13 @@ const env = { ...process.env, HYPERFRAMES_PYTHON: join(ROOT, ".venv/bin/python")
 const beats = d.beats;
 for (const [i, b] of beats.entries()) {
   const wav = join(work, "assets", `b${i}.wav`), key = join(work, "assets", `b${i}.txt`);
+  if (d.recording) {
+    // Owner's own voice: cut this beat from the recording instead of generating speech.
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", join(ROOT, d.recording), "-ss", String(b.cut[0]), "-to", String(b.cut[1]), wav]);
+    writeFileSync(key, "recording");
+    b.dur = b.cut[1] - b.cut[0];
+    continue;
+  }
   const tag = voiceTag("story", d) + "|" + b.say;
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== tag) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
