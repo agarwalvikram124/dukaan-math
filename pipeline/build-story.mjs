@@ -29,10 +29,10 @@ for (const [i, b] of beats.entries()) {
     b.dur = b.cut[1] - b.cut[0];
     continue;
   }
-  const tag = voiceTag("story", d) + "|" + b.say;
+  const tag = voiceTag("story", d) + "|" + (b.speech || b.say);
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== tag) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    await speak({ kind: "story", d, text: b.say, wav, cli: CLI, env });
+    await speak({ kind: "story", d, text: b.speech || b.say, wav, cli: CLI, env });
     writeFileSync(key, tag);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
