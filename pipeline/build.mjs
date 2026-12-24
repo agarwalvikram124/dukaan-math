@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Dukaan Math pipeline: data/<video>.json -> Kokoro narration -> HyperFrames composition -> output/<id>.mp4
+// Dukaan Math pipeline: data/<video>.json -> Deepgram narration -> HyperFrames composition -> output/<id>.mp4
 // Usage: node pipeline/build.mjs data/video-01.json [--no-render] [--out output/name.mp4]
-// Free tools only (Kokoro on device, FFmpeg, HyperFrames). No API keys are read or needed.
+// Free tools only (Kokoro on device, FFmpeg, HyperFrames). The Deepgram key is read from .env only.
 import { makeSfx } from "./sfx.mjs";
+import { speak, voiceTag } from "./tts.mjs";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync, existsSync, copyFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -41,16 +42,16 @@ const work = join(ROOT, "build", d.id);
 mkdirSync(join(work, "assets"), { recursive: true });
 for (const f of ["hyperframes.json", "meta.json", "package.json"]) copyFileSync(join(ROOT, "video01", f), join(work, f));
 const env = { ...process.env, HYPERFRAMES_PYTHON: PY };
-beats.forEach((b, i) => {
+for (const [i, b] of beats.entries()) {
   const wav = join(work, "assets", `b${i}.wav`);
   const key = join(work, "assets", `b${i}.txt`);
-  if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== (d.voice || "af_heart") + "|" + b.say) {
+  if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== voiceTag("breakdown", d) + "|" + b.say) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "af_heart", "--speed", String(d.speed || 1.05), "-o", wav], { env, stdio: "inherit" });
-    writeFileSync(key, (d.voice || "af_heart") + "|" + b.say);
+    await speak({ kind: "breakdown", d, text: b.say, wav, cli: CLI, env });
+    writeFileSync(key, voiceTag("breakdown", d) + "|" + b.say);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
-});
+}
 
 // ---- 3. Timeline ----
 let t = 0.2;

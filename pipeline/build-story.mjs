@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-// Story videos (lalaji business case studies): stories/<id>.json -> Kokoro narration -> anime-style composition -> MP4.
+// Story videos (lalaji business case studies): stories/<id>.json -> Deepgram narration -> anime-style composition -> MP4.
 // Usage: node pipeline/build-story.mjs stories/story-03.json [--no-render]
 import { makeSfx } from "./sfx.mjs";
+import { speak, voiceTag } from "./tts.mjs";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync, existsSync, copyFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -19,16 +20,16 @@ for (const f of ["hyperframes.json", "meta.json", "package.json"]) copyFileSync(
 const env = { ...process.env, HYPERFRAMES_PYTHON: join(ROOT, ".venv/bin/python") };
 
 const beats = d.beats;
-beats.forEach((b, i) => {
+for (const [i, b] of beats.entries()) {
   const wav = join(work, "assets", `b${i}.wav`), key = join(work, "assets", `b${i}.txt`);
-  const tag = (d.voice || "am_adam") + "|" + b.say;
+  const tag = voiceTag("story", d) + "|" + b.say;
   if (!existsSync(wav) || !existsSync(key) || readFileSync(key, "utf8") !== tag) {
     console.log(`TTS ${i + 1}/${beats.length}: ${b.say}`);
-    execFileSync("node", [CLI, "tts", b.say, "--voice", d.voice || "am_adam", "--speed", String(d.speed || 1.0), "-o", wav], { env, stdio: "inherit" });
+    await speak({ kind: "story", d, text: b.say, wav, cli: CLI, env });
     writeFileSync(key, tag);
   }
   b.dur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav]).toString());
-});
+}
 let t = 0.2;
 beats.forEach((b) => { b.start = +t.toFixed(2); b.end = +(t + b.dur).toFixed(2); t = b.end + 0.25; });
 const total = +(beats[beats.length - 1].end + 1.0).toFixed(2);

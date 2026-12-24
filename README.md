@@ -3,7 +3,7 @@
 Channel: **Dukaan Math** — how everyday Indian businesses make money, one unit at a time.
 YouTube: https://www.youtube.com/channel/UCxQuXkwllN3_lyeqKx4wZ0w
 
-One JSON file per video becomes a finished 9:16 Short: script lines, a free local Kokoro voiceover, an animated presenter and cost board, captions, and an MP4. Free tools only; no API keys needed to make videos.
+One JSON file per video becomes a finished 9:16 Short: script lines, a Deepgram voiceover (local Kokoro if no key), an animated presenter and cost board, captions, and an MP4. Put `DEEPGRAM_API_KEY=` in `.env` for the Deepgram voice (Deepgram bills usage against your account credit).
 
 ## Make a video
 1. Copy `data/_template.json` to `data/video-NN.json` and edit: item, price, costs, cupsPerDay, nextShops, optional `hook` (say/cap/headline) and `guessChips`.
