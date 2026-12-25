@@ -1,0 +1,92 @@
+{
+ "id": "pakora",
+ "price": 20,
+ "sizzle": 0.22,
+ "script": "This plate of pakoras costs twenty rupees. The stall keeps only five. So where does it go? Besan, four rupees. Onion and potato, four rupees. Frying oil, five rupees. That's more than the besan! Chutney and paper, two rupees. Five rupees left. But sell a hundred plates a day, and that's fifteen thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b95",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/pakora/34705782.mp4",
+   1.2
+  ],
+  [
+   "The stall",
+   "footage/pakora/35140790.mp4",
+   0.5
+  ],
+  [
+   "So where",
+   "footage/pakora/29501555.mp4",
+   1
+  ],
+  [
+   "Besan",
+   "footage/pakora/29501555.mp4",
+   6
+  ],
+  [
+   "Onion and",
+   "footage/pakora/34705782.mp4",
+   3.5
+  ],
+  [
+   "Frying oil",
+   "footage/pakora/35140790.mp4",
+   4
+  ],
+  [
+   "Chutney and",
+   "footage/pakora/35140790.mp4",
+   6
+  ],
+  [
+   "Five rupees left",
+   "footage/pakora/34705782.mp4",
+   0
+  ],
+  [
+   "But sell",
+   "footage/pakora/29501555.mp4",
+   3
+  ],
+  [
+   "and that's",
+   "footage/pakora/29501555.mp4",
+   9
+  ],
+  [
+   "Which shop",
+   "footage/pakora/35140790.mp4",
+   8
+  ]
+ ],
+ "stamps": [
+  [
+   "Besan four",
+   "\u2212\u20b94",
+   16
+  ],
+  [
+   "Onion and",
+   "\u2212\u20b94",
+   12
+  ],
+  [
+   "Frying oil",
+   "\u2212\u20b95",
+   7
+  ],
+  [
+   "Chutney and",
+   "\u2212\u20b92",
+   5
+  ]
+ ],
+ "left_phrase": "Five rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "fifteen thousand",
+ "month": "\u20b915,000",
+ "end_phrase": "Which shop"
+}
