@@ -1,0 +1,92 @@
+{
+ "id": "gola",
+ "price": 20,
+ "sizzle": 0.03,
+ "script": "This ice gola costs twenty rupees. The seller keeps only eight. So where does it go? Ice, three rupees. Syrup, five rupees. That's more than the ice! Toppings, two rupees. Stick, glass and electricity, two rupees. Eight rupees left. But sell a hundred a day, and that's twenty four thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b98",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/mdh/27587560.mp4",
+   6
+  ],
+  [
+   "The seller",
+   "footage/mdh/36108446.mp4",
+   2
+  ],
+  [
+   "So where",
+   "footage/mdh/37649979.mp4",
+   1
+  ],
+  [
+   "Ice three",
+   "footage/mdh/37649979.mp4",
+   3
+  ],
+  [
+   "Syrup five",
+   "footage/mdh/27587560.mp4",
+   1
+  ],
+  [
+   "Toppings two",
+   "footage/mdh/36108446.mp4",
+   8
+  ],
+  [
+   "Stick glass",
+   "footage/mdh/36108446.mp4",
+   14
+  ],
+  [
+   "Eight rupees",
+   "footage/mdh/27587560.mp4",
+   8
+  ],
+  [
+   "But sell",
+   "footage/mdh/36108446.mp4",
+   18
+  ],
+  [
+   "and that's",
+   "footage/mdh/37649979.mp4",
+   4
+  ],
+  [
+   "Which shop",
+   "footage/mdh/27587560.mp4",
+   3
+  ]
+ ],
+ "stamps": [
+  [
+   "Ice three",
+   "\u2212\u20b93",
+   17
+  ],
+  [
+   "Syrup five",
+   "\u2212\u20b95",
+   12
+  ],
+  [
+   "Toppings two",
+   "\u2212\u20b92",
+   10
+  ],
+  [
+   "Stick glass",
+   "\u2212\u20b92",
+   8
+  ]
+ ],
+ "left_phrase": "Eight rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "twenty four",
+ "month": "\u20b924,000",
+ "end_phrase": "Which shop"
+}

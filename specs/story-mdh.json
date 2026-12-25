@@ -1,0 +1,83 @@
+{
+ "id": "story-mdh",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This spice king once drove a horse cart in Delhi. Dharampal Gulati grew up in Sialkot, where his father sold spices. Then came Partition in 1947. The family lost the shop and moved to India. He bought a tonga for six hundred and fifty rupees, just to get by. In 1958, he restarted the family spice business from a small wooden shop in Karol Bagh. That shop became M D H. Did your kitchen have a box?",
+ "speech": "This spice king once drove a horse cart in Dilli. Dharampal Gulati grew up in See-yaal-koat, where his father sold spices. Then came Partition in nineteen forty seven. The family lost the shop and moved to India. He bought a tonga for six hundred and fifty rupees, just to get by. In nineteen fifty eight, he restarted the family spice business from a small wooden shop in Karol Bagh. That shop became M D H. Did your kitchen have a box?",
+ "hook": "He drove<br>a horse cart",
+ "hook_end": "Dharampal",
+ "scenes": [
+  [
+   "",
+   "footage/mdh/20454741.mp4",
+   3
+  ],
+  [
+   "Dharampal",
+   "footage/mdh/35429678.mp4",
+   8
+  ],
+  [
+   "where his",
+   "footage/mdh/39668996.mp4",
+   0
+  ],
+  [
+   "Then came",
+   "footage/mdh/35664837.mp4",
+   0
+  ],
+  [
+   "The family",
+   "footage/mdh/35429678.mp4",
+   0
+  ],
+  [
+   "He bought",
+   "footage/mdh/35645645.mp4",
+   0
+  ],
+  [
+   "just to",
+   "footage/mdh/20454741.mp4",
+   5
+  ],
+  [
+   "In 1958",
+   "footage/mdh/35664837.mp4",
+   9
+  ],
+  [
+   "from a",
+   "footage/mdh/35429678.mp4",
+   12
+  ],
+  [
+   "That shop",
+   "footage/mdh/39668996.mp4",
+   5
+  ],
+  [
+   "Did your",
+   "footage/mdh/35429678.mp4",
+   5
+  ]
+ ],
+ "stamps": [
+  [
+   "Then came",
+   "1947",
+   null
+  ],
+  [
+   "six hundred",
+   "\u20b9650",
+   null
+  ],
+  [
+   "In 1958",
+   "1958",
+   null
+  ]
+ ]
+}
