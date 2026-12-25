@@ -1,0 +1,88 @@
+{
+ "id": "story-hamdard",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This red syrup is a hundred and twenty years old. In nineteen oh six, a Delhi healer had one problem. The summer heat. Hakim Abdul Majeed ran a small herbal shop. So he turned herbs, fruit and rose into a cooling syrup, and called it Rooh Afza. Sixteen years later, he was gone. His wife set up a charity, and their son took charge at just fourteen. Then Partition split the family across two countries. But the red bottle survived in both. Did your home have one?",
+ "hook": "This syrup is<br>120 years old",
+ "hook_end": "In nineteen",
+ "scenes": [
+  [
+   "",
+   "footage/hamdard/8676991.mp4",
+   2.6
+  ],
+  [
+   "In nineteen",
+   "footage/hamdard/18818432.mp4",
+   0
+  ],
+  [
+   "The summer",
+   "footage/hamdard/35040331.mp4",
+   1
+  ],
+  [
+   "Hakim Abdul",
+   "footage/hamdard/8176825.mp4",
+   4
+  ],
+  [
+   "So he",
+   "footage/hamdard/4909887.mp4",
+   0.5
+  ],
+  [
+   "fruit and",
+   "footage/hamdard/4523977.mp4",
+   8
+  ],
+  [
+   "and called",
+   "footage/hamdard/8676991.mp4",
+   4.5
+  ],
+  [
+   "Sixteen years",
+   "footage/hamdard/18818432.mp4",
+   3.5
+  ],
+  [
+   "His wife",
+   "footage/hamdard/7525921.mp4",
+   0.8
+  ],
+  [
+   "Then Partition",
+   "footage/hamdard/35124887.mp4",
+   1
+  ],
+  [
+   "But the",
+   "footage/hamdard/8677740.mp4",
+   1
+  ],
+  [
+   "Did your",
+   "footage/hamdard/8676991.mp4",
+   7
+  ]
+ ],
+ "stamps": [
+  [
+   "nineteen oh",
+   "1906",
+   null
+  ],
+  [
+   "Sixteen years",
+   "1922",
+   null
+  ],
+  [
+   "Then Partition",
+   "1947",
+   null
+  ]
+ ],
+ "speech": "This red syrup is a hundred and twenty years old. In nineteen oh six, a Delly healer had one problem. The summer heat. Hakim Abdul Muh-jeed ran a small herbal shop. So he turned herbs, fruit and rose into a cooling syrup, and called it Roo Uffza. Sixteen years later, he was gone. His wife set up a charity, and their son took charge at just fourteen. Then Partition split the family across two countries. But the red bottle survived in both. Did your home have one?"
+}

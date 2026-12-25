@@ -8,13 +8,16 @@ def run(*a): subprocess.run(a,check=True)
 import json, difflib, re
 CLI=os.path.abspath(".agents/skills/hyperframes/scripts/plugin-cli.mjs")
 SCRIPT=S["script"]
+STORY=S.get("kind")=="story"
+KIND,SPEED=("story",1.04) if STORY else ("breakdown",1.08)
+SPEECH=S.get("speech",SCRIPT)
 vo=f"{W}/assets/vo.wav"
-if not os.path.exists(f"{W}/script.txt") or open(f"{W}/script.txt").read()!=SCRIPT:
-    js=f'import {{pathToFileURL}} from "node:url"; const {{speak}} = await import(pathToFileURL("{os.path.abspath("pipeline/tts.mjs")}").href); await speak({{kind:"breakdown", d:{{speed:1.08}}, text:{json.dumps(SCRIPT)}, wav:"{os.path.abspath(vo)}"}});'
+if not os.path.exists(f"{W}/script.txt") or open(f"{W}/script.txt").read()!=SPEECH:
+    js=f'import {{pathToFileURL}} from "node:url"; const {{speak}} = await import(pathToFileURL("{os.path.abspath("pipeline/tts.mjs")}").href); await speak({{kind:"{KIND}", d:{{speed:{SPEED}}}, text:{json.dumps(SPEECH)}, wav:"{os.path.abspath(vo)}"}});'
     open(f"{W}/vo.mjs","w").write(js); run("node",f"{W}/vo.mjs")
     os.makedirs(f"{W}/t",exist_ok=True); run("ffmpeg","-y","-loglevel","error","-i",vo,"-ar","16000",f"{W}/t/s.wav")
     subprocess.run(["node",CLI,"transcribe","s.wav"],cwd=f"{W}/t",check=True,capture_output=True)
-    open(f"{W}/script.txt","w").write(SCRIPT)
+    open(f"{W}/script.txt","w").write(SPEECH)
 heard=json.load(open(f"{W}/t/transcript.json")); heard=heard if isinstance(heard,list) else heard["words"]
 norm=lambda w: re.sub(r"[^a-z0-9]","",w.lower())
 words=SCRIPT.split(); times=[None]*len(words)
@@ -37,6 +40,7 @@ def at(phrase):
     for i in range(len(words)):
         if [norm(w) for w in words[i:i+len(p)]]==p: return round(times[i],2)
     raise SystemExit("phrase not found: "+phrase)
+if dur<len(words)*0.2: os.remove(f"{W}/script.txt"); raise SystemExit("voiceover came back cut short; run again")
 total=round(dur+0.7,2)
 scenes=[(0 if not ph else at(ph),f,src) for ph,f,src in S["scenes"]]
 cuts=[]
@@ -65,7 +69,7 @@ lav("(random(0)-0.5)*(0.16+0.5*gt(random(1)\\,0.9985))",total,"sizzle","highpass
 lav("0.5*sin(2*PI*55*t)*exp(-18*mod(t\\,0.545))+0.10*(random(0)-0.5)*exp(-60*mod(t+0.272\\,0.545))+0.07*sin(2*PI*if(lt(mod(t\\,4.36)\\,2.18)\\,220\\,196)*t)*exp(-7*mod(t\\,0.2725))",total,"beat")
 lav("0.5*(sin(2*PI*1568*t)+0.7*sin(2*PI*2093*t))*exp(-9*t)",0.7,"ding")
 lav("(random(0)-0.5)*sin(PI*t/0.22)",0.22,"whoosh","highpass=f=900,lowpass=f=6000")
-hits=[(s,"ding",0.45) for s,_,_ in stamps]+[(at(S["left_phrase"]),"ding",0.6)]+[(st,"whoosh",0.35) for st,_,_ in scenes[1:]]
+hits=[(s,"ding",0.45) for s,_,_ in stamps]+([] if STORY else [(at(S["left_phrase"]),"ding",0.6)])+[(st,"whoosh",0.35) for st,_,_ in scenes[1:]]
 a=["ffmpeg","-y","-loglevel","error","-i",vo,"-i",f"{W}/assets/sizzle.wav","-i",f"{W}/assets/beat.wav"]
 for _,n,_ in hits: a+=["-i",f"{W}/assets/{n}.wav"]
 m=f"[0:a]aresample=48000,volume=1.5[m0];[1:a]volume={S.get('sizzle',0.22)}[m1];[2:a]volume=0.28[m2];"
@@ -93,15 +97,18 @@ for i,(s0,t,_) in enumerate(stamps):
     js+=f'tl.fromTo("#k{i} span",{{scale:2.8,opacity:0,rotation:-16}},{{scale:1,opacity:1,rotation:-6,duration:0.2,ease:"power4.out"}},{s0});\n'
 el+=f'<div id="hook" class="abs hook clip" data-start="0" data-duration="{at(S["hook_end"])}" data-track-index="8"><span>{S["hook"]}</span></div>\n'
 js+='tl.fromTo("#hook span",{scale:1.5},{scale:1,duration:0.3,ease:"power4.out"},0);\n'
-left=[(0,S["price"])]+[(s0,v) for s0,_,v in stamps]
+left=[] if STORY else [(0,S["price"])]+[(s0,v) for s0,_,v in stamps]
 for i,(s0,v) in enumerate(left):
     e=left[i+1][0] if i+1<len(left) else at(S["volume_phrase"])
     el+=f'<div id="l{i}" class="abs left clip" data-start="{s0}" data-duration="{round(e-s0,2)}" data-track-index="4"><span>₹{v}</span></div>\n'
     if i: js+=f'tl.fromTo("#l{i} span",{{y:-40,scale:1.35}},{{y:0,scale:1,duration:0.25,ease:"back.out(2)"}},{s0});\n'
-m0=at(S["month_phrase"])
-el+=f'<div id="mon" class="abs cost clip" data-start="{m0}" data-duration="{round(at(S["end_phrase"])-m0,2)}" data-track-index="3"><span class="mon">≈ {S["month"]}<small>a month*</small></span></div>\n'
-js+=f'tl.fromTo("#mon span",{{scale:2,opacity:0}},{{scale:1,opacity:1,duration:0.25,ease:"power4.out"}},{m0});\n'
+if not STORY:
+    m0=at(S["month_phrase"])
+    el+=f'<div id="mon" class="abs cost clip" data-start="{m0}" data-duration="{round(at(S["end_phrase"])-m0,2)}" data-track-index="3"><span class="mon">≈ {S["month"]}<small>a month*</small></span></div>\n'
+    js+=f'tl.fromTo("#mon span",{{scale:2,opacity:0}},{{scale:1,opacity:1,duration:0.25,ease:"power4.out"}},{m0});\n'
 for st,_,_ in scenes[1:]: js+=f'tl.fromTo("#bg",{{scale:1.14}},{{scale:1,duration:0.25,ease:"power3.out",immediateRender:false}},{st});\n'
+BRAND="DUKAAN MATH · LALAJI STORIES" if STORY else "DUKAAN MATH"
+FOOT="FOOTAGE: PEXELS (ILLUSTRATIVE) · FACTS: WIKIPEDIA" if STORY else "*ALL COSTS ARE ESTIMATES, BEFORE RENT · FOOTAGE: PEXELS"
 html=f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1920px;overflow:hidden;background:#000}}
@@ -118,8 +125,8 @@ html=f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name=
 #brand{{left:0;top:96px;width:1080px;font-size:36px;letter-spacing:8px;-webkit-text-stroke-width:6px}}
 </style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
 <video id="bg" class="abs" src="assets/bg.mp4" data-start="0" data-duration="{total}" data-track-index="1" muted playsinline></video>
-<div id="shade" class="abs clip" data-start="0" data-duration="{total}" data-track-index="5"></div><div id="brand" class="abs clip" data-start="0" data-duration="{total}" data-track-index="6">DUKAAN MATH</div>
-{el}<div id="foot" class="abs clip" data-start="0" data-duration="{total}" data-track-index="7">*ALL COSTS ARE ESTIMATES, BEFORE RENT · FOOTAGE: PEXELS</div>
+<div id="shade" class="abs clip" data-start="0" data-duration="{total}" data-track-index="5"></div><div id="brand" class="abs clip" data-start="0" data-duration="{total}" data-track-index="6">{BRAND}</div>
+{el}<div id="foot" class="abs clip" data-start="0" data-duration="{total}" data-track-index="7">{FOOT}</div>
 <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="{total}" data-track-index="10"></audio>
 </div><script>const tl=gsap.timeline({{paused:true}});
 {js}tl.to({{}},{{duration:{total}}},0);
