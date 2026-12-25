@@ -1,0 +1,102 @@
+{
+ "id": "nimbu-soda",
+ "price": 30,
+ "sizzle": 0.0,
+ "script": "This lemon soda costs thirty rupees. The seller keeps only eleven. So where does it go? Lemons, six rupees. Soda, seven rupees. That's more than the lemons! Sugar and masala, two. Ice, two. The glass, two. Eleven rupees left. But sell a hundred a day, and that's thirty three thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b911",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/soda/36892115.mp4",
+   9
+  ],
+  [
+   "The seller",
+   "footage/soda/36892115.mp4",
+   6
+  ],
+  [
+   "So where",
+   "footage/soda/36892115.mp4",
+   0
+  ],
+  [
+   "Lemons six",
+   "footage/soda/8541074.mp4",
+   6
+  ],
+  [
+   "Soda seven",
+   "footage/soda/36892115.mp4",
+   1
+  ],
+  [
+   "Sugar and",
+   "footage/soda/8677740.mp4",
+   0
+  ],
+  [
+   "Ice two",
+   "footage/soda/5501755.mp4",
+   2
+  ],
+  [
+   "The glass",
+   "footage/soda/8678582.mp4",
+   2
+  ],
+  [
+   "Eleven rupees",
+   "footage/soda/36892115.mp4",
+   11
+  ],
+  [
+   "But sell",
+   "footage/soda/36892115.mp4",
+   3
+  ],
+  [
+   "and that's",
+   "footage/soda/8677740.mp4",
+   3
+  ],
+  [
+   "Which shop",
+   "footage/soda/36892115.mp4",
+   8
+  ]
+ ],
+ "stamps": [
+  [
+   "Lemons six",
+   "\u2212\u20b96",
+   24
+  ],
+  [
+   "Soda seven",
+   "\u2212\u20b97",
+   17
+  ],
+  [
+   "Sugar and",
+   "\u2212\u20b92",
+   15
+  ],
+  [
+   "Ice two",
+   "\u2212\u20b92",
+   13
+  ],
+  [
+   "The glass",
+   "\u2212\u20b92",
+   11
+  ]
+ ],
+ "left_phrase": "Eleven rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "thirty three",
+ "month": "\u20b933,000",
+ "end_phrase": "Which shop"
+}

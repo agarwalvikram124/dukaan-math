@@ -1,0 +1,72 @@
+{
+ "id": "story-haldiram",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This snack giant started as one small shop in Bikaner. In 1937, Ganga Bhishen Agarwal, known as Haldiram, began selling sweets and namkeen. The shop grew, and a factory came up in Calcutta. Then came Jaipur in 1970, and later Delhi. By 2017, it was India's largest snack company. In 2025, investors valued it at nearly ten billion dollars. Which packet do you pick?",
+ "hook": "One shop.<br>$10 billion",
+ "hook_end": "In 1937",
+ "scenes": [
+  [
+   "",
+   "footage/haldiram/35246006.mp4",
+   0
+  ],
+  [
+   "In 1937",
+   "footage/haldiram/34715629.mp4",
+   0
+  ],
+  [
+   "began selling",
+   "footage/haldiram/38858166.mp4",
+   0
+  ],
+  [
+   "The shop",
+   "footage/haldiram/34705975.mp4",
+   0
+  ],
+  [
+   "Then came",
+   "footage/haldiram/41340153.mp4",
+   0
+  ],
+  [
+   "By 2017",
+   "footage/haldiram/35084071.mp4",
+   0
+  ],
+  [
+   "In 2025",
+   "footage/haldiram/34705975.mp4",
+   2
+  ],
+  [
+   "Which packet",
+   "footage/haldiram/35246006.mp4",
+   5
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1937",
+   "1937",
+   null
+  ],
+  [
+   "Then came",
+   "1970",
+   null
+  ],
+  [
+   "By 2017",
+   "2017",
+   null
+  ],
+  [
+   "In 2025",
+   "2025",
+   null
+  ]
+ ]
+}

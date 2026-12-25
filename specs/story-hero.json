@@ -1,0 +1,67 @@
+{
+ "id": "story-hero",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "These brothers started by selling cycle parts. In 1944, the Munjal brothers opened a spare parts business in Amritsar. Then Partition hit business hard, and they moved to Ludhiana. In 1956, they took a bank loan of fifty thousand rupees and began making whole bicycles. They called them Hero. In the first year, they made six hundred and thirty nine. By 1986, Guinness named Hero the world's largest bicycle maker. Did you learn on one?",
+ "hook": "A \u20b950,000<br>loan",
+ "hook_end": "In 1944",
+ "scenes": [
+  [
+   "",
+   "footage/hero/15822198.mp4",
+   0
+  ],
+  [
+   "In 1944",
+   "footage/hero/34540514.mp4",
+   0
+  ],
+  [
+   "Then Partition",
+   "footage/hero/34723170.mp4",
+   0
+  ],
+  [
+   "In 1956",
+   "footage/hero/30409129.mp4",
+   0
+  ],
+  [
+   "They called",
+   "footage/hero/5446385.mp4",
+   0
+  ],
+  [
+   "In the first",
+   "footage/hero/15822198.mp4",
+   5
+  ],
+  [
+   "By 1986",
+   "footage/hero/34723170.mp4",
+   9
+  ],
+  [
+   "Did you",
+   "footage/hero/41455235.mp4",
+   0
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1944",
+   "1944",
+   null
+  ],
+  [
+   "In 1956",
+   "1956",
+   null
+  ],
+  [
+   "By 1986",
+   "1986",
+   null
+  ]
+ ]
+}

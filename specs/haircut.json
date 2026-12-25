@@ -1,0 +1,102 @@
+{
+ "id": "haircut",
+ "price": 100,
+ "sizzle": 0.0,
+ "script": "This haircut costs a hundred rupees. The barber keeps fifty two. So where does the rest go? Shop rent, twenty two rupees. The helper, fourteen. Creams and powder, six. Electricity and water, four. Blade and cleaning, two. Fifty two rupees left. But do twenty haircuts a day, and that's thirty one thousand a month. Which shop should we open up next?",
+ "hook": "He keeps<br>\u20b952",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/haircut/41362014.mp4",
+   0
+  ],
+  [
+   "The barber",
+   "footage/haircut/37838712.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/haircut/41239139.mp4",
+   0
+  ],
+  [
+   "Shop rent",
+   "footage/haircut/37770201.mp4",
+   0
+  ],
+  [
+   "The helper",
+   "footage/haircut/37838712.mp4",
+   6
+  ],
+  [
+   "Creams and",
+   "footage/haircut/41305011.mp4",
+   2
+  ],
+  [
+   "Electricity and",
+   "footage/haircut/37838712.mp4",
+   11
+  ],
+  [
+   "Blade and",
+   "footage/haircut/41362014.mp4",
+   4
+  ],
+  [
+   "Fifty two rupees",
+   "footage/haircut/41305011.mp4",
+   9
+  ],
+  [
+   "But do",
+   "footage/haircut/37838712.mp4",
+   15
+  ],
+  [
+   "and that's",
+   "footage/haircut/41239139.mp4",
+   3
+  ],
+  [
+   "Which shop",
+   "footage/haircut/41362014.mp4",
+   2
+  ]
+ ],
+ "stamps": [
+  [
+   "Shop rent",
+   "\u2212\u20b922",
+   78
+  ],
+  [
+   "The helper",
+   "\u2212\u20b914",
+   64
+  ],
+  [
+   "Creams and",
+   "\u2212\u20b96",
+   58
+  ],
+  [
+   "Electricity and",
+   "\u2212\u20b94",
+   54
+  ],
+  [
+   "Blade and",
+   "\u2212\u20b92",
+   52
+  ]
+ ],
+ "left_phrase": "Fifty two rupees",
+ "volume_phrase": "But do",
+ "month_phrase": "thirty one",
+ "month": "\u20b931,200",
+ "end_phrase": "Which shop"
+}

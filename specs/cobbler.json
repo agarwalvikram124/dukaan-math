@@ -1,0 +1,102 @@
+{
+ "id": "cobbler",
+ "price": 50,
+ "sizzle": 0.0,
+ "script": "This shoe repair costs fifty rupees. The cobbler keeps twenty. So where does the rest go? Leather, ten rupees. Glue and thread, eight. Polish, four. A spot on the road, five. Tools, three. Twenty rupees left. But fix twenty five shoes a day, and that's fifteen thousand a month. Which shop should we open up next?",
+ "hook": "He keeps<br>\u20b920",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/cobbler/37101643.mp4",
+   0
+  ],
+  [
+   "The cobbler",
+   "footage/cobbler/38360033.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/cobbler/39803308.mp4",
+   0
+  ],
+  [
+   "Leather ten",
+   "footage/cobbler/37101643.mp4",
+   4
+  ],
+  [
+   "Glue and",
+   "footage/cobbler/37101643.mp4",
+   7
+  ],
+  [
+   "Polish four",
+   "footage/cobbler/38360033.mp4",
+   3
+  ],
+  [
+   "A spot",
+   "footage/cobbler/38360033.mp4",
+   6
+  ],
+  [
+   "Tools three",
+   "footage/cobbler/39803308.mp4",
+   4
+  ],
+  [
+   "Twenty rupees",
+   "footage/cobbler/37101643.mp4",
+   9
+  ],
+  [
+   "But fix",
+   "footage/cobbler/39803308.mp4",
+   6
+  ],
+  [
+   "and that's",
+   "footage/cobbler/38360033.mp4",
+   1
+  ],
+  [
+   "Which shop",
+   "footage/cobbler/37101643.mp4",
+   1
+  ]
+ ],
+ "stamps": [
+  [
+   "Leather ten",
+   "\u2212\u20b910",
+   40
+  ],
+  [
+   "Glue and",
+   "\u2212\u20b98",
+   32
+  ],
+  [
+   "Polish four",
+   "\u2212\u20b94",
+   28
+  ],
+  [
+   "A spot",
+   "\u2212\u20b95",
+   23
+  ],
+  [
+   "Tools three",
+   "\u2212\u20b93",
+   20
+  ]
+ ],
+ "left_phrase": "Twenty rupees",
+ "volume_phrase": "But fix",
+ "month_phrase": "fifteen thousand",
+ "month": "\u20b915,000",
+ "end_phrase": "Which shop"
+}

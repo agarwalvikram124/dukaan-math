@@ -1,0 +1,62 @@
+{
+ "id": "story-dabur",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This brand's name means doctor Burman. In 1884, in Calcutta, S K Burman was an Ayurvedic practitioner. He made medicines for cholera and malaria. He often travelled by bicycle to sell them. People called him daktar Burman. Daktar plus Burman became Dabur. Nearly a century later, the family moved the business to Delhi. Which Dabur thing is in your home?",
+ "hook": "Daktar +<br>Burman",
+ "hook_end": "In 1884",
+ "scenes": [
+  [
+   "",
+   "footage/dabur/8666764.mp4",
+   0
+  ],
+  [
+   "In 1884",
+   "footage/dabur/36136697.mp4",
+   0
+  ],
+  [
+   "He made",
+   "footage/dabur/8176825.mp4",
+   0
+  ],
+  [
+   "He often",
+   "footage/hero/41455235.mp4",
+   0
+  ],
+  [
+   "People called",
+   "footage/dabur/33601351.mp4",
+   8
+  ],
+  [
+   "Daktar plus",
+   "footage/dabur/9154214.mp4",
+   0
+  ],
+  [
+   "Nearly a",
+   "footage/dabur/35498036.mp4",
+   0
+  ],
+  [
+   "Which Dabur",
+   "footage/dabur/37566925.mp4",
+   0
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1884",
+   "1884",
+   null
+  ],
+  [
+   "Daktar plus",
+   "DABUR",
+   null
+  ]
+ ]
+}

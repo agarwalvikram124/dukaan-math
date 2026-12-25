@@ -1,0 +1,57 @@
+{
+ "id": "story-mysore",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "A world war gave India this famous soap. Mysore had plenty of sandalwood, and much of it went to Europe. Then the First World War stopped the exports. The wood kept piling up. So in 1916, the king of Mysore set up a soap factory in Bangalore. It made soap with real sandalwood oil. That was Mysore Sandal Soap, still made by a government company today. Have you used it?",
+ "hook": "Born from<br>a war",
+ "hook_end": "Mysore had",
+ "scenes": [
+  [
+   "",
+   "footage/sandal/7615783.mp4",
+   0
+  ],
+  [
+   "Mysore had",
+   "footage/sandal/31912208.mp4",
+   0
+  ],
+  [
+   "Then the",
+   "footage/sandal/35853514.mp4",
+   0
+  ],
+  [
+   "The wood",
+   "footage/sandal/34442016.mp4",
+   0
+  ],
+  [
+   "So in",
+   "footage/sandal/31912208.mp4",
+   4
+  ],
+  [
+   "It made",
+   "footage/sandal/7032163.mp4",
+   0
+  ],
+  [
+   "That was",
+   "footage/sandal/7250223.mp4",
+   0
+  ],
+  [
+   "Have you",
+   "footage/sandal/7250825.mp4",
+   0
+  ]
+ ],
+ "stamps": [
+  [
+   "So in",
+   "1916",
+   null
+  ]
+ ]
+}

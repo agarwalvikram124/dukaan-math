@@ -1,0 +1,92 @@
+{
+ "id": "press-wala",
+ "price": 10,
+ "sizzle": 0.0,
+ "script": "Ironing one shirt costs ten rupees. The press wala keeps only three. So where does it go? Power or coal, three rupees. Space rent, two. Pick up and drop, one. Wear on the iron, one. Three rupees left. But press a hundred and fifty clothes a day, and that's thirteen thousand five hundred a month. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b93",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/ironing/36302139.mp4",
+   0
+  ],
+  [
+   "The press",
+   "footage/ironing/40856097.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/ironing/36302138.mp4",
+   0
+  ],
+  [
+   "Power or",
+   "footage/ironing/36302139.mp4",
+   6
+  ],
+  [
+   "Space rent",
+   "footage/ironing/40856097.mp4",
+   6
+  ],
+  [
+   "Pick up",
+   "footage/ironing/36302138.mp4",
+   6
+  ],
+  [
+   "Wear on",
+   "footage/ironing/36302139.mp4",
+   12
+  ],
+  [
+   "Three rupees left",
+   "footage/ironing/36302138.mp4",
+   10
+  ],
+  [
+   "But press",
+   "footage/ironing/36302139.mp4",
+   17
+  ],
+  [
+   "and that's",
+   "footage/ironing/40856097.mp4",
+   11
+  ],
+  [
+   "Which shop",
+   "footage/ironing/36302138.mp4",
+   15
+  ]
+ ],
+ "stamps": [
+  [
+   "Power or",
+   "\u2212\u20b93",
+   7
+  ],
+  [
+   "Space rent",
+   "\u2212\u20b92",
+   5
+  ],
+  [
+   "Pick up",
+   "\u2212\u20b91",
+   4
+  ],
+  [
+   "Wear on",
+   "\u2212\u20b91",
+   3
+  ]
+ ],
+ "left_phrase": "Three rupees left",
+ "volume_phrase": "But press",
+ "month_phrase": "thirteen thousand",
+ "month": "\u20b913,500",
+ "end_phrase": "Which shop"
+}

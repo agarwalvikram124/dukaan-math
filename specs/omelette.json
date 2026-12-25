@@ -1,0 +1,102 @@
+{
+ "id": "omelette",
+ "price": 40,
+ "sizzle": 0.0,
+ "script": "This bread omelette costs forty rupees. The stall keeps only ten. So where does it go? Two eggs, fourteen rupees. Bread, five. Onion and masala, three. Butter and oil, five. Gas and plate, three. Ten rupees left. But sell a hundred a day, and that's thirty thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b910",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/bread/6288849.mp4",
+   0
+  ],
+  [
+   "The stall",
+   "footage/omelette/36962907.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/omelette/36962907.mp4",
+   4
+  ],
+  [
+   "Two eggs",
+   "footage/omelette/6288841.mp4",
+   3
+  ],
+  [
+   "Bread five",
+   "footage/bread/36971553.mp4",
+   0
+  ],
+  [
+   "Onion and",
+   "footage/omelette/36962907.mp4",
+   7
+  ],
+  [
+   "Butter and",
+   "footage/omelette/6289316.mp4",
+   0
+  ],
+  [
+   "Gas and",
+   "footage/omelette/36962907.mp4",
+   9
+  ],
+  [
+   "Ten rupees",
+   "footage/omelette/6289315.mp4",
+   0
+  ],
+  [
+   "But sell",
+   "footage/omelette/36962907.mp4",
+   2
+  ],
+  [
+   "and that's",
+   "footage/omelette/6289315.mp4",
+   5
+  ],
+  [
+   "Which shop",
+   "footage/bread/6288849.mp4",
+   4
+  ]
+ ],
+ "stamps": [
+  [
+   "Two eggs",
+   "\u2212\u20b914",
+   26
+  ],
+  [
+   "Bread five",
+   "\u2212\u20b95",
+   21
+  ],
+  [
+   "Onion and",
+   "\u2212\u20b93",
+   18
+  ],
+  [
+   "Butter and",
+   "\u2212\u20b95",
+   13
+  ],
+  [
+   "Gas and",
+   "\u2212\u20b93",
+   10
+  ]
+ ],
+ "left_phrase": "Ten rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "thirty thousand",
+ "month": "\u20b930,000",
+ "end_phrase": "Which shop"
+}
