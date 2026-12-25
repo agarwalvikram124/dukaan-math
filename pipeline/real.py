@@ -46,17 +46,16 @@ scenes=[(0 if not ph else at(ph),f,src) for ph,f,src in S["scenes"]]
 cuts=[]
 for i,(st,f,src) in enumerate(scenes):
     end=scenes[i+1][0] if i+1<len(scenes) else total
-    n=max(1,round((end-st)/1.6)); L=(end-st)/n
+    L=end-st   # one continuous shot per line: no jump cuts inside a clip
     length=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]))
-    for k in range(n):
-        s0=min(src+k*L*1.3, max(0,length-L-0.05))
-        cuts.append((f,round(s0,2),L,1.0 if k%2==0 else 1.18,round(st+k*L,3)))
+    cuts.append((f,round(min(src,max(0,length-L-0.05)),2),L,i%2,round(st,3)))
 args=["ffmpeg","-y","-loglevel","error"]
 for f,s0,L,z,_ in cuts: args+=["-ss",str(s0),"-t",f"{L+0.3:.3f}","-i",f]
 fl="";frames=0
 for i,(f,s0,L,z,st) in enumerate(cuts):
     n=round((st+L)*30)-frames; frames+=n
-    fl+=f"[{i}:v]scale={int(1080*z)//2*2}:{int(1920*z)//2*2}:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},setpts=PTS-STARTPTS,setsar=1[v{i}];"
+    p=f"on/{max(n-1,1)}" if not z else f"(1-on/{max(n-1,1)})"   # slow push in, then slow pull out, alternating
+    fl+=f"[{i}:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,fps=30,tpad=stop_mode=clone:stop_duration=2,trim=end_frame={n},setpts=PTS-STARTPTS,zoompan=z='1+0.07*{p}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,setsar=1[v{i}];"
 fl+="".join(f"[v{i}]" for i in range(len(cuts)))+f"concat=n={len(cuts)}:v=1:a=0[v]"
 run(*args,"-filter_complex",fl,"-map","[v]","-c:v","libx264","-crf","20","-g","30","-pix_fmt","yuv420p",f"{W}/assets/bg.mp4")
 # ---- sound: self-made sizzle, soft beat, cash-register dings and cut whooshes (no third-party audio)
@@ -69,10 +68,10 @@ lav("(random(0)-0.5)*(0.16+0.5*gt(random(1)\\,0.9985))",total,"sizzle","highpass
 lav("0.5*sin(2*PI*55*t)*exp(-18*mod(t\\,0.545))+0.10*(random(0)-0.5)*exp(-60*mod(t+0.272\\,0.545))+0.07*sin(2*PI*if(lt(mod(t\\,4.36)\\,2.18)\\,220\\,196)*t)*exp(-7*mod(t\\,0.2725))",total,"beat")
 lav("0.5*(sin(2*PI*1568*t)+0.7*sin(2*PI*2093*t))*exp(-9*t)",0.7,"ding")
 lav("(random(0)-0.5)*sin(PI*t/0.22)",0.22,"whoosh","highpass=f=900,lowpass=f=6000")
-hits=[(s,"ding",0.45) for s,_,_ in stamps]+([] if STORY else [(at(S["left_phrase"]),"ding",0.6)])+[(st,"whoosh",0.35) for st,_,_ in scenes[1:]]
+hits=[]   # no transition or stamp sound effects: the owner found them weird
 a=["ffmpeg","-y","-loglevel","error","-i",vo,"-i",f"{W}/assets/sizzle.wav","-i",f"{W}/assets/beat.wav"]
 for _,n,_ in hits: a+=["-i",f"{W}/assets/{n}.wav"]
-m=f"[0:a]aresample=48000,volume=1.5[m0];[1:a]volume={S.get('sizzle',0.22)}[m1];[2:a]volume=0.28[m2];"
+m=f"[0:a]aresample=48000,volume=1.5[m0];[1:a]volume={S.get('sizzle',0.22)}[m1];[2:a]volume=0.14[m2];"
 for k,(s0,_,v) in enumerate(hits): m+=f"[{k+3}:a]adelay={int(s0*1000)}:all=1,volume={v}[m{k+3}];"
 m+="".join(f"[m{k}]" for k in range(len(hits)+3))+f"amix=inputs={len(hits)+3}:normalize=0:duration=longest,atrim=0:{total},loudnorm=I=-14:TP=-1.5[a]"
 run(*a,"-filter_complex",m,"-map","[a]","-ar","48000",f"{W}/assets/mix.wav")
@@ -106,7 +105,6 @@ if not STORY:
     m0=at(S["month_phrase"])
     el+=f'<div id="mon" class="abs cost clip" data-start="{m0}" data-duration="{round(at(S["end_phrase"])-m0,2)}" data-track-index="3"><span class="mon">≈ {S["month"]}<small>a month*</small></span></div>\n'
     js+=f'tl.fromTo("#mon span",{{scale:2,opacity:0}},{{scale:1,opacity:1,duration:0.25,ease:"power4.out"}},{m0});\n'
-for st,_,_ in scenes[1:]: js+=f'tl.fromTo("#bg",{{scale:1.14}},{{scale:1,duration:0.25,ease:"power3.out",immediateRender:false}},{st});\n'
 BRAND="DUKAAN MATH · LALAJI STORIES" if STORY else "DUKAAN MATH"
 FOOT="FOOTAGE: PEXELS (ILLUSTRATIVE) · FACTS: WIKIPEDIA" if STORY else "*ALL COSTS ARE ESTIMATES, BEFORE RENT · FOOTAGE: PEXELS"
 html=f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
