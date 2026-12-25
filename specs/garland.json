@@ -1,0 +1,102 @@
+{
+ "id": "garland",
+ "price": 40,
+ "sizzle": 0.0,
+ "script": "This flower garland costs forty rupees. The seller keeps only twelve. So where does it go? Marigold, fourteen rupees. Other flowers, six. Leaves and transport, three. Thread, just one. And wilted flowers, four rupees, thrown away. Twelve rupees left. But sell seventy a day, and that's about twenty five thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b912",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/garland/35007405.mp4",
+   3
+  ],
+  [
+   "The seller",
+   "footage/garland/8811002.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/garland/34634799.mp4",
+   0
+  ],
+  [
+   "Marigold",
+   "footage/garland/40947918.mp4",
+   0
+  ],
+  [
+   "Other flowers",
+   "footage/garland/31219877.mp4",
+   1
+  ],
+  [
+   "Leaves and",
+   "footage/garland/34634799.mp4",
+   2
+  ],
+  [
+   "Thread just",
+   "footage/garland/8811002.mp4",
+   7
+  ],
+  [
+   "And wilted",
+   "footage/garland/40947918.mp4",
+   7
+  ],
+  [
+   "Twelve rupees",
+   "footage/garland/8811002.mp4",
+   3
+  ],
+  [
+   "But sell",
+   "footage/garland/31219877.mp4",
+   4
+  ],
+  [
+   "and that's",
+   "footage/garland/35007405.mp4",
+   0
+  ],
+  [
+   "Which shop",
+   "footage/garland/35007405.mp4",
+   4.5
+  ]
+ ],
+ "stamps": [
+  [
+   "Marigold",
+   "\u2212\u20b914",
+   26
+  ],
+  [
+   "Other flowers",
+   "\u2212\u20b96",
+   20
+  ],
+  [
+   "Leaves and",
+   "\u2212\u20b93",
+   17
+  ],
+  [
+   "Thread just",
+   "\u2212\u20b91",
+   16
+  ],
+  [
+   "And wilted",
+   "\u2212\u20b94",
+   12
+  ]
+ ],
+ "left_phrase": "Twelve rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "twenty five",
+ "month": "\u20b925,200",
+ "end_phrase": "Which shop"
+}
