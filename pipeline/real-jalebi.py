@@ -43,8 +43,8 @@ html=f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name=
 #brand{{left:0;top:130px;width:1080px;text-align:center;font-size:36px;letter-spacing:8px;-webkit-text-stroke:6px #000;paint-order:stroke fill}}
 </style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
 <video id="bg" class="abs" src="assets/bg.mp4" data-start="0" data-duration="{total}" data-track-index="1" muted playsinline></video>
-<div id="shade" class="abs"></div><div id="brand" class="abs">DUKAAN MATH</div>
-{el}<div id="foot" class="abs">*ALL COSTS ARE ESTIMATES, BEFORE RENT · FOOTAGE: PEXELS</div>
+<div id="shade" class="abs clip" data-start="0" data-duration="{total}" data-track-index="5"></div><div id="brand" class="abs clip" data-start="0" data-duration="{total}" data-track-index="6">DUKAAN MATH</div>
+{el}<div id="foot" class="abs clip" data-start="0" data-duration="{total}" data-track-index="7">*ALL COSTS ARE ESTIMATES, BEFORE RENT · FOOTAGE: PEXELS</div>
 <audio id="vo" src="assets/vo.wav" data-start="0" data-duration="{round(min(total,float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f"{W}/assets/vo.wav"]))),2)}" data-track-index="10"></audio>
 </div><script>const tl=gsap.timeline({{paused:true}});
 {js}tl.to({{}},{{duration:{total}}},0);
