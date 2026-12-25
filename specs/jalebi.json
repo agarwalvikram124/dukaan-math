@@ -1,0 +1,102 @@
+{
+ "id": "jalebi",
+ "price": 30,
+ "sizzle": 0.12,
+ "script": "This jalebi plate costs thirty rupees. He keeps only nine. So where does the rest go? Batter is cheap, just three rupees. The oil hurts, eight rupees a plate. Six more for sugar syrup. One for gas and colour. Three for the plate. Nine rupees left. But sell ninety plates a day, and that's twenty four thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b99",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/jalebi/20590897.mp4",
+   13.6
+  ],
+  [
+   "He keeps",
+   "footage/jalebi/41340152.mp4",
+   0.2
+  ],
+  [
+   "So where",
+   "footage/jalebi/20590897.mp4",
+   2.0
+  ],
+  [
+   "Batter",
+   "footage/jalebi/20590897.mp4",
+   12.2
+  ],
+  [
+   "The oil",
+   "footage/jalebi/20590897.mp4",
+   3.6
+  ],
+  [
+   "Six more",
+   "footage/jalebi/41340150.mp4",
+   1.6
+  ],
+  [
+   "One for",
+   "footage/jalebi/20590897.mp4",
+   6.0
+  ],
+  [
+   "Three for",
+   "footage/jalebi/41340150.mp4",
+   3.4
+  ],
+  [
+   "Nine rupees left",
+   "footage/jalebi/41340152.mp4",
+   2.6
+  ],
+  [
+   "But sell",
+   "footage/jalebi/41340152.mp4",
+   0.4
+  ],
+  [
+   "and that's",
+   "footage/jalebi/20590897.mp4",
+   9.0
+  ],
+  [
+   "Which shop",
+   "footage/jalebi/20590897.mp4",
+   14.2
+  ]
+ ],
+ "stamps": [
+  [
+   "three rupees",
+   "\u2212\u20b93",
+   27
+  ],
+  [
+   "eight rupees",
+   "\u2212\u20b98",
+   19
+  ],
+  [
+   "Six more",
+   "\u2212\u20b96",
+   13
+  ],
+  [
+   "One for",
+   "\u2212\u20b91",
+   12
+  ],
+  [
+   "Three for",
+   "\u2212\u20b93",
+   9
+  ]
+ ],
+ "left_phrase": "Nine rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "twenty four",
+ "month": "\u20b924,300",
+ "end_phrase": "Which shop"
+}

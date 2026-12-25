@@ -12,12 +12,11 @@ STORY=S.get("kind")=="story"
 KIND,SPEED=("story",1.04) if STORY else ("breakdown",1.08)
 SPEECH=S.get("speech",SCRIPT)
 vo=f"{W}/assets/vo.wav"
-if not os.path.exists(f"{W}/script.txt") or open(f"{W}/script.txt").read()!=SPEECH:
-    js=f'import {{pathToFileURL}} from "node:url"; const {{speak}} = await import(pathToFileURL("{os.path.abspath("pipeline/tts.mjs")}").href); await speak({{kind:"{KIND}", d:{{speed:{SPEED}}}, text:{json.dumps(SPEECH)}, wav:"{os.path.abspath(vo)}"}});'
-    open(f"{W}/vo.mjs","w").write(js); run("node",f"{W}/vo.mjs")
-    os.makedirs(f"{W}/t",exist_ok=True); run("ffmpeg","-y","-loglevel","error","-i",vo,"-ar","16000",f"{W}/t/s.wav")
-    subprocess.run(["node",CLI,"transcribe","s.wav"],cwd=f"{W}/t",check=True,capture_output=True)
-    open(f"{W}/script.txt","w").write(SPEECH)
+GEM=f"voice/gemini/{S['id']}.wav"
+if not os.path.exists(GEM): raise SystemExit("missing Gemini voiceover "+GEM)
+run("ffmpeg","-y","-loglevel","error","-i",GEM,"-ar","48000","-ac","1",vo)
+os.makedirs(f"{W}/t",exist_ok=True); run("ffmpeg","-y","-loglevel","error","-i",vo,"-ar","16000",f"{W}/t/s.wav")
+subprocess.run(["node",CLI,"transcribe","s.wav"],cwd=f"{W}/t",check=True,capture_output=True)
 heard=json.load(open(f"{W}/t/transcript.json")); heard=heard if isinstance(heard,list) else heard["words"]
 norm=lambda w: re.sub(r"[^a-z0-9]","",w.lower())
 words=SCRIPT.split(); times=[None]*len(words)
@@ -40,7 +39,7 @@ def at(phrase):
     for i in range(len(words)):
         if [norm(w) for w in words[i:i+len(p)]]==p: return round(times[i],2)
     raise SystemExit("phrase not found: "+phrase)
-if dur<len(words)*0.2: os.remove(f"{W}/script.txt"); raise SystemExit("voiceover came back cut short; run again")
+if dur<len(words)*0.2: raise SystemExit("voiceover came back cut short; regenerate it")
 total=round(dur+0.7,2)
 scenes=[(0 if not ph else at(ph),f,src) for ph,f,src in S["scenes"]]
 cuts=[]
