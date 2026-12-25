@@ -1,0 +1,82 @@
+{
+ "id": "coconut",
+ "price": 40,
+ "sizzle": 0.03,
+ "script": "This coconut water costs forty rupees. The seller keeps only thirteen. So where does it go? The coconut itself is twenty two rupees, more than half. Bringing it into the city, three rupees. Straw and cleaning, two rupees. Thirteen rupees left. But sell a hundred and twenty a day, and that's forty six thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only ₹13",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/coconut/37060860.mp4",
+   4.0
+  ],
+  [
+   "The seller",
+   "footage/coconut/37060860.mp4",
+   14.0
+  ],
+  [
+   "So where",
+   "footage/coconut/35521789.mp4",
+   0.5
+  ],
+  [
+   "The coconut itself",
+   "footage/coconut/37060860.mp4",
+   6.0
+  ],
+  [
+   "Bringing it",
+   "footage/coconut/35521789.mp4",
+   2.5
+  ],
+  [
+   "Straw and",
+   "footage/coconut/37060860.mp4",
+   16.2
+  ],
+  [
+   "Thirteen rupees left",
+   "footage/coconut/37060860.mp4",
+   12.0
+  ],
+  [
+   "But sell",
+   "footage/coconut/35521789.mp4",
+   3.8
+  ],
+  [
+   "and that's",
+   "footage/coconut/37060860.mp4",
+   0.5
+  ],
+  [
+   "Which shop",
+   "footage/coconut/37060860.mp4",
+   9.0
+  ]
+ ],
+ "stamps": [
+  [
+   "twenty two",
+   "−₹22",
+   18
+  ],
+  [
+   "three rupees",
+   "−₹3",
+   15
+  ],
+  [
+   "two rupees. Thirteen",
+   "−₹2",
+   13
+  ]
+ ],
+ "left_phrase": "Thirteen rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "forty six",
+ "month": "₹46,800",
+ "end_phrase": "Which shop"
+}

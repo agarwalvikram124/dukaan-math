@@ -1,4 +1,4 @@
-OWNER RULE (2026-12-26), overrides older format, voice-speed and cartoon rules: make videos ONLY in the real-footage style of pipeline/real-jalebi.py (licensed footage, hook on the first frame, cuts about every 1.6 s, one-take Deepgram voiceover, word-by-word captions, self-made sound, estimates label). No cartoon or flat-drawing videos. Score each video honestly; do not upload below 8/10. New footage or photo downloads need the owner's OK: if none is approved for a topic, do not render a substitute; report the clips you want and stop.
+OWNER RULE (2026-12-26), overrides older format, voice-speed and cartoon rules: make videos ONLY in the real-footage style of pipeline/real.py specs/<id>.json (licensed footage, hook on the first frame, cuts about every 1.6 s, one-take Deepgram voiceover, word-by-word captions, self-made sound, estimates label). No cartoon or flat-drawing videos. Score each video honestly; do not upload below 8/10. New footage or photo downloads need the owner's OK: if none is approved for a topic, do not render a substitute; report the clips you want and stop.
 
 # Craft rules for every Dukaan Math video (READ BEFORE MAKING ONE)
 

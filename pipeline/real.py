@@ -1,13 +1,13 @@
 # Jalebi Short cut from licensed Pexels footage (footage/jalebi) with a one-take voiceover (build/jalebi-real/assets/vo.wav).
-import subprocess, os
-W="build/jalebi-real"; F="footage/jalebi"
+import subprocess, os, sys, shutil
+S=__import__("json").load(open(sys.argv[1]))
+W="build/real-"+S["id"]; OUT=os.path.abspath(f"output/{S['id']}.mp4")
+os.makedirs(W+"/assets",exist_ok=True); os.makedirs("output",exist_ok=True)
+for f in ("hyperframes.json","meta.json","package.json"): shutil.copy("video01/"+f,W)
 def run(*a): subprocess.run(a,check=True)
-A,B,C=f"{F}/20590897.mp4",f"{F}/41340150.mp4",f"{F}/41340152.mp4"
 import json, difflib, re
 CLI=os.path.abspath(".agents/skills/hyperframes/scripts/plugin-cli.mjs")
-SCRIPT=("This jalebi plate costs thirty rupees. He keeps only nine. So where does the rest go? Batter is cheap, just three rupees. "
-"The oil hurts, eight rupees a plate. Six more for sugar syrup. One for gas and colour. Three for the plate. Nine rupees left. "
-"But sell ninety plates a day, and that's twenty four thousand a month, before rent. Which shop should we open up next?")
+SCRIPT=S["script"]
 vo=f"{W}/assets/vo.wav"
 if not os.path.exists(f"{W}/script.txt") or open(f"{W}/script.txt").read()!=SCRIPT:
     js=f'import {{pathToFileURL}} from "node:url"; const {{speak}} = await import(pathToFileURL("{os.path.abspath("pipeline/tts.mjs")}").href); await speak({{kind:"breakdown", d:{{speed:1.08}}, text:{json.dumps(SCRIPT)}, wav:"{os.path.abspath(vo)}"}});'
@@ -38,9 +38,7 @@ def at(phrase):
         if [norm(w) for w in words[i:i+len(p)]]==p: return round(times[i],2)
     raise SystemExit("phrase not found: "+phrase)
 total=round(dur+0.7,2)
-# scenes start on the word that names them: (start, file, source start)
-scenes=[(0,A,13.6),(at("He keeps"),C,0.2),(at("So where"),A,2.0),(at("Batter"),A,12.2),(at("The oil"),A,3.6),(at("Six more"),B,1.6),
-        (at("One for"),A,6.0),(at("Three for"),B,3.4),(at("Nine rupees left"),C,2.6),(at("But sell"),C,0.4),(at("and that's"),A,9.0),(at("Which shop"),A,14.2)]
+scenes=[(0 if not ph else at(ph),f,src) for ph,f,src in S["scenes"]]
 cuts=[]
 for i,(st,f,src) in enumerate(scenes):
     end=scenes[i+1][0] if i+1<len(scenes) else total
@@ -58,7 +56,7 @@ for i,(f,s0,L,z,st) in enumerate(cuts):
 fl+="".join(f"[v{i}]" for i in range(len(cuts)))+f"concat=n={len(cuts)}:v=1:a=0[v]"
 run(*args,"-filter_complex",fl,"-map","[v]","-c:v","libx264","-crf","20","-g","30","-pix_fmt","yuv420p",f"{W}/assets/bg.mp4")
 # ---- sound: self-made sizzle, soft beat, cash-register dings and cut whooshes (no third-party audio)
-stamps=[(at("three rupees"),"−₹3",27),(at("eight rupees"),"−₹8",19),(at("Six more"),"−₹6",13),(at("One for"),"−₹1",12),(at("Three for"),"−₹3",9)]
+stamps=[(at(ph),lab,v) for ph,lab,v in S["stamps"]]
 def lav(expr,d,name,af=None):
     a=["ffmpeg","-y","-loglevel","error","-f","lavfi","-i",f"aevalsrc='{expr}':s=48000:d={d}"]
     if af: a+=["-af",af]
@@ -67,10 +65,10 @@ lav("(random(0)-0.5)*(0.16+0.5*gt(random(1)\\,0.9985))",total,"sizzle","highpass
 lav("0.5*sin(2*PI*55*t)*exp(-18*mod(t\\,0.545))+0.10*(random(0)-0.5)*exp(-60*mod(t+0.272\\,0.545))+0.07*sin(2*PI*if(lt(mod(t\\,4.36)\\,2.18)\\,220\\,196)*t)*exp(-7*mod(t\\,0.2725))",total,"beat")
 lav("0.5*(sin(2*PI*1568*t)+0.7*sin(2*PI*2093*t))*exp(-9*t)",0.7,"ding")
 lav("(random(0)-0.5)*sin(PI*t/0.22)",0.22,"whoosh","highpass=f=900,lowpass=f=6000")
-hits=[(s,"ding",0.45) for s,_,_ in stamps]+[(at("Nine rupees left"),"ding",0.6)]+[(st,"whoosh",0.35) for st,_,_ in scenes[1:]]
+hits=[(s,"ding",0.45) for s,_,_ in stamps]+[(at(S["left_phrase"]),"ding",0.6)]+[(st,"whoosh",0.35) for st,_,_ in scenes[1:]]
 a=["ffmpeg","-y","-loglevel","error","-i",vo,"-i",f"{W}/assets/sizzle.wav","-i",f"{W}/assets/beat.wav"]
 for _,n,_ in hits: a+=["-i",f"{W}/assets/{n}.wav"]
-m="[0:a]aresample=48000,volume=1.5[m0];[1:a]volume=0.22[m1];[2:a]volume=0.28[m2];"
+m=f"[0:a]aresample=48000,volume=1.5[m0];[1:a]volume={S.get('sizzle',0.22)}[m1];[2:a]volume=0.28[m2];"
 for k,(s0,_,v) in enumerate(hits): m+=f"[{k+3}:a]adelay={int(s0*1000)}:all=1,volume={v}[m{k+3}];"
 m+="".join(f"[m{k}]" for k in range(len(hits)+3))+f"amix=inputs={len(hits)+3}:normalize=0:duration=longest,atrim=0:{total},loudnorm=I=-14:TP=-1.5[a]"
 run(*a,"-filter_complex",m,"-map","[a]","-ar","48000",f"{W}/assets/mix.wav")
@@ -81,7 +79,6 @@ for i,w in enumerate(words):
     if len(g)==3 or w[-1] in ".,?": groups.append(g); g=[]
 if g: groups.append(g)
 el="";js=""
-show={"thirty":"₹30","nine.":"₹9.","three":"₹3","eight":"₹8"}
 for gi,g in enumerate(groups):
     s0=round(times[g[0]],2) if gi else 0.0
     e=round(times[groups[gi+1][0]],2) if gi+1<len(groups) else total
@@ -94,16 +91,15 @@ for i,(s0,t,_) in enumerate(stamps):
     e=round(min(s0+1.3,stamps[i+1][0] if i+1<len(stamps) else s0+1.3),2)
     el+=f'<div id="k{i}" class="abs cost clip" data-start="{s0}" data-duration="{round(e-s0,2)}" data-track-index="3"><span>{t}</span></div>\n'
     js+=f'tl.fromTo("#k{i} span",{{scale:2.8,opacity:0,rotation:-16}},{{scale:1,opacity:1,rotation:-6,duration:0.2,ease:"power4.out"}},{s0});\n'
-keep=at("He keeps")
-el+=f'<div id="hook" class="abs hook clip" data-start="0" data-duration="{at("So where")}" data-track-index="8"><span>He keeps<br>only ₹9</span></div>\n'
+el+=f'<div id="hook" class="abs hook clip" data-start="0" data-duration="{at(S["hook_end"])}" data-track-index="8"><span>{S["hook"]}</span></div>\n'
 js+='tl.fromTo("#hook span",{scale:1.5},{scale:1,duration:0.3,ease:"power4.out"},0);\n'
-left=[(0,30)]+[(s0,v) for s0,_,v in stamps]
+left=[(0,S["price"])]+[(s0,v) for s0,_,v in stamps]
 for i,(s0,v) in enumerate(left):
-    e=left[i+1][0] if i+1<len(left) else at("But sell")
+    e=left[i+1][0] if i+1<len(left) else at(S["volume_phrase"])
     el+=f'<div id="l{i}" class="abs left clip" data-start="{s0}" data-duration="{round(e-s0,2)}" data-track-index="4"><span>₹{v}</span></div>\n'
     if i: js+=f'tl.fromTo("#l{i} span",{{y:-40,scale:1.35}},{{y:0,scale:1,duration:0.25,ease:"back.out(2)"}},{s0});\n'
-m0=at("twenty four")
-el+=f'<div id="mon" class="abs cost clip" data-start="{m0}" data-duration="{round(at("Which shop")-m0,2)}" data-track-index="3"><span class="mon">≈ ₹24,300<small>a month*</small></span></div>\n'
+m0=at(S["month_phrase"])
+el+=f'<div id="mon" class="abs cost clip" data-start="{m0}" data-duration="{round(at(S["end_phrase"])-m0,2)}" data-track-index="3"><span class="mon">≈ {S["month"]}<small>a month*</small></span></div>\n'
 js+=f'tl.fromTo("#mon span",{{scale:2,opacity:0}},{{scale:1,opacity:1,duration:0.25,ease:"power4.out"}},{m0});\n'
 for st,_,_ in scenes[1:]: js+=f'tl.fromTo("#bg",{{scale:1.14}},{{scale:1,duration:0.25,ease:"power3.out",immediateRender:false}},{st});\n'
 html=f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
@@ -129,5 +125,5 @@ html=f"""<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name=
 {js}tl.to({{}},{{duration:{total}}},0);
 window.__timelines["main"]=tl; tl.seek(0);</script></body></html>"""
 open(f"{W}/index.html","w").write(html)
-subprocess.run(["node",CLI,"render","--quality","looks","-o",os.path.abspath("output/video-14-real.mp4")],cwd=W,check=True)
+subprocess.run(["node",CLI,"render","--quality","looks","-o",OUT],cwd=W,check=True)
 print("total",total,"cuts",len(cuts),"unmatched-safe words",len(words))

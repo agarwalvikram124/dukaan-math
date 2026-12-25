@@ -1,0 +1,22 @@
+<svg id="hero" class="abs" style="left:380px;top:765px" width="320" height="290" viewBox="0 0 400 400"><circle cx="110" cy="170" r="70" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="165" y="150" width="200" height="40" rx="10" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="110" cy="170" r="26" fill="#f4e9d0" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M230 188 v45 h30 v-25 h25 v40 h32 v-25 h25 v-35" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="215" y="290" width="150" height="28" rx="10" fill="#9aa3a8" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="150" y="292" width="70" height="24" rx="10" fill="#d9573b" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 120 l18 -26 M300 120 l28 -6 M300 120 l6 -30" fill="none" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M345 135 l18 -26 M345 135 l28 -6 M345 135 l6 -30" fill="none" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="80" cy="95" r="55" fill="none" stroke="#57793a" stroke-width="14"/></svg>
+<svg id="prod" class="abs" style="left:520px;top:1320px" width="480" height="560" viewBox="0 0 400 470">
+  <circle cx="200" cy="200" r="195" fill="#f4e9d0" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="L L0"><circle cx="110" cy="170" r="70" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="165" y="150" width="200" height="40" rx="10" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="110" cy="170" r="26" fill="#f4e9d0" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><g class="L L1"><path d="M230 188 v45 h30 v-25 h25 v40 h32 v-25 h25 v-35" fill="#e8b23a" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><g class="L L2"><rect x="215" y="290" width="150" height="28" rx="10" fill="#9aa3a8" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><rect x="150" y="292" width="70" height="24" rx="10" fill="#d9573b" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><g class="L L3"><path d="M300 120 l18 -26 M300 120 l28 -6 M300 120 l6 -30" fill="none" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M345 135 l18 -26 M345 135 l28 -6 M345 135 l6 -30" fill="none" stroke="#33261f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><g class="L L4"><circle cx="80" cy="95" r="55" fill="none" stroke="#57793a" stroke-width="14"/></g>
+  <text id="wlabel" x="200" y="455" text-anchor="middle" font-size="44" fill="#f4e9d0" stroke="#33261f" stroke-width="9" paint-order="stroke">DUPLICATE KEY</text>
+</svg>
+<!--JS-->
+{
+  const C = {{COSTS}}, W = ["blank key", "cutting", "file", "sparks", "key ring"];
+  tl.fromTo("#hero", { scale: 0, rotation: -20, transformOrigin: "50% 50%" }, { scale: 1, rotation: 0, duration: 0.6, ease: "back.out(1.8)" }, 0.1);
+  tl.to("#hero", { rotation: 6, duration: 0.4, yoyo: true, repeat: 9, ease: "sine.inOut" }, 0.8);
+  tl.to("#hero", { opacity: 0, y: 40, duration: 0.3 }, {{GUESS_START}} - 0.2);
+  tl.fromTo("#prod", { scale: 0.2, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)" }, {{GUESS_START}});
+  const word = document.getElementById("wlabel");
+  tl.set("#prod .L", { opacity: 0.14 }, 0);
+  C.forEach((t, i) => {
+    tl.fromTo("#prod .L" + i, { opacity: 0.14, y: -90 }, { opacity: 1, y: 0, duration: 0.55, ease: "bounce.out", immediateRender: false }, t + 0.15);
+    tl.set(word, { textContent: W[i].toUpperCase() }, t);
+  });
+  tl.set(word, { textContent: "DUPLICATE KEY" }, C[4] + 2);
+  tl.to("#prod", { rotation: 4, duration: 0.5, yoyo: true, repeat: 11, ease: "sine.inOut" }, C[4] + 1);
+}
