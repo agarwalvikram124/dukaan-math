@@ -10,7 +10,7 @@
       "bg": "street",
       "expr": "shock",
       "props": [
-        "bucket",
+        "bottle",
         "coins"
       ],
       "fx": [
@@ -24,8 +24,8 @@
       "bg": "shop",
       "expr": "smile",
       "props": [
-        "shop",
-        "paper"
+        "bottle",
+        "shop"
       ]
     },
     {
@@ -34,8 +34,8 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "coins",
-        "bell"
+        "bottle",
+        "coins"
       ]
     },
     {
@@ -44,8 +44,8 @@
       "bg": "street",
       "expr": "fire",
       "props": [
-        "coins",
-        "shop"
+        "bottle",
+        "coins"
       ],
       "fx": [
         "impact"
@@ -57,8 +57,8 @@
       "bg": "shop",
       "expr": "smile",
       "props": [
-        "family",
-        "bucket"
+        "bottle",
+        "family"
       ]
     },
     {
@@ -67,8 +67,8 @@
       "bg": "skyline",
       "expr": "fire",
       "props": [
-        "chart",
-        "family"
+        "bottle",
+        "chart"
       ],
       "fx": [
         "impact",
@@ -82,8 +82,8 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "paper",
-        "bell"
+        "bottle",
+        "paper"
       ]
     },
     {
@@ -92,8 +92,8 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "bell",
-        "coins"
+        "bottle",
+        "bell"
       ]
     }
   ]

@@ -1,0 +1,46 @@
+<svg id="hero" class="abs" style="left:330px;top:770px" width="420" height="270" viewBox="0 0 420 270">
+  <ellipse cx="210" cy="205" rx="195" ry="52" fill="#9fc4c7" stroke="#33261f" stroke-width="7"/>
+  <g class="jh" transform="translate(130 165)"></g><g class="jh" transform="translate(290 165)"></g><g class="jh" transform="translate(210 105)"></g>
+</svg>
+<svg id="wok" class="abs" style="left:465px;top:1315px" width="600" height="500" viewBox="0 0 600 500">
+  <path d="M40 215 Q60 420 300 425 Q540 420 560 215 Z" fill="#33261f"/>
+  <ellipse cx="300" cy="215" rx="265" ry="92" fill="#e8b23a" stroke="#33261f" stroke-width="14"/>
+  <ellipse id="syrup" cx="300" cy="215" rx="250" ry="80" fill="#d9731f" opacity="0"/>
+  <g id="bubbles" fill="#fff3c4" stroke="#b5761c" stroke-width="3"></g>
+  <g class="jw" transform="translate(170 215) scale(1 .62)"></g><g class="jw" transform="translate(315 250) scale(1 .62)"></g><g class="jw" transform="translate(435 200) scale(1 .62)"></g>
+  <g id="cone"><path d="M0 0 L70 -150 L-10 -175 Z" fill="#f4e9d0" stroke="#33261f" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="-172" r="38" fill="#d39a6a" stroke="#33261f" stroke-width="7"/></g>
+  <text id="wlabel" x="300" y="478" text-anchor="middle" font-size="44" fill="#f4e9d0" stroke="#33261f" stroke-width="8" paint-order="stroke">JALEBI</text>
+</svg>
+<!--JS-->
+{
+  const NS = "http://www.w3.org/2000/svg";
+  const spiral = (r) => { let d = "M0 0"; for (let a = 0.3; a <= 15.7; a += 0.3) { const k = r * a / 15.7; d += " L" + (k * Math.cos(a)).toFixed(1) + " " + (k * Math.sin(a)).toFixed(1); } return d + " L" + r + " " + (-r * 0.7).toFixed(1); };
+  const path = (g, cls, color, w, r) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", spiral(r)); p.setAttribute("fill", "none"); p.setAttribute("stroke", color); p.setAttribute("stroke-width", w); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round"); p.setAttribute("pathLength", "1"); p.setAttribute("class", cls); g.appendChild(p); return p; };
+  document.querySelectorAll(".jh").forEach((g) => { path(g, "ho", "#8a3d0c", 24, 70); path(g, "hf", "#f08a1d", 16, 70); });
+  document.querySelectorAll(".jw").forEach((g, i) => { path(g, "w w" + i, "#8a3d0c", 27, 70); path(g, "w wf w" + i, "#f7dd9a", 18, 70); });
+  const bub = document.getElementById("bubbles");
+  for (let i = 0; i < 22; i++) { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", 80 + ((i * 97) % 440)); c.setAttribute("cy", 170 + ((i * 41) % 95)); c.setAttribute("r", 5 + (i % 4) * 3); bub.appendChild(c); }
+  const C = {{COSTS}};
+  // hero plate: spirals draw themselves during the hook, then leave room for the guess chips
+  tl.fromTo(".ho, .hf", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: "none" }, 0.1);
+  tl.to("#hero", { opacity: 0, y: 40, duration: 0.3 }, {{GUESS_START}} - 0.2);
+  tl.fromTo("#bubbles circle", { opacity: 0, scale: 0.2, transformOrigin: "center" }, { opacity: 1, scale: 1.3, duration: 0.5, stagger: { each: 0.06, repeat: Math.ceil(TOT / 0.5), yoyo: true } }, 0);
+  // batter piped in: one spiral at a time, the cone tracing over it
+  tl.set("path.w", { strokeDasharray: 1, strokeDashoffset: 1, opacity: 0 }, 0);
+  tl.set("#cone", { x: 170, y: 200 }, 0);
+  [[170, 215], [315, 250], [435, 200]].forEach(([x, y], i) => {
+    const t = {{GUESS_START}} + 0.2 + i * ((C[1] - {{GUESS_START}} - 0.4) / 3), d = (C[1] - {{GUESS_START}} - 0.4) / 3 - 0.15;
+    tl.set("path.w" + i, { opacity: 1 }, t);
+    tl.to("path.w" + i, { strokeDashoffset: 0, duration: d, ease: "none" }, t);
+    tl.set("#cone", { x: x, y: y }, t);
+    for (let k = 1; k <= 12; k++) { const a = k * 1.6, r = 55 * k / 12; tl.to("#cone", { x: x + r * Math.cos(a), y: y + 0.62 * r * Math.sin(a), duration: d / 12, ease: "none" }, t + (k - 1) * d / 12); }
+  });
+  tl.to("#cone", { x: 640, y: 40, opacity: 0, duration: 0.4 }, C[1] - 0.1);
+  tl.to("path.wf", { stroke: "#eaa21c", duration: 1.4 }, C[1] + 0.2);            // frying: golden
+  tl.to("#syrup", { opacity: 0.92, duration: 0.6 }, C[2] + 0.1);                  // syrup dip
+  tl.to("path.wf", { stroke: "#ff7a12", duration: 0.6 }, C[2] + 0.4);
+  tl.to(".jw", { y: "+=14", duration: 0.3, yoyo: true, repeat: 3 }, C[2] + 0.3);
+  const word = document.getElementById("wlabel");
+  [[C[0], "BATTER"], [C[1], "FRYING"], [C[2], "SYRUP DIP"], [C[4], "JALEBI!"]].forEach(([t, w]) => tl.set(word, { textContent: w }, t));
+  tl.fromTo("#wok", { scale: 1, transformOrigin: "50% 60%" }, { scale: 1.08, duration: 0.25, yoyo: true, repeat: 3 }, C[4] + 0.2);
+}

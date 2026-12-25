@@ -10,7 +10,7 @@
       "bg": "street",
       "expr": "shock",
       "props": [
-        "bucket",
+        "cream",
         "shop"
       ],
       "fx": [
@@ -25,8 +25,8 @@
       "bg": "shop",
       "expr": "smile",
       "props": [
-        "shop",
-        "paper"
+        "cream",
+        "shop"
       ],
       "speech": "In 1952, Kay-shuv Pendharkar started a small company in Mumbai."
     },
@@ -36,7 +36,7 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "bucket",
+        "cream",
         "paper"
       ]
     },
@@ -46,7 +46,7 @@
       "bg": "street",
       "expr": "fire",
       "props": [
-        "bucket",
+        "cream",
         "coins"
       ],
       "fx": [
@@ -59,8 +59,8 @@
       "bg": "shop",
       "expr": "smile",
       "props": [
-        "family",
-        "bell"
+        "cream",
+        "family"
       ]
     },
     {
@@ -69,8 +69,8 @@
       "bg": "skyline",
       "expr": "fire",
       "props": [
-        "chart",
-        "family"
+        "cream",
+        "chart"
       ],
       "fx": [
         "impact",
@@ -84,8 +84,8 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "paper",
-        "bell"
+        "cream",
+        "paper"
       ]
     },
     {
@@ -94,8 +94,8 @@
       "bg": "night",
       "expr": "smile",
       "props": [
-        "bell",
-        "coins"
+        "cream",
+        "bell"
       ]
     }
   ]

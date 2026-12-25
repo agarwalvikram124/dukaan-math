@@ -88,7 +88,10 @@ const heads = [
 ].map(([id, a, b, txt]) => `<div id="${id}" class="abs head clip" style="top:350px" data-start="${a}" data-duration="${dur(a, b)}" data-track-index="1">${txt}</div>`).join("\n      ");
 const guess = B("guess"), vs = vol.start;
 
+// optional per-item animated drawing: pipeline/art-<name>.html (markup <!--JS--> timeline code)
+const [art, artJs = ""] = d.art ? readFileSync(join(ROOT, `pipeline/art-${d.art}.html`), "utf8").split("<!--JS-->") : [""];
 const html = readFileSync(join(ROOT, `pipeline/template${d.template ? "-" + d.template : ""}.html`), "utf8")
+  .replace("{{ART}}", art).replace("{{ARTJS}}", artJs.replaceAll("{{COSTS}}", JSON.stringify(costs.map((c) => c.start))).replaceAll("{{GUESS_START}}", guess.start))
   .replaceAll("{{TOTAL}}", total).replaceAll("{{HEADS}}", heads).replaceAll("{{NUMS}}", nums).replaceAll("{{ROWS}}", rows)
   .replaceAll("{{CAPS}}", caps).replaceAll("{{AUDIOS}}", audios).replaceAll("{{SHOPS}}", shops)
   .replaceAll("{{LAST}}", vals.length - 1)

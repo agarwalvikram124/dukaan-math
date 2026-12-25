@@ -43,3 +43,5 @@ Use ideas, not their code. Add what you learn from analytics at the bottom.
 - Channel/brand name stays "Dukaan Math" (channel itself is still named "dukan math"; do not rename it unless the owner says so).
 - The on-screen brand label stays exactly: breakdown videos "DUKAAN MATH"; story videos "DUKAAN MATH · LALAJI STORIES". Never replace or restyle it; per-video headlines go in the separate headline line below it.
 - Keep the #DukaanMath tag in every description.
+
+- Owner rule (2026-12-25): every video must SHOW what the product looks like, animated, not only numbers or generic props. Breakdowns: an art file (pipeline/art-<item>.html, set "art" and "template":"midcentury" in the data JSON; art-jalebi.html is the example) showing the item being made. Stories: a product drawing in template-story.html's PR list, used as the first prop of every beat.

@@ -136,6 +136,7 @@
         </g>
       </svg>
 
+      {{ART}}
       {{AUDIOS}}
     </div>
 
@@ -187,6 +188,7 @@
         for (let t = a; t < b; t += 0.13) { tl.set("#mouth", { scaleY: pat[i % pat.length] }, +t.toFixed(2)); i++; }
         tl.set("#mouth", { scaleY: 0.12 }, b);
       });
+      {{ARTJS}}
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>
