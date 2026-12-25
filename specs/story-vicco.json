@@ -1,0 +1,83 @@
+{
+ "id": "story-vicco",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "Everyone knows this brand for a turmeric cream. But it did not start with cream. In 1952, Keshav Pendharkar set up in a small godown in Mumbai. His first product was a tooth powder, made after studying old ayurvedic texts. He and his sons sold it door to door. One house at a time. Nineteen years later came the turmeric cream. Today, Vicco's products reach forty five countries. Which one did your home have?",
+ "speech": "Everyone knows this brand for a turmeric cream. But it did not start with cream. In nineteen fifty two, Kay-shuv Pendharkar set up in a small godown in Mumbai. His first product was a tooth powder, made after studying old ayurvedic texts. He and his sons sold it door to door. One house at a time. Nineteen years later came the turmeric cream. Today, Vicco's products reach forty five countries. Which one did your home have?",
+ "hook": "It started as<br>tooth powder",
+ "hook_end": "In 1952",
+ "scenes": [
+  [
+   "",
+   "footage/vicco/9254057.mp4",
+   3
+  ],
+  [
+   "But it",
+   "footage/vicco/38614860.mp4",
+   0
+  ],
+  [
+   "In 1952",
+   "footage/vicco/35370261.mp4",
+   0.5
+  ],
+  [
+   "set up",
+   "footage/vicco/41315459.mp4",
+   0
+  ],
+  [
+   "His first",
+   "footage/vicco/38614860.mp4",
+   8
+  ],
+  [
+   "made after",
+   "footage/vicco/8085695.mp4",
+   1
+  ],
+  [
+   "He and",
+   "footage/hamdard/18818432.mp4",
+   0.5
+  ],
+  [
+   "One house",
+   "footage/vicco/35370261.mp4",
+   5
+  ],
+  [
+   "Nineteen years",
+   "footage/vicco/38614860.mp4",
+   20
+  ],
+  [
+   "came the",
+   "footage/vicco/9254057.mp4",
+   9
+  ],
+  [
+   "Today",
+   "footage/vicco/41315459.mp4",
+   2
+  ],
+  [
+   "Which one",
+   "footage/vicco/4351016.mp4",
+   2
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1952",
+   "1952",
+   null
+  ],
+  [
+   "Nineteen years",
+   "1971",
+   null
+  ]
+ ]
+}
