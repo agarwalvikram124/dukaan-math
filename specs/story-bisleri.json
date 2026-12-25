@@ -1,0 +1,73 @@
+{
+ "id": "story-bisleri",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This water brand was once bought for just four lakh rupees. Back then, it came in glass bottles, sold only in luxury hotels and restaurants. In 1966, an Italian doctor and an Indian businessman launched Bisleri near Mumbai. But it struggled. In 1969, the Chauhan family of Parle bought it. They took it to ordinary shops. Later came light plastic bottles. Today, Bisleri runs more than a hundred plants. Would you have paid for water back then?",
+ "speech": "This water brand was once bought for just four lakh rupees. Back then, it came in glass bottles, sold only in luxury hotels and restaurants. In nineteen sixty six, an Italian doctor and an Indian businessman launched Bisleri near Mumbai. But it struggled. In nineteen sixty nine, the Chow-haan family of Parle bought it. They took it to ordinary shops. Later came light plastic bottles. Today, Bisleri runs more than a hundred plants. Would you have paid for water back then?",
+ "hook": "Bought for<br>just \u20b94 lakh",
+ "hook_end": "Back then",
+ "scenes": [
+  [
+   "",
+   "footage/bisleri/8676998.mp4",
+   3
+  ],
+  [
+   "Back then",
+   "footage/bisleri/39829516.mp4",
+   0
+  ],
+  [
+   "sold only",
+   "footage/bisleri/8145797.mp4",
+   3
+  ],
+  [
+   "In 1966",
+   "footage/bisleri/39829516.mp4",
+   2.5
+  ],
+  [
+   "But it",
+   "footage/bisleri/8145797.mp4",
+   9
+  ],
+  [
+   "In 1969",
+   "footage/bisleri/36968920.mp4",
+   10.5
+  ],
+  [
+   "They took",
+   "footage/bisleri/37649988.mp4",
+   7
+  ],
+  [
+   "Later came",
+   "footage/bisleri/8166014.mp4",
+   2
+  ],
+  [
+   "Today",
+   "footage/bisleri/36968920.mp4",
+   11.5
+  ],
+  [
+   "Would you",
+   "footage/bisleri/8676998.mp4",
+   0
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1966",
+   "1966",
+   null
+  ],
+  [
+   "In 1969",
+   "1969",
+   null
+  ]
+ ]
+}
