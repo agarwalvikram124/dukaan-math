@@ -1,0 +1,83 @@
+{
+ "id": "story-fevicol",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "The man behind Fevicol once worked as a peon. Balvant Parekh had a law degree, but he never practised. He worked at a printing press, then as a peon for a wood trader, living in the warehouse with his wife. In 1954, he started a dye and chemicals business with his brother. Then he made a white glue, and named it Fevicol. In 1959, the company became Pidilite. Which thing at home did you fix with it?",
+ "speech": "The man behind Fevicol once worked as a peon. Bull-vunt Paa-rekh had a law degree, but he never practised. He worked at a printing press, then as a peon for a wood trader, living in the warehouse with his wife. In nineteen fifty four, he started a dye and chemicals business with his brother. Then he made a white glue, and named it Fevicol. In nineteen fifty nine, the company became Pid-ee-lite. Which thing at home did you fix with it?",
+ "hook": "He was<br>a peon",
+ "hook_end": "Balvant",
+ "scenes": [
+  [
+   "",
+   "footage/fevicol/5973230.mp4",
+   2
+  ],
+  [
+   "Balvant",
+   "footage/fevicol/5973232.mp4",
+   0
+  ],
+  [
+   "but he",
+   "footage/fevicol/5973230.mp4",
+   7
+  ],
+  [
+   "He worked",
+   "footage/fevicol/39531915.mp4",
+   0
+  ],
+  [
+   "then as",
+   "footage/fevicol/7492603.mp4",
+   9
+  ],
+  [
+   "living in",
+   "footage/fevicol/39531915.mp4",
+   4
+  ],
+  [
+   "In 1954",
+   "footage/fevicol/6789598.mp4",
+   0
+  ],
+  [
+   "Then he",
+   "footage/fevicol/5973232.mp4",
+   6
+  ],
+  [
+   "and named",
+   "footage/fevicol/6790430.mp4",
+   0
+  ],
+  [
+   "In 1959",
+   "footage/fevicol/6789599.mp4",
+   6
+  ],
+  [
+   "Which thing",
+   "footage/fevicol/6790430.mp4",
+   17
+  ]
+ ],
+ "stamps": [
+  [
+   "In 1954",
+   "1954",
+   null
+  ],
+  [
+   "and named",
+   "FEVICOL",
+   null
+  ],
+  [
+   "In 1959",
+   "1959",
+   null
+  ]
+ ]
+}
