@@ -88,7 +88,7 @@ const heads = [
 ].map(([id, a, b, txt]) => `<div id="${id}" class="abs head clip" style="top:350px" data-start="${a}" data-duration="${dur(a, b)}" data-track-index="1">${txt}</div>`).join("\n      ");
 const guess = B("guess"), vs = vol.start;
 
-const html = readFileSync(join(ROOT, "pipeline/template.html"), "utf8")
+const html = readFileSync(join(ROOT, `pipeline/template${d.template ? "-" + d.template : ""}.html`), "utf8")
   .replaceAll("{{TOTAL}}", total).replaceAll("{{HEADS}}", heads).replaceAll("{{NUMS}}", nums).replaceAll("{{ROWS}}", rows)
   .replaceAll("{{CAPS}}", caps).replaceAll("{{AUDIOS}}", audios).replaceAll("{{SHOPS}}", shops)
   .replaceAll("{{LAST}}", vals.length - 1)
