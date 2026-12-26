@@ -1,0 +1,102 @@
+{
+ "id": "juice-shop",
+ "price": 50,
+ "sizzle": 0.0,
+ "script": "This glass of fruit juice costs fifty rupees. The shop keeps only ten. So where does it go? Fruit, twenty two rupees. Ice and sugar, four. The glass, three. The helper, five. Rent and power, six. Ten rupees left. But sell eighty glasses a day, and that's twenty four thousand a month. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b910",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/juice/36892115.mp4",
+   9
+  ],
+  [
+   "The shop",
+   "footage/juice/38461430.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/juice/36892115.mp4",
+   0
+  ],
+  [
+   "Fruit twenty",
+   "footage/juice/5935123.mp4",
+   3
+  ],
+  [
+   "Ice and",
+   "footage/juice/7656418.mp4",
+   0
+  ],
+  [
+   "The glass",
+   "footage/juice/7656423.mp4",
+   0
+  ],
+  [
+   "The helper",
+   "footage/juice/38461430.mp4",
+   4
+  ],
+  [
+   "Rent and",
+   "footage/juice/36892115.mp4",
+   4
+  ],
+  [
+   "Ten rupees",
+   "footage/juice/7656423.mp4",
+   4
+  ],
+  [
+   "But sell",
+   "footage/juice/36892115.mp4",
+   7
+  ],
+  [
+   "and that's",
+   "footage/juice/38461430.mp4",
+   7
+  ],
+  [
+   "Which shop",
+   "footage/juice/36892115.mp4",
+   11
+  ]
+ ],
+ "stamps": [
+  [
+   "Fruit twenty",
+   "\u2212\u20b922",
+   28
+  ],
+  [
+   "Ice and",
+   "\u2212\u20b94",
+   24
+  ],
+  [
+   "The glass",
+   "\u2212\u20b93",
+   21
+  ],
+  [
+   "The helper",
+   "\u2212\u20b95",
+   16
+  ],
+  [
+   "Rent and",
+   "\u2212\u20b96",
+   10
+  ]
+ ],
+ "left_phrase": "Ten rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "twenty four thousand",
+ "month": "\u20b924,000",
+ "end_phrase": "Which shop"
+}

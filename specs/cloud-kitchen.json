@@ -1,0 +1,102 @@
+{
+ "id": "cloud-kitchen",
+ "price": 250,
+ "sizzle": 0.0,
+ "script": "You pay two hundred and fifty rupees for this delivery. The cloud kitchen keeps only twenty. So where does it go? The delivery app, about sixty three rupees. Food, ninety. Packing, fifteen. Discounts and ads, thirty. Rent and cooks, thirty two. Twenty rupees left. But sell forty orders a day, and that's twenty four thousand a month. Which shop should we open up next?",
+ "hook": "Kitchen keeps<br>only \u20b920",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/kitchen/6613037.mp4",
+   0
+  ],
+  [
+   "The cloud",
+   "footage/kitchen/6613038.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/kitchen/6613033.mp4",
+   0
+  ],
+  [
+   "The delivery app",
+   "footage/kitchen/31983535.mp4",
+   0
+  ],
+  [
+   "Food ninety",
+   "footage/kitchen/4253720.mp4",
+   0
+  ],
+  [
+   "Packing fifteen",
+   "footage/kitchen/6613033.mp4",
+   6
+  ],
+  [
+   "Discounts and",
+   "footage/kitchen/7362651.mp4",
+   0
+  ],
+  [
+   "Rent and",
+   "footage/kitchen/4253720.mp4",
+   9
+  ],
+  [
+   "Twenty rupees",
+   "footage/kitchen/6613037.mp4",
+   3
+  ],
+  [
+   "But sell",
+   "footage/kitchen/6613038.mp4",
+   4
+  ],
+  [
+   "and that's",
+   "footage/kitchen/6613033.mp4",
+   12
+  ],
+  [
+   "Which shop",
+   "footage/kitchen/31983535.mp4",
+   6
+  ]
+ ],
+ "stamps": [
+  [
+   "The delivery app",
+   "\u2212\u20b963",
+   187
+  ],
+  [
+   "Food ninety",
+   "\u2212\u20b990",
+   97
+  ],
+  [
+   "Packing fifteen",
+   "\u2212\u20b915",
+   82
+  ],
+  [
+   "Discounts and",
+   "\u2212\u20b930",
+   52
+  ],
+  [
+   "Rent and",
+   "\u2212\u20b932",
+   20
+  ]
+ ],
+ "left_phrase": "Twenty rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "twenty four thousand",
+ "month": "\u20b924,000",
+ "end_phrase": "Which shop"
+}

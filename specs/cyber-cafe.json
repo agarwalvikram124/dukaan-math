@@ -1,0 +1,92 @@
+{
+ "id": "cyber-cafe",
+ "price": 30,
+ "sizzle": 0.0,
+ "script": "One hour at a cyber cafe costs thirty rupees. The owner keeps only eight. So where does it go? Electricity, six rupees. Internet, three. Shop rent, nine. Repairs and new parts, four. Eight rupees left. But fill ten computers for eight hours a day, and that's nineteen thousand a month. Which shop should we open up next?",
+ "hook": "He keeps<br>only \u20b98",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/cyber/9071009.mp4",
+   0
+  ],
+  [
+   "The owner",
+   "footage/cyber/34719023.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/cyber/3626151.mp4",
+   0
+  ],
+  [
+   "Electricity six",
+   "footage/cyber/9071009.mp4",
+   3
+  ],
+  [
+   "Internet three",
+   "footage/cyber/3626151.mp4",
+   8
+  ],
+  [
+   "Shop rent",
+   "footage/cyber/36175292.mp4",
+   0
+  ],
+  [
+   "Repairs and",
+   "footage/cyber/34719023.mp4",
+   10
+  ],
+  [
+   "Eight rupees",
+   "footage/cyber/9071009.mp4",
+   6
+  ],
+  [
+   "But fill",
+   "footage/cyber/9071009.mp4",
+   1
+  ],
+  [
+   "and that's",
+   "footage/cyber/3626151.mp4",
+   14
+  ],
+  [
+   "Which shop",
+   "footage/cyber/36175292.mp4",
+   6
+  ]
+ ],
+ "stamps": [
+  [
+   "Electricity six",
+   "\u2212\u20b96",
+   24
+  ],
+  [
+   "Internet three",
+   "\u2212\u20b93",
+   21
+  ],
+  [
+   "Shop rent",
+   "\u2212\u20b99",
+   12
+  ],
+  [
+   "Repairs and",
+   "\u2212\u20b94",
+   8
+  ]
+ ],
+ "left_phrase": "Eight rupees",
+ "volume_phrase": "But fill",
+ "month_phrase": "nineteen thousand",
+ "month": "\u20b919,200",
+ "end_phrase": "Which shop"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "tailor",
+ "price": 400,
+ "sizzle": 0.0,
+ "script": "A viewer asked: how much does my tailor dad earn? Say one shirt costs four hundred rupees to stitch. So where does it go? Thread and buttons, thirty rupees. A helper, a hundred. Shop rent, sixty. Power and machine repair, twenty. A hundred and ninety rupees left. But stitch four shirts a day, and that's twenty two thousand a month. Which shop should we open up next?",
+ "hook": "What does a<br>tailor earn?",
+ "hook_end": "So where",
+ "scenes": [
+  [
+   "",
+   "footage/tailor/36302128.mp4",
+   0
+  ],
+  [
+   "Say one",
+   "footage/tailor/37155811.mp4",
+   0
+  ],
+  [
+   "So where",
+   "footage/tailor/36302127.mp4",
+   0
+  ],
+  [
+   "Thread and",
+   "footage/tailor/36302128.mp4",
+   4
+  ],
+  [
+   "A helper",
+   "footage/tailor/36302127.mp4",
+   6
+  ],
+  [
+   "Shop rent",
+   "footage/tailor/40856097.mp4",
+   0
+  ],
+  [
+   "Power and",
+   "footage/tailor/41306110.mp4",
+   4
+  ],
+  [
+   "A hundred and ninety",
+   "footage/tailor/36302128.mp4",
+   8
+  ],
+  [
+   "But stitch",
+   "footage/tailor/36302127.mp4",
+   11
+  ],
+  [
+   "and that's",
+   "footage/tailor/37155811.mp4",
+   8
+  ],
+  [
+   "Which shop",
+   "footage/tailor/40856097.mp4",
+   8
+  ]
+ ],
+ "stamps": [
+  [
+   "Thread and",
+   "\u2212\u20b930",
+   370
+  ],
+  [
+   "A helper",
+   "\u2212\u20b9100",
+   270
+  ],
+  [
+   "Shop rent",
+   "\u2212\u20b960",
+   210
+  ],
+  [
+   "Power and",
+   "\u2212\u20b920",
+   190
+  ]
+ ],
+ "left_phrase": "A hundred and ninety",
+ "volume_phrase": "But stitch",
+ "month_phrase": "twenty two thousand",
+ "month": "\u20b922,800",
+ "end_phrase": "Which shop"
+}
