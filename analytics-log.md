@@ -87,5 +87,5 @@ Note: Shorts list also holds private unscheduled duplicates (Rooh Afza x2, bread
 ## 2026-12-26 6 PM run (ran Dec 27 00:05; skipped: slot already filled)
 Studio signed in. Dec 26 6 PM Rooh Afza is Published. Dec 27 pakora and Vicco are Scheduled, as are Dec 28 jalebi + Bisleri and Dec 29 garland + MDH. No new video made or uploaded.
 Views: coconut 1,287 (40 at 11:05 on Dec 26); Rooh Afza 6 (about 6h old); Britannia 8; lassi 58; Lijjat 59; egg roll 102; Nirma 61; corn 56; Asian Paints 151; kulfi 36; dabbawala 227; dosa 83; Karim's 67; momos 332; Amul 123; sugarcane 511; Parle-G 1,173; pani puri 503; Godrej 59.
-Takeaway: coconut water breakdown is the best performer on this list within a day; the story published the same day is at 6. Keep the "Why does a Rs X <thing> make just Rs Y?" breakdown hook and compare the next breakdowns against it. Analytics overview not opened on this run.
+Takeaway: coconut water (real footage, Pexels; this corrects the earlier note that real footage starts Dec 27) is the best performer on this list within a day; the story published the same day is at 6. Keep the "Why does a Rs X <thing> make just Rs Y?" breakdown hook and compare the next breakdowns against it. Analytics overview not opened on this run.
 Note: Shorts list still holds private duplicates (Rooh Afza x2, bread pakora, Hamdard, coconut water). Left as is.
