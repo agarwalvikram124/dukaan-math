@@ -53,3 +53,33 @@ Pattern: since Dec 18 the breakdowns and the Parle-G story are getting hundreds 
 Scheduled today: Dec 22 6 PM Asian Paints; Dec 23 corn + Nirma; Dec 24 egg roll + Lijjat; Dec 25 lassi + Britannia; Dec 26 coconut water + Hamdard; Dec 27 10 AM bread pakora.
 YouTube hit "Daily upload limit reached" after 10 uploads in one day. NOT yet uploaded (files in build/upload/): story-16-vicco (Dec 27 6 PM), video-14 jalebi (Dec 28 10 AM), story-17-bisleri (Dec 28 6 PM). Upload them once the limit clears (about 24h after the first upload of Dec 19).
 Studio quirks: default schedule date is now "tomorrow"; after clicking a calendar day, click the time box a second time if the list does not open; "Video published" pop-up can be wrong (pakora showed it but list says Scheduled).
+
+## 2026-12-22 10 AM run (skipped: slot already filled)
+Studio showed a Google sign-in page in the built-in browser; numbers below are from the public channel page only. 2 subscribers, 16 public videos.
+Views: kulfi 6 (today's, just out); dabbawala 220; dosa 71; Karim's 65; momos 329; Amul 121; sugarcane 506; Parle-G 1.1K; pani puri 501; Godrej 58; vada pav 43; Ghantewala 19; Bikanervala 27; "changed ONE ingredient" story 806; samosa 541; chai 1.2K.
+Takeaway: among videos older than 24h, breakdowns mostly beat stories; Parle-G is the standout story. No change to the plan.
+
+## 2026-12-24 10 AM run (skipped: slot already filled)
+Studio showed a Google sign-in page; numbers are from the public channel page only. 2 subscribers, 20 public videos. Egg roll (today's breakdown) is live.
+Views: egg roll 20 (just out); Nirma 54; corn 50; Asian Paints 146; kulfi 36; dabbawala 227; dosa 79; Karim's 65; momos 329; Amul 121; sugarcane 507; Parle-G 1.1K; pani puri 502; Godrej 58; vada pav 43; Ghantewala 20; Bikanervala 37; "changed ONE ingredient" story 806; samosa 541; chai 1.2K.
+Takeaway: videos from Dec 22-23 are low so far (36-146) against earlier winners (500-1.2K). Retention data needs Studio sign-in. No change to the plan.
+
+## 2026-12-24 6 PM run (ran 9:02 PM; skipped: slot already filled)
+Studio still shows a Google sign-in page; numbers are from the public channel page only. 2 subscribers, 21 public videos. Lijjat (today's story) is live.
+Views: Lijjat 29 (about 3h old); egg roll 94 (20 at the 10 AM run); Nirma 58; corn 52; Asian Paints 147; kulfi 36; dabbawala 227; dosa 79; Karim's 65; momos 329; Amul 122; sugarcane 508; Parle-G 1.1K; pani puri 502; Godrej 58; vada pav 43; Ghantewala 20; Bikanervala 38; "changed ONE ingredient" story 806; samosa 543; chai 1.2K.
+Takeaway: older videos have stopped gaining (0-4 views since this morning); only today's two are moving. No change to the plan.
+
+## 2026-12-25 10 AM run (ran 1:41 PM; skipped: slot listed as already filled)
+Studio still shows a Google sign-in page, and reading the public channel page was refused (needs approval), so no stats were collected and today's lassi breakdown was NOT confirmed live. No change to the plan.
+
+## 2026-12-25 6 PM run (ran 9:57 PM; skipped: slot already filled)
+Studio still shows a Google sign-in page; numbers are from the public channel page only. 2 subscribers, 23 public videos. Britannia (today's story) and lassi (today's breakdown) are both confirmed live.
+Views: Britannia 2 (up to 4h old); lassi 53; Lijjat 56; egg roll 99; Nirma 58; corn 54; Asian Paints 151; kulfi 36; dabbawala 227; dosa 81; Karim's 65; momos 329; Amul 122; sugarcane 510; Parle-G 1.1K; pani puri 502; Godrej 58; vada pav 43; Ghantewala 20; Bikanervala 38; "changed ONE ingredient" story 806; samosa 543; chai 1.2K.
+Takeaway: every video from Dec 22 on is at 151 views or fewer. Britannia started slower than Lijjat (29 at about 3h). Too early to judge it. No change to the plan.
+
+## 2026-12-26 10 AM run (ran 11:05 AM; skipped: slot already filled)
+Studio signed in again. Today's coconut water breakdown is Published. Channel: 3 subscribers; last 28 days (to Dec 24) 6.2K views, 15.1 watch hours, 43.5% stayed to watch / 56.5% swiped away, 93.6% of views from the Shorts feed. Average view duration not shown on the pages read.
+Views: coconut 40 (new); Britannia 4; lassi 55; Lijjat 56; egg roll 99; Nirma 58; corn 55; Asian Paints 151; kulfi 36; dabbawala 227; dosa 81; Karim's 65; momos 329; Amul 122; sugarcane 510; Parle-G 1,172; pani puri 502; Godrej 58. Older (public-page numbers, Dec 25): chai 1.2K, "changed ONE ingredient" 806, samosa 543.
+Takeaway: more viewers swipe than stay, so the first frame is the thing to improve. Everything published from Dec 22 is at 151 views or fewer (the flat ones are the old cartoon/animated format); the first real-footage videos go out from Dec 27, so compare those 24h after they publish.
+Scheduled: Dec 26 6 PM Rooh Afza; Dec 27 pakora + Vicco; Dec 28 jalebi + Bisleri; Dec 29 garland + MDH. So Dec 29 is filled; upload-list-dec30.md covers Dec 30 - Jan 4 (not yet uploaded).
+Note: Shorts list also holds private unscheduled duplicates (Rooh Afza x2, bread pakora, Hamdard, coconut water). Left as is.

@@ -91,3 +91,7 @@ story-14 Britannia: en.wikipedia.org/wiki/Britannia_Industries (1892, Calcutta).
 story-15 Hamdard: en.wikipedia.org/wiki/Hamdard_Laboratories (1906 Old Delhi clinic, Hakim Hafiz Abdul Majeed; Rooh Afza). Hedged.
 story-16 Vicco: en.wikipedia.org/wiki/Vicco_Laboratories (1952, Keshav Pendharkar, Mumbai). Hedged.
 story-17 Bisleri: en.wikipedia.org/wiki/Bisleri (Italian origin; Mumbai 1960s; Parle bought 1969). Hedged.
+
+## Batch 4 (Dec 29 - Jan 1)
+Breakdowns video-15..18: all costs and daily volumes are rough estimates.
+Stories, written from general knowledge and not re-checked live: MDH https://en.wikipedia.org/wiki/MDH_(spice_company) ; Fevicol https://en.wikipedia.org/wiki/Pidilite_Industries and https://en.wikipedia.org/wiki/Balvant_Parekh ; Dabur https://en.wikipedia.org/wiki/Dabur
