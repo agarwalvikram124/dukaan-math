@@ -89,3 +89,18 @@ Studio signed in. Dec 26 6 PM Rooh Afza is Published. Dec 27 pakora and Vicco ar
 Views: coconut 1,287 (40 at 11:05 on Dec 26); Rooh Afza 6 (about 6h old); Britannia 8; lassi 58; Lijjat 59; egg roll 102; Nirma 61; corn 56; Asian Paints 151; kulfi 36; dabbawala 227; dosa 83; Karim's 67; momos 332; Amul 123; sugarcane 511; Parle-G 1,173; pani puri 503; Godrej 59.
 Takeaway: coconut water (real footage, Pexels; this corrects the earlier note that real footage starts Dec 27) is the best performer on this list within a day; the story published the same day is at 6. Keep the "Why does a Rs X <thing> make just Rs Y?" breakdown hook and compare the next breakdowns against it. Analytics overview not opened on this run.
 Note: Shorts list still holds private duplicates (Rooh Afza x2, bread pakora, Hamdard, coconut water). Left as is.
+
+## 2026-12-27 10 AM run (skipped: slot already filled)
+Studio Shorts list, views / comments:
+- Pakora (real footage, 12-27): 112 / 0 (under 24h)
+- Rooh Afza story (real footage, 12-26): 7 / 0
+- Coconut water (real footage, 12-26): 1,470 / 1
+- Britannia story (12-25): 8 / 0; lassi 58; Lijjat 59; egg roll 102; Nirma 61; corn 56; Asian Paints 151; kulfi 36; dabbawala 227; dosa 83; Karim's 67; momo 332 / 2
+Takeaway: coconut water is the best so far (about 4x momo, the next best). Keep the everyday-item "Rs X makes just Rs Y" breakdown in real footage. Watch whether real-footage stories stay flat (Rooh Afza 7) before changing their hooks.
+Already scheduled: 12-27 Vicco; 12-28 jalebi, Bisleri; 12-29 flower garland, MDH.
+
+## 2026-12-27 6 PM run (ran 6:02 PM; skipped: slot already filled)
+Studio signed in. Today's Vicco story is Published; no new video made or uploaded.
+Views / comments: Vicco 2 / 0 (just out); pakora 785 / 0 (112 at the 10 AM run, same day); coconut water 1,546 / 2; Rooh Afza story 8 / 0; Britannia story 8; lassi 58; Lijjat 59; egg roll 102; Nirma 61.
+Takeaway: both real-footage breakdowns (coconut, pakora) are far ahead; the stories, including the real-footage Rooh Afza, sit under 100. The next real-footage stories (Vicco, Bisleri) should show whether the story format itself is the problem; if Bisleri is also flat after 24h, test a sharper story hook. Analytics overview not opened on this run.
+Already scheduled: 12-28 jalebi, Bisleri; 12-29 flower garland, MDH.
