@@ -104,3 +104,10 @@ Studio signed in. Today's Vicco story is Published; no new video made or uploade
 Views / comments: Vicco 2 / 0 (just out); pakora 785 / 0 (112 at the 10 AM run, same day); coconut water 1,546 / 2; Rooh Afza story 8 / 0; Britannia story 8; lassi 58; Lijjat 59; egg roll 102; Nirma 61.
 Takeaway: both real-footage breakdowns (coconut, pakora) are far ahead; the stories, including the real-footage Rooh Afza, sit under 100. The next real-footage stories (Vicco, Bisleri) should show whether the story format itself is the problem; if Bisleri is also flat after 24h, test a sharper story hook. Analytics overview not opened on this run.
 Already scheduled: 12-28 jalebi, Bisleri; 12-29 flower garland, MDH.
+
+## 2026-12-28 10 AM run (ran 10:16 AM; skipped: slot already filled)
+Studio signed in. Today's jalebi breakdown is Published; no new video made or uploaded.
+Views / comments: jalebi 60 / 0 (under 30 min old); pakora 1,896 / 0; coconut water 1,581 / 2; Vicco story 13 / 0; Rooh Afza story 9 / 0; Britannia story 9; lassi 58; Lijjat 59; egg roll 103.
+Takeaway: real-footage breakdowns (pakora, coconut) are far ahead. Real-footage stories are flat after 24h (Vicco 13, Rooh Afza 9), so the next story that gets made should test a sharper first line and first frame.
+Scheduled: 12-28 Bisleri; 12-29 garland, MDH; 12-30 petrol pump, Fevicol; 12-31 cloud kitchen, Haldiram. Next slot not scheduled: 2027-01-01 10 AM (upload-list-dec30.md has files for Jan 1-4; its Dec 30-31 rows differ from what Studio actually holds).
+Note: Shorts list still holds private duplicates (Rooh Afza x2, pakora, jalebi, Vicco, Bisleri, MDH, garland). Left as is. Analytics overview not opened on this run.
