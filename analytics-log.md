@@ -111,3 +111,6 @@ Views / comments: jalebi 60 / 0 (under 30 min old); pakora 1,896 / 0; coconut wa
 Takeaway: real-footage breakdowns (pakora, coconut) are far ahead. Real-footage stories are flat after 24h (Vicco 13, Rooh Afza 9), so the next story that gets made should test a sharper first line and first frame.
 Scheduled: 12-28 Bisleri; 12-29 garland, MDH; 12-30 petrol pump, Fevicol; 12-31 cloud kitchen, Haldiram. Next slot not scheduled: 2027-01-01 10 AM (upload-list-dec30.md has files for Jan 1-4; its Dec 30-31 rows differ from what Studio actually holds).
 Note: Shorts list still holds private duplicates (Rooh Afza x2, pakora, jalebi, Vicco, Bisleri, MDH, garland). Left as is. Analytics overview not opened on this run.
+
+## 2026-12-28 6 PM run (ran about 7 PM; stopped: YouTube signed out)
+Studio redirected to the Google sign-in page, so no views were read and nothing was made or uploaded. The 10 AM run today listed 12-28 Bisleri as Scheduled (slot filled); whether it published was not verified. Owner needs to sign in to YouTube in the built-in browser before the next run.
