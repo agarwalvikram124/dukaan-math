@@ -114,3 +114,9 @@ Note: Shorts list still holds private duplicates (Rooh Afza x2, pakora, jalebi, 
 
 ## 2026-12-28 6 PM run (ran about 7 PM; stopped: YouTube signed out)
 Studio redirected to the Google sign-in page, so no views were read and nothing was made or uploaded. The 10 AM run today listed 12-28 Bisleri as Scheduled (slot filled); whether it published was not verified. Owner needs to sign in to YouTube in the built-in browser before the next run.
+
+## 2026-12-29 10 AM run (ran 10:58 AM; skipped: slot already filled; YouTube signed out)
+Studio redirected to the Google sign-in page; numbers are from the public channel page only. 6 subscribers, 30 public videos. Today's flower garland breakdown is public, so the 10 AM slot is done. No new video made or uploaded.
+Views: garland 74 (new); Bisleri story 3; jalebi 166; Vicco story 15; pakora 2.7K; Rooh Afza story 10; coconut water 1.6K; Britannia story 9; lassi 58.
+Takeaway: pakora and coconut water are far ahead of the rest. Jalebi (166 after about a day) did much worse than those two, so real footage alone does not carry a video. Real-footage stories are still flat (3-15). No change to the plan.
+Not checked: whether 12-29 6 PM MDH is still Scheduled (needs Studio). Owner needs to sign in to YouTube in the built-in browser.
