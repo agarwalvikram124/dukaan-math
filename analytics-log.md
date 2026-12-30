@@ -138,3 +138,9 @@ Bisleri is Published (12-28). Nothing made or uploaded.
 Views / comments: petrol pump 69 (12-30); MDH 1, garland 249 (12-29); Bisleri 6, jalebi 254 (12-28); Vicco 15, pakora 2,913 (12-27); Rooh Afza 11, coconut water 1,646 (12-26).
 Takeaway: unchanged. Food breakdowns in real footage do best (pakora, coconut); the real-footage stories are at 1-15 views, so their first line and first frame need a different test. Analytics overview not opened.
 Scheduled: 12-30 Fevicol; 12-31 cloud kitchen, Haldiram. 2027-01-01 10 AM onwards is not scheduled.
+
+## Analysis, 2026-12-30 (Studio Advanced mode, data Dec 1-28)
+11,140 views; stayed to watch 48.6%; average view 0:16 (47.6%); 6 subscribers; 94.6% of views from the Shorts feed.
+Breakdowns (15): 8,305 views, median 206. Stories (15): about 2,830 views, median 59.
+Real-footage breakdowns have higher % viewed (52-63%) but are shorter; average watch is still 13-15 s. Stayed to watch ranges 33-62%.
+Test next: 18-22 s videos, surprise before 10 s, stronger first frame; judge at 48 h.
