@@ -147,3 +147,10 @@ Test next: 18-22 s videos, surprise before 10 s, stronger first frame; judge at 
 
 ## 2026-12-30 one-week test set up
 Ten 18-22 s breakdowns rendered for Jan 1-5 (build/upload/next10, next10-upload.md), all scored 8 or more from frames; audio not listened to. NOT uploaded: file_upload was refused in the scheduled session. Hindi MDH story test: build/upload/story-mdh-hi.mp4, waiting for the owner to judge.
+
+## 2026-12-30 6 PM run (ran about 6:20 PM; skipped: slot already filled)
+Studio signed in. Today's Fevicol story is Published; nothing made or uploaded.
+Views / comments: Fevicol 0 (just out); petrol pump 77; garland 253; Bisleri 6; jalebi 254; Vicco 15; pakora 2,921; Rooh Afza 11; coconut water 1,646 / 2.
+Takeaway: unchanged. Pakora and coconut water lead by a wide margin; real-footage stories are at 6-15 views. Analytics overview did not load.
+Scheduled: 12-31 cloud kitchen, Haldiram; 2027-01-01 to 01-04 both slots; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (next10/10-cyber-cafe.mp4, waiting for the owner).
+Note: one unscheduled Draft, 0:22, titled "13089090 720 1280 30fps". Left as is.
