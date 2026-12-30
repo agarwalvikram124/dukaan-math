@@ -132,3 +132,9 @@ Studio redirected to the Google sign-in page; numbers are from the public channe
 Views (12-29 6 PM run in brackets): petrol 56 (new); MDH 1 (0); garland 248 (228); Bisleri 5 (3); jalebi 252 (180); Vicco 15; pakora 2.9K (2.8K); Rooh Afza 11 (10); coconut water 1.6K; lassi 58.
 Takeaway: pakora and coconut water remain far ahead; jalebi and garland are a distant second. Real-footage stories are still flat (1-15), so the next story made needs a sharper first line and first frame.
 Not checked: the Studio schedule (12-30 6 PM Fevicol and later). The owner needs to sign in to YouTube in the built-in browser.
+
+## 2026-12-30 catch-up for the 12-28 6 PM run (owner signed in again)
+Bisleri is Published (12-28). Nothing made or uploaded.
+Views / comments: petrol pump 69 (12-30); MDH 1, garland 249 (12-29); Bisleri 6, jalebi 254 (12-28); Vicco 15, pakora 2,913 (12-27); Rooh Afza 11, coconut water 1,646 (12-26).
+Takeaway: unchanged. Food breakdowns in real footage do best (pakora, coconut); the real-footage stories are at 1-15 views, so their first line and first frame need a different test. Analytics overview not opened.
+Scheduled: 12-30 Fevicol; 12-31 cloud kitchen, Haldiram. 2027-01-01 10 AM onwards is not scheduled.
