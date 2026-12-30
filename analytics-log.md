@@ -126,3 +126,9 @@ Studio redirected to the Google sign-in page; numbers are from the public channe
 Views (10 AM run in brackets): MDH 0 (about 1h old); garland 228 (74); Bisleri 3 (3); jalebi 180 (166); Vicco 15 (15); pakora 2.8K (2.7K); Rooh Afza 10 (10); coconut water 1.6K; Britannia 9; lassi 58.
 Takeaway: pakora and coconut water remain far ahead; garland is moving. Real-footage stories are still flat (3-15 views), so test a sharper story first line and first frame on the next story made.
 Not checked: Studio schedule for later dates. The 12-28 log listed 12-30 and 12-31 as scheduled and 2027-01-01 10 AM as the next unscheduled slot; uploading needs the owner to sign in.
+
+## 2026-12-30 10 AM run (ran 10:49 AM; skipped: slot already filled; YouTube signed out)
+Studio redirected to the Google sign-in page; numbers are from the public channel page only. 7 subscribers, 32 videos. Today's petrol pump breakdown is public (56 views), so the 10 AM slot is done. No new video made or uploaded.
+Views (12-29 6 PM run in brackets): petrol 56 (new); MDH 1 (0); garland 248 (228); Bisleri 5 (3); jalebi 252 (180); Vicco 15; pakora 2.9K (2.8K); Rooh Afza 11 (10); coconut water 1.6K; lassi 58.
+Takeaway: pakora and coconut water remain far ahead; jalebi and garland are a distant second. Real-footage stories are still flat (1-15), so the next story made needs a sharper first line and first frame.
+Not checked: the Studio schedule (12-30 6 PM Fevicol and later). The owner needs to sign in to YouTube in the built-in browser.
