@@ -123,7 +123,7 @@ if PH:
         el+=f'<div id="p{i}" class="abs photo clip" data-start="{s0}" data-duration="{round(e-s0,2)}" data-track-index="9"><img src="assets/photo.jpg"/><div>{PH["name"]}</div></div>\n'
         js+=f'tl.fromTo("#p{i} img",{{scale:1.06}},{{scale:1,duration:0.4,ease:"power3.out"}},{s0});\n'
 BRAND="DUKAAN MATH · LALAJI STORIES" if STORY else "DUKAAN MATH"
-FOOT="FOOTAGE: PEXELS (ILLUSTRATIVE) · FACTS: WIKIPEDIA" if STORY else "*ALL COSTS ARE ESTIMATES" + ("" if re.search(r"(shop|space) rent|rent and power",SCRIPT,re.I) else ", BEFORE RENT") + " · FOOTAGE: PEXELS"
+FOOT="FOOTAGE: PEXELS (ILLUSTRATIVE) · FACTS: WIKIPEDIA" if STORY else "*ALL COSTS ARE ESTIMATES" + ("" if re.search(r"(?<!before )\brent\b",SCRIPT,re.I) else ", BEFORE RENT") + " · FOOTAGE: PEXELS"
 PCSS=""
 if PH:
     FOOT+="<br>PHOTO: "+PH["credit"]
