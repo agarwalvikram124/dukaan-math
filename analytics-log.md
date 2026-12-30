@@ -144,3 +144,6 @@ Scheduled: 12-30 Fevicol; 12-31 cloud kitchen, Haldiram. 2027-01-01 10 AM onward
 Breakdowns (15): 8,305 views, median 206. Stories (15): about 2,830 views, median 59.
 Real-footage breakdowns have higher % viewed (52-63%) but are shorter; average watch is still 13-15 s. Stayed to watch ranges 33-62%.
 Test next: 18-22 s videos, surprise before 10 s, stronger first frame; judge at 48 h.
+
+## 2026-12-30 one-week test set up
+Ten 18-22 s breakdowns rendered for Jan 1-5 (build/upload/next10, next10-upload.md), all scored 8 or more from frames; audio not listened to. NOT uploaded: file_upload was refused in the scheduled session. Hindi MDH story test: build/upload/story-mdh-hi.mp4, waiting for the owner to judge.

@@ -1,0 +1,82 @@
+{
+ "id": "press-wala-s",
+ "price": 10,
+ "sizzle": 0.0,
+ "script": "Ironing one shirt costs ten rupees. The press wala keeps only three. Power or coal, three rupees. Space rent, two. Pick up and drop, one. Wear on the iron, one. But press a hundred and fifty clothes a day, and that's thirteen thousand five hundred a month. Which shop should we open up next?",
+ "hook": "He keeps<br>only ₹3",
+ "hook_end": "Power or",
+ "scenes": [
+  [
+   "",
+   "footage/ironing/36302139.mp4",
+   1
+  ],
+  [
+   "The press",
+   "footage/ironing/40856097.mp4",
+   0
+  ],
+  [
+   "Power or",
+   "footage/ironing/36302139.mp4",
+   6
+  ],
+  [
+   "Space rent",
+   "footage/ironing/40856097.mp4",
+   6
+  ],
+  [
+   "Pick up",
+   "footage/ironing/36302138.mp4",
+   6
+  ],
+  [
+   "Wear on",
+   "footage/ironing/36302139.mp4",
+   12
+  ],
+  [
+   "But press",
+   "footage/ironing/36302139.mp4",
+   17
+  ],
+  [
+   "and that's",
+   "footage/ironing/40856097.mp4",
+   11
+  ],
+  [
+   "Which shop",
+   "footage/ironing/36302138.mp4",
+   15
+  ]
+ ],
+ "stamps": [
+  [
+   "Power or",
+   "−₹3",
+   7
+  ],
+  [
+   "Space rent",
+   "−₹2",
+   5
+  ],
+  [
+   "Pick up",
+   "−₹1",
+   4
+  ],
+  [
+   "Wear on",
+   "−₹1",
+   3
+  ]
+ ],
+ "left_phrase": "Three rupees left",
+ "volume_phrase": "But press",
+ "month_phrase": "thirteen thousand",
+ "month": "₹13,500",
+ "end_phrase": "Which shop"
+}

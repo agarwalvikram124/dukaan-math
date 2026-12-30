@@ -1,0 +1,92 @@
+{
+ "id": "chole-bhature-s",
+ "price": 80,
+ "sizzle": 0.0,
+ "script": "This plate of chole bhature costs eighty rupees. The stall keeps only twenty four. The chole, eighteen. Frying oil, fourteen. Flour and curd, ten rupees. Gas and plate, eight. Pickle and onion, six. But sell eighty plates a day, and that's fifty seven thousand a month, before rent and staff. Which shop should we open up next?",
+ "hook": "He keeps<br>only ₹24",
+ "hook_end": "The chole",
+ "scenes": [
+  [
+   "",
+   "footage/bhature/38107325.mp4",
+   0
+  ],
+  [
+   "The stall",
+   "footage/bhature/30334029.mp4",
+   0
+  ],
+  [
+   "The chole",
+   "footage/bhature/37331734.mp4",
+   4
+  ],
+  [
+   "Frying oil",
+   "footage/bhature/38107325.mp4",
+   1
+  ],
+  [
+   "Flour and",
+   "footage/bhature/38107325.mp4",
+   6
+  ],
+  [
+   "Gas and",
+   "footage/bhature/30334029.mp4",
+   5
+  ],
+  [
+   "Pickle and",
+   "footage/bhature/37331734.mp4",
+   0
+  ],
+  [
+   "But sell",
+   "footage/bhature/30334029.mp4",
+   9
+  ],
+  [
+   "and that's",
+   "footage/bhature/38107325.mp4",
+   4
+  ],
+  [
+   "Which shop",
+   "footage/bhature/38107325.mp4",
+   2
+  ]
+ ],
+ "stamps": [
+  [
+   "The chole",
+   "−₹18",
+   62
+  ],
+  [
+   "Frying oil",
+   "−₹14",
+   48
+  ],
+  [
+   "Flour and",
+   "−₹10",
+   38
+  ],
+  [
+   "Gas and",
+   "−₹8",
+   30
+  ],
+  [
+   "Pickle and",
+   "−₹6",
+   24
+  ]
+ ],
+ "left_phrase": "Twenty four rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "fifty seven",
+ "month": "₹57,600",
+ "end_phrase": "Which shop"
+}

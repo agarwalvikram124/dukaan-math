@@ -95,3 +95,7 @@ story-17 Bisleri: en.wikipedia.org/wiki/Bisleri (Italian origin; Mumbai 1960s; P
 ## Batch 4 (Dec 29 - Jan 1)
 Breakdowns video-15..18: all costs and daily volumes are rough estimates.
 Stories, written from general knowledge and not re-checked live: MDH https://en.wikipedia.org/wiki/MDH_(spice_company) ; Fevicol https://en.wikipedia.org/wiki/Pidilite_Industries and https://en.wikipedia.org/wiki/Balvant_Parekh ; Dabur https://en.wikipedia.org/wiki/Dabur
+
+## Dec 30, 2026: short breakdowns (Jan 1-5) and Hindi MDH test
+- Ten breakdowns: costs and daily sales are rough estimates; footage Pexels (cyber cafe adds videos 7914773 and 8128282).
+- story-mdh-hi: facts as in story-mdh (Wikipedia); photo "Mahashay Dharampal Gulati Padma Bhushan.jpg", Wikimedia Commons, President's Secretariat, GODL-India (cropped).

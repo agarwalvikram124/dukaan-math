@@ -1,0 +1,92 @@
+{
+ "id": "maggi-s",
+ "price": 40,
+ "sizzle": 0.0,
+ "script": "This forty rupee Maggi plate makes him only fourteen. The noodle packet, fourteen rupees. Vegetables and masala, five. Butter, three. Gas, two. Plate and fork, two. But sell forty plates a day, and that's sixteen thousand a month. How much do you pay for Maggi?",
+ "hook": "Maggi profit:<br>only ₹14",
+ "hook_end": "The noodle",
+ "scenes": [
+  [
+   "",
+   "footage/maggi/34711976.mp4",
+   0
+  ],
+  [
+   "makes him",
+   "footage/maggi/34711976.mp4",
+   3
+  ],
+  [
+   "The noodle",
+   "footage/maggi/12837556.mp4",
+   0
+  ],
+  [
+   "Vegetables",
+   "footage/maggi/8107374.mp4",
+   2
+  ],
+  [
+   "Butter",
+   "footage/maggi/4253149.mp4",
+   0
+  ],
+  [
+   "Gas two",
+   "footage/maggi/12837556.mp4",
+   5
+  ],
+  [
+   "Plate and",
+   "footage/maggi/12837556.mp4",
+   3
+  ],
+  [
+   "But sell",
+   "footage/maggi/34711976.mp4",
+   5
+  ],
+  [
+   "and that's",
+   "footage/maggi/34711976.mp4",
+   3
+  ],
+  [
+   "How much",
+   "footage/maggi/8107374.mp4",
+   7
+  ]
+ ],
+ "stamps": [
+  [
+   "The noodle",
+   "−₹14",
+   26
+  ],
+  [
+   "Vegetables",
+   "−₹5",
+   21
+  ],
+  [
+   "Butter",
+   "−₹3",
+   18
+  ],
+  [
+   "Gas two",
+   "−₹2",
+   16
+  ],
+  [
+   "Plate and",
+   "−₹2",
+   14
+  ]
+ ],
+ "left_phrase": "Fourteen rupees left",
+ "volume_phrase": "But sell",
+ "month_phrase": "sixteen thousand",
+ "month": "₹16,800",
+ "end_phrase": "How much"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "story-mdh-hi",
+ "kind": "story",
+ "sizzle": 0.0,
+ "script": "This horse cart driver became India's spice king. Dharampal Gulati grew up in Sialkot, where his father sold spices. Then Partition came in 1947. The family lost the shop and moved to India. To get by, he bought a tonga for ₹650. In 1958, from a small wooden shop in Karol Bagh, he restarted the family spice business. That shop became MDH. Did your home have its box too?",
+ "lines": [
+  "This horse cart driver became India's spice king.",
+  "Dharampal Gulati grew up in Sialkot, where his father sold spices.",
+  "Then Partition came in 1947.",
+  "The family lost the shop and moved to India.",
+  "To get by, he bought a tonga for ₹650.",
+  "In 1958, from a small wooden shop in Karol Bagh, he restarted the family spice business.",
+  "That shop became MDH.",
+  "Did your home have its box too?"
+ ],
+ "starts": [
+  0,
+  4.3,
+  9.37,
+  11.95,
+  15.05,
+  19.13,
+  25.84,
+  28.56
+ ],
+ "hook": "Horse cart<br>to spice king",
+ "hook_end": "Dharampal Gulati",
+ "scenes": [
+  [
+   "",
+   "footage/mdh/20454741.mp4",
+   3
+  ],
+  [
+   "Dharampal Gulati",
+   "footage/mdh/35429678.mp4",
+   8
+  ],
+  [
+   "where his",
+   "footage/mdh/39668996.mp4",
+   0
+  ],
+  [
+   "Then Partition",
+   "footage/mdh/35664837.mp4",
+   0
+  ],
+  [
+   "The family",
+   "footage/mdh/35429678.mp4",
+   0
+  ],
+  [
+   "To get",
+   "footage/mdh/35645645.mp4",
+   0
+  ],
+  [
+   "In 1958,",
+   "footage/mdh/35664837.mp4",
+   9
+  ],
+  [
+   "he restarted",
+   "footage/mdh/35429678.mp4",
+   12
+  ],
+  [
+   "That shop",
+   "footage/mdh/39668996.mp4",
+   5
+  ],
+  [
+   "Did your",
+   "footage/mdh/35429678.mp4",
+   5
+  ]
+ ],
+ "stamps": [
+  [
+   "Then Partition",
+   "1947",
+   null
+  ],
+  [
+   "for ₹650.",
+   "₹650",
+   null
+  ],
+  [
+   "In 1958,",
+   "1958",
+   null
+  ]
+ ],
+ "photo": {
+  "file": "footage/photo/gulati.jpg",
+  "name": "DHARAMPAL GULATI",
+  "credit": "PRESIDENT'S SECRETARIAT, GODL-INDIA",
+  "show": [
+   [
+    null,
+    "Then Partition"
+   ],
+   [
+    "That shop",
+    null
+   ]
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "omelette-s",
+ "price": 40,
+ "sizzle": 0.0,
+ "script": "This bread omelette costs forty rupees. The stall keeps only ten. Two eggs, fourteen rupees. Butter and oil, five. Bread, five. Onion and masala, three. Gas and plate, three. But sell a hundred a day, and that's thirty thousand a month, before rent. Which shop should we open up next?",
+ "hook": "He keeps<br>only ₹10",
+ "hook_end": "Two eggs",
+ "scenes": [
+  [
+   "",
+   "footage/omelette/6289316.mp4",
+   0
+  ],
+  [
+   "The stall",
+   "footage/omelette/36962907.mp4",
+   0
+  ],
+  [
+   "Two eggs",
+   "footage/omelette/6288841.mp4",
+   3
+  ],
+  [
+   "Butter and",
+   "footage/omelette/6289316.mp4",
+   0
+  ],
+  [
+   "Bread five",
+   "footage/bread/36971553.mp4",
+   0
+  ],
+  [
+   "Onion and",
+   "footage/omelette/36962907.mp4",
+   7
+  ],
+  [
+   "Gas and",
+   "footage/omelette/36962907.mp4",
+   9
+  ],
+  [
+   "But sell",
+   "footage/omelette/36962907.mp4",
+   2
+  ],
+  [
+   "and that's",
+   "footage/omelette/36962907.mp4",
+   8
+  ],
+  [
+   "Which shop",
+   "footage/omelette/6289322.mp4",
+   0
+  ]
+ ],
+ "stamps": [
+  [
+   "Two eggs",
+   "−₹14",
+   26
+  ],
+  [
+   "Butter and",
+   "−₹5",
+   21
+  ],
+  [
+   "Bread five",
+   "−₹5",
+   16
+  ],
+  [
+   "Onion and",
+   "−₹3",
+   13
+  ],
+  [
+   "Gas and",
+   "−₹3",
+   10
+  ]
+ ],
+ "left_phrase": "Ten rupees",
+ "volume_phrase": "But sell",
+ "month_phrase": "thirty thousand",
+ "month": "₹30,000",
+ "end_phrase": "Which shop"
+}

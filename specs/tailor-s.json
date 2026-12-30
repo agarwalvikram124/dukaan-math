@@ -1,0 +1,82 @@
+{
+ "id": "tailor-s",
+ "price": 400,
+ "sizzle": 0.0,
+ "script": "Say one shirt costs four hundred rupees to stitch. A helper, a hundred. Shop rent, sixty. Thread and buttons, thirty rupees. Power and machine repair, twenty. But stitch four shirts a day, and that's twenty two thousand a month. Which shop should we open up next?",
+ "hook": "What does a<br>tailor earn?",
+ "hook_end": "A helper",
+ "scenes": [
+  [
+   "",
+   "footage/tailor/36302128.mp4",
+   0
+  ],
+  [
+   "Say one",
+   "footage/tailor/37155811.mp4",
+   0
+  ],
+  [
+   "A helper",
+   "footage/tailor/36302127.mp4",
+   6
+  ],
+  [
+   "Shop rent",
+   "footage/tailor/40856097.mp4",
+   0
+  ],
+  [
+   "Thread and",
+   "footage/tailor/36302128.mp4",
+   4
+  ],
+  [
+   "Power and",
+   "footage/tailor/41306110.mp4",
+   4
+  ],
+  [
+   "But stitch",
+   "footage/tailor/36302127.mp4",
+   11
+  ],
+  [
+   "and that's",
+   "footage/tailor/37155811.mp4",
+   8
+  ],
+  [
+   "Which shop",
+   "footage/tailor/40856097.mp4",
+   8
+  ]
+ ],
+ "stamps": [
+  [
+   "A helper",
+   "−₹100",
+   300
+  ],
+  [
+   "Shop rent",
+   "−₹60",
+   240
+  ],
+  [
+   "Thread and",
+   "−₹30",
+   210
+  ],
+  [
+   "Power and",
+   "−₹20",
+   190
+  ]
+ ],
+ "left_phrase": "A hundred and ninety",
+ "volume_phrase": "But stitch",
+ "month_phrase": "twenty two thousand",
+ "month": "₹22,800",
+ "end_phrase": "Which shop"
+}

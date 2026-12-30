@@ -1,0 +1,82 @@
+{
+ "id": "cyber-cafe-s",
+ "price": 30,
+ "sizzle": 0.0,
+ "script": "One hour at a cyber cafe costs thirty rupees. The owner keeps only eight. Shop rent, nine rupees. Electricity, six. Repairs and new parts, four. Internet, three. But fill ten computers for eight hours a day, and that's nineteen thousand a month. Which shop should we open up next?",
+ "hook": "He keeps<br>only ₹8",
+ "hook_end": "Shop rent,",
+ "scenes": [
+  [
+   "",
+   "footage/cyber/9071009.mp4",
+   0
+  ],
+  [
+   "The owner",
+   "footage/cyber/8128282.mp4",
+   3
+  ],
+  [
+   "Shop rent,",
+   "footage/cyber/7914773.mp4",
+   0
+  ],
+  [
+   "Electricity, six.",
+   "footage/cyber/9071009.mp4",
+   3
+  ],
+  [
+   "Repairs and",
+   "footage/cyber/34719023.mp4",
+   10
+  ],
+  [
+   "Internet, three.",
+   "footage/cyber/8128282.mp4",
+   8
+  ],
+  [
+   "But fill",
+   "footage/cyber/9071009.mp4",
+   1
+  ],
+  [
+   "and that's",
+   "footage/cyber/8128282.mp4",
+   14
+  ],
+  [
+   "Which shop",
+   "footage/cyber/7914773.mp4",
+   2
+  ]
+ ],
+ "stamps": [
+  [
+   "Shop rent,",
+   "−₹9",
+   21
+  ],
+  [
+   "Electricity, six.",
+   "−₹6",
+   15
+  ],
+  [
+   "Repairs and",
+   "−₹4",
+   11
+  ],
+  [
+   "Internet, three.",
+   "−₹3",
+   8
+  ]
+ ],
+ "left_phrase": "Eight rupees",
+ "volume_phrase": "But fill",
+ "month_phrase": "nineteen thousand",
+ "month": "₹19,200",
+ "end_phrase": "Which shop"
+}
