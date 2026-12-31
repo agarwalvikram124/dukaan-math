@@ -160,3 +160,10 @@ Studio signed in. Today's cloud kitchen breakdown is Published; nothing made or 
 Views / comments: cloud kitchen 3 (just out); Fevicol 2, petrol pump 84 (12-30); garland 256 (12-29); Bisleri 6, jalebi 252 (12-28); Vicco 15, pakora 2,931 (12-27); Rooh Afza 12, coconut water 1,646 (12-26).
 Takeaway: unchanged. Food breakdowns lead (pakora, coconut); real-footage stories stay at 2-15 views. The Jan 1-7 test (breakdowns only) is the next thing to judge. Analytics overview not opened.
 Scheduled: 12-31 6 PM Haldiram; 01-01 to 01-04 both slots; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 videos still need making.
+
+## 2026-12-31 6 PM run (ran about 6:15 PM; skipped: slot already filled)
+Studio signed in. Today's Haldiram story is Published; nothing made or uploaded.
+Views / comments: Haldiram 0 (just out); cloud kitchen 154 (3 at the 10 AM run); Fevicol 4, petrol pump 88 (12-30); garland 257 (12-29); Bisleri 6, jalebi 252 (12-28); Vicco 15, pakora 2,936 (12-27); Rooh Afza 12, coconut water 1,646 (12-26).
+Takeaway: unchanged. Food breakdowns lead; real-footage stories stay at 4-15 views. The Jan 1-7 breakdown-only test starts tomorrow. Analytics overview not opened.
+Scheduled: 01-01 to 01-04 both slots; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 videos still need making.
+Pending with the owner: the swap approved on 12-30 (move three breakdowns to Jan 6-8, add Dabur, Hero, Mysore stories) waits for their message; the Hindi MDH slot (12-31 6 PM) has passed.
