@@ -167,3 +167,13 @@ Views / comments: Haldiram 0 (just out); cloud kitchen 154 (3 at the 10 AM run);
 Takeaway: unchanged. Food breakdowns lead; real-footage stories stay at 4-15 views. The Jan 1-7 breakdown-only test starts tomorrow. Analytics overview not opened.
 Scheduled: 01-01 to 01-04 both slots; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 videos still need making.
 Pending with the owner: the swap approved on 12-30 (move three breakdowns to Jan 6-8, add Dabur, Hero, Mysore stories) waits for their message; the Hindi MDH slot (12-31 6 PM) has passed.
+
+## 2027-01-02 10 AM run (ran 11:48 AM; skipped: slot already filled)
+Studio signed in. Today's haircut breakdown is Published; nothing made or uploaded.
+Views: haircut 128-160 (1h 48m old); chole bhature 11 (01-01 6 PM); lemon soda 1,355 (01-01 10 AM); Haldiram 4, cloud kitchen 218 (12-31); Fevicol 5, petrol pump 102 (12-30); garland 257 (12-29); Bisleri 6, jalebi 252 (12-28); Vicco 22, pakora 2,942 (12-27); Rooh Afza 12, coconut water 1,646 (12-26).
+Channel, last 28 days: 12.1K views, 29.7 watch hours, +7 subscribers (7 total).
+One-week test, early numbers (NOT yet 48 h):
+- Lemon soda (about 26 h): stayed to watch 59.6% (target 60%, earlier channel average 48.6%), 9 likes, 96% of views from the Shorts feed.
+- Chole bhature (about 18 h): 11 views, none of the listed sources is the Shorts feed (search 45%, channel pages 27%, other 27%). Its 70% stayed to watch is from too few views to mean anything.
+Takeaway: the short format looks promising on lemon soda. Chole bhature is a breakdown in the 6 PM slot and is as flat as the 6 PM stories, so the slot (or posting second in a day) may be part of why stories are flat. One video only; compare 10 AM against 6 PM over Jan 1-5 before blaming the story format.
+Scheduled: 01-02 6 PM press-wala; 01-03 omelette, cobbler; 01-04 Maggi, tailor; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 (four videos) still need making.
