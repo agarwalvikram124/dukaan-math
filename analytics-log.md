@@ -177,3 +177,10 @@ One-week test, early numbers (NOT yet 48 h):
 - Chole bhature (about 18 h): 11 views, none of the listed sources is the Shorts feed (search 45%, channel pages 27%, other 27%). Its 70% stayed to watch is from too few views to mean anything.
 Takeaway: the short format looks promising on lemon soda. Chole bhature is a breakdown in the 6 PM slot and is as flat as the 6 PM stories, so the slot (or posting second in a day) may be part of why stories are flat. One video only; compare 10 AM against 6 PM over Jan 1-5 before blaming the story format.
 Scheduled: 01-02 6 PM press-wala; 01-03 omelette, cobbler; 01-04 Maggi, tailor; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 (four videos) still need making.
+
+## 2027-01-02 6 PM run (ran about 6:50 PM; skipped: slot already filled)
+Studio signed in. Today's press-wala (ironing) breakdown is Published; nothing made or uploaded.
+Views (10 AM run in brackets): press-wala 0 (under 1h old); haircut 187 (128-160); chole bhature 11 (11); lemon soda 1,434 (1,355); Haldiram 4, cloud kitchen 219 (12-31); Fevicol 5, petrol pump 102 (12-30); garland 257; Bisleri 6, jalebi 252; Vicco 22, pakora 2,942; Rooh Afza 12, coconut water 1,646.
+Per-video analytics (lemon soda, haircut) did not load, so no new stayed-to-watch numbers. No test video has reached 48 h yet.
+Takeaway: haircut is well behind lemon soda. Chole bhature (6 PM) has not moved in a day; press-wala is the second 6 PM breakdown, so its first day helps show whether the evening slot is the problem. No change to the plan.
+Scheduled: 01-03 omelette, cobbler; 01-04 Maggi, tailor; 01-05 10 AM juice. Not scheduled: 01-05 6 PM (build/upload/next10/10-cyber-cafe.mp4, waiting for the owner to add it). Jan 6 and 7 (four videos) still need making.
